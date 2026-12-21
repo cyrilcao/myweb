@@ -5,7 +5,7 @@
 ## 文件说明
 
 - `index.html`：最终站点，UTF-8，CSS 与原生 JS 全部内联，无构建步骤；发布版图片引用平台挂载点 URL。
-- `assets/`：本地压缩后的图片源文件；`site-award.jpg` 与 `site-sheshan-talk.jpg` 已用「AI大眼萌」姓名牌覆盖真实姓名。
+- `assets/`：本地压缩后的图片源文件；`site-award.jpg` 与 `site-sheshan-talk.jpg` 已用「AI大眼萌」姓名牌覆盖真实姓名；`site-opening-2026.jpg` 为 2026.11 开幕式现场合影，`wechat-qr.jpg` 为微信公众号「AI大眼萌」二维码。
 - `data/12_全量发表文章.json`：公众号后台导出的全量发表记录（93 条），供文章清单脚本使用。
 - `scripts/prepare_assets.py`：用 Pillow 从本地年度总结素材目录裁切、调暖色、压缩生成 `assets/`，并处理奖牌与胸牌的姓名隐私；运行前通过参数或环境变量 `PERSONAL_ASSETS_DIR` 指定原始素材目录。
 - `scripts/update_writing_archive.py`：读取 `data/12_全量发表文章.json`，在 `index.html` 的 `WRITING_ARCHIVE_START / END` 标记区间生成「全部文章清单」，同步篇数（当前 89 篇）；也可通过参数或环境变量 `WRITING_ARCHIVE_JSON` 指定其他导出文件。

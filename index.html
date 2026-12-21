@@ -1424,6 +1424,11 @@
     .cc-row dd a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-strong); overflow-wrap: anywhere; transition: color 0.2s ease, border-color 0.2s ease; }
     .cc-row dd a:hover { color: var(--accent-deep); border-color: var(--accent); }
     .cc-row dd .cc-note { display: block; margin-top: 2px; color: var(--muted); font-size: 0.76rem; line-height: 1.6; }
+    .cc-qr { display: flex; align-items: center; gap: 16px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line-strong); }
+    .cc-qr img { flex: 0 0 auto; width: 112px; height: 112px; padding: 4px; border: 1px solid var(--line); background: #fff; object-fit: contain; }
+    .cc-qr-kicker { display: block; margin-bottom: 4px; color: var(--muted); font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.12em; line-height: 1.5; }
+    .cc-qr strong { display: block; margin-bottom: 4px; color: var(--ink); font-family: var(--serif); font-size: 0.98rem; font-weight: 700; line-height: 1.45; }
+    .cc-qr p { margin: 0; color: var(--muted); font-size: 0.76rem; line-height: 1.65; }
     .cc-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; padding-top: 16px; border-top: 1px solid var(--line-strong); color: var(--muted); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.11em; line-height: 1.5; }
     .cc-seal { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--accent); color: var(--cream); font-family: var(--serif); font-size: 1rem; font-weight: 900; transform: rotate(-8deg); }
 
@@ -1652,6 +1657,8 @@
       .contact-grid { gap: 38px; }
       .contact-card { padding: 24px 22px 22px; box-shadow: 10px 12px 0 rgba(31, 35, 30, 0.92); }
       .contact-card h3 { font-size: 2rem; }
+      .cc-qr { gap: 14px; }
+      .cc-qr img { width: 100px; height: 100px; }
       .site-footer { padding: 42px 0 24px; }
       .footer-top { align-items: flex-start; flex-direction: column; gap: 22px; }
       .footer-nav { gap: 10px 12px; }
@@ -2171,6 +2178,15 @@
               </div>
               <div class="year-entries">
                 <article class="j-item">
+                  <div class="j-date">2026.11</div>
+                  <div>
+                    <h3 class="j-title">“秉科学之至·展艺术风华”开幕式</h3>
+                    <p class="j-desc">参加“秉科学之至·展艺术风华”开幕式，在科学与艺术交汇的现场感受跨领域表达。</p>
+                  </div>
+                  <span class="j-tag">艺术</span>
+                </article>
+
+                <article class="j-item">
                   <div class="j-date">2026.01</div>
                   <div>
                     <h3 class="j-title">获颁人工智能训练师 · 高级技师（一级）</h3>
@@ -2312,12 +2328,27 @@
               <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
               <button class="filter-btn" type="button" data-filter="community" aria-pressed="false">社区交流</button>
               <button class="filter-btn" type="button" data-filter="studio" aria-pressed="false">学习现场</button>
+              <button class="filter-btn" type="button" data-filter="culture" aria-pressed="false">文化活动</button>
               <button class="filter-btn" type="button" data-filter="honor" aria-pressed="false">荣誉时刻</button>
             </div>
-            <div class="gallery-count" id="galleryCount" aria-live="polite"><strong>06</strong> / 06</div>
+            <div class="gallery-count" id="galleryCount" aria-live="polite"><strong>07</strong> / 07</div>
           </div>
 
           <div class="masonry" id="galleryMasonry">
+            <article class="gallery-card" data-cat="culture" data-title="“秉科学之至·展艺术风华”开幕式" data-desc="参加“秉科学之至·展艺术风华”开幕式，在科学与艺术交汇的现场感受跨领域表达。">
+              <button class="gallery-open" type="button" aria-label="放大查看：秉科学之至·展艺术风华开幕式">
+                <span class="gallery-media">
+                  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oc0VbWFtuoJMefxWoYucrtgOnif" width="1400" height="933" alt="“秉科学之至·展艺术风华”开幕式现场，礼堂内参与者集体合影" decoding="async">
+                  <span class="zoom-hint" aria-hidden="true">↗</span>
+                </span>
+              </button>
+              <div class="gallery-cap">
+                <div class="gallery-meta"><span>2026.11</span><span class="cat">文化活动</span></div>
+                <h3>“秉科学之至·展艺术风华”开幕式</h3>
+                <p>在科学与艺术交汇的现场，感受跨领域的表达与氛围。</p>
+              </div>
+            </article>
+
             <article class="gallery-card" data-cat="community" data-title="走进自然，交换 AI 工具箱" data-desc="在腾讯云架构师技术同盟上海地区的户外交流中，拿起麦克风分享自己的 AI 工具箱。">
               <button class="gallery-open" type="button" aria-label="放大查看：走进自然，交换 AI 工具箱">
                 <span class="gallery-media">
@@ -2624,7 +2655,7 @@
           <div class="reveal">
             <h2 class="contact-title" id="contactTitle">保持连接，<br>一起<em>交换工具箱</em>。</h2>
             <p class="contact-lead">想聊项目管理、AI 实践，或上海技术社区的活动？欢迎发邮件，或在 GitHub、CSDN 找到我。</p>
-            <p class="contact-small">公开邮箱与社交账号见右侧名片；微信公众号「AI大眼萌」主要更新 AI 工具实测、技术拆解与踩坑复盘。</p>
+            <p class="contact-small">公开邮箱与社交账号见右侧名片；扫码关注微信公众号「AI大眼萌」，主要更新 AI 工具实测、技术拆解与踩坑复盘。</p>
 
             <div class="contact-actions">
               <a class="btn btn-paper" href="mailto:506199758@qq.com">发邮件聊聊 <span class="arrow" aria-hidden="true">↗</span></a>
@@ -2656,10 +2687,18 @@
               <div class="cc-row"><dt>邮箱</dt><dd><a href="mailto:506199758@qq.com">506199758@qq.com</a></dd></div>
               <div class="cc-row"><dt>GitHub</dt><dd><a href="https://github.com/caoxiaoye" target="_blank" rel="noopener noreferrer">github.com/caoxiaoye</a></dd></div>
               <div class="cc-row"><dt>CSDN</dt><dd><a href="https://blog.csdn.net/caoxiaoye" target="_blank" rel="noopener noreferrer">blog.csdn.net/caoxiaoye</a></dd></div>
-              <div class="cc-row"><dt>公众号</dt><dd>AI大眼萌<span class="cc-note">微信搜索公众号名称</span></dd></div>
+              <div class="cc-row"><dt>公众号</dt><dd>AI大眼萌<span class="cc-note">微信搜索公众号名称，或扫下方二维码</span></dd></div>
               <div class="cc-row"><dt>社区</dt><dd>腾讯云架构师技术同盟 · 上海理事</dd></div>
               <div class="cc-row"><dt>语言</dt><dd>英语 CET-6 · 法语 CFT4</dd></div>
             </dl>
+            <div class="cc-qr">
+              <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XNbSb2HE5oi5ERxHwjTcgqlWnqd" width="1280" height="1280" alt="微信公众号「AI大眼萌」二维码" loading="lazy" decoding="async">
+              <div class="cc-qr-copy">
+                <span class="cc-qr-kicker">WECHAT / 微信</span>
+                <strong>扫码关注「AI大眼萌」</strong>
+                <p>微信扫一扫，获取 AI 工具实测、技术拆解与踩坑复盘。</p>
+              </div>
+            </div>
             <div class="cc-foot">
               <span>CYRIL / SHANGHAI · 2026</span>
               <span class="cc-seal" aria-hidden="true">萌</span>
