@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI大眼萌 · 个人主页｜民航地空通信 × 项目管理 × AI 实践</title>
-  <meta name="description" content="AI大眼萌（Cyril）的个人主页：毕业于同济大学数学与应用数学系，专精于民航地空通信与通信调度领域；信息系统项目管理师、人工智能训练师（一级）、PMP、信息安全工程师、ISC2 CC，腾讯云架构师技术同盟上海理事，微信公众号「AI大眼萌」主理人。">
+  <title>AI大眼萌 · 个人主页｜数学出身的通信与 AI 工程实践者</title>
+  <meta name="description" content="AI大眼萌（Cyril），毕业于同济大学数学与应用数学系，专精民航地空通信与通信调度，把数学建模与系统思维用于 AI 工程化、架构设计与项目交付。展示工程案例、能力体系与 89 篇可检索文章的知识图谱。">
   <meta name="theme-color" content="#fbf7ed">
   <meta property="og:title" content="AI大眼萌 · 把事做成。">
   <meta property="og:description" content="在技术、管理与 AI 的交叉口，持续学习，也把经验带回社区。">
@@ -1333,7 +1333,100 @@
     .wa-year a::before { content: counter(wa, decimal-leading-zero); flex: 0 0 22px; padding-top: 0.3em; color: var(--muted); font-family: var(--mono); font-size: 0.6rem; line-height: 1.4; }
     .wa-year a:hover { color: var(--accent-deep); }
 
-    /* ===== 07 联系 ===== */
+    /* ===== 02 工程案例 ===== */
+    .work { background: var(--cream); border-top: 1px solid var(--line); }
+    .case-stack { display: grid; gap: 26px; }
+    .case-card {
+      display: grid;
+      grid-template-columns: 172px minmax(0, 1fr);
+      border: 1px solid var(--line-strong);
+      background: var(--paper);
+      transition: transform 0.35s var(--ease), box-shadow 0.35s ease;
+    }
+    .case-card:hover { transform: translateY(-4px); box-shadow: 10px 10px 0 rgba(31, 35, 30, 0.07); }
+    .case-rail { display: flex; flex-direction: column; gap: 11px; padding: 28px 22px 26px; background: var(--green); color: var(--cream); }
+    .case-card:nth-child(2) .case-rail { background: var(--accent); }
+    .case-card:nth-child(3) .case-rail { background: var(--ink); }
+    .case-no { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em; color: var(--accent-soft); }
+    .case-card:nth-child(2) .case-no { color: rgba(255, 253, 247, 0.86); }
+    .case-domain { font-family: var(--serif); font-size: 1.16rem; font-weight: 700; line-height: 1.45; }
+    .case-year { margin-top: auto; padding-top: 18px; border-top: 1px solid rgba(255, 253, 247, 0.22); font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.08em; line-height: 1.6; color: rgba(255, 253, 247, 0.72); }
+    .case-main { padding: 28px 30px 24px; }
+    .case-main h3 { margin: 0 0 10px; font-family: var(--serif); font-size: clamp(1.42rem, 2.1vw, 1.92rem); font-weight: 900; line-height: 1.38; letter-spacing: -0.015em; }
+    .case-summary { max-width: 780px; margin: 0 0 22px; color: var(--ink-soft); font-size: 0.94rem; line-height: 1.85; }
+    .case-blocks { display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.42fr) minmax(0, 1.1fr); border-top: 1px solid var(--line); }
+    .case-block { padding: 17px 20px 2px; border-left: 1px solid var(--line); }
+    .case-block:first-child { padding-left: 0; border-left: 0; }
+    .case-block:last-child { padding-right: 0; }
+    .case-block h4 { margin: 0 0 8px; font-family: var(--mono); font-size: 0.62rem; font-weight: 500; letter-spacing: 0.13em; color: var(--accent); }
+    .case-block p { margin: 0; color: var(--ink-soft); font-size: 0.85rem; line-height: 1.82; }
+    .case-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-top: 20px; padding-top: 16px; border-top: 1px dashed var(--line); }
+    .case-metrics { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 22px; }
+    .case-metrics span { font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.03em; color: var(--muted); white-space: nowrap; }
+    .case-metrics strong { margin-right: 4px; color: var(--ink); font-family: var(--latin); font-size: 1.16rem; font-weight: 700; letter-spacing: 0; }
+    .case-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+    .case-link { color: var(--accent-deep); font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.05em; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; white-space: nowrap; transition: color 0.2s ease; }
+    .case-link:hover { color: var(--ink); }
+    .case-frameworks { margin-top: 38px; }
+    .cf-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line-strong); color: var(--ink-soft); font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.13em; line-height: 1.6; }
+    .cf-head span:last-child { color: var(--muted); letter-spacing: 0.05em; }
+    .cf-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .cf-card { display: flex; flex-direction: column; padding: 24px 24px 22px; border: 1px solid var(--line); background: var(--paper); color: inherit; text-decoration: none; transition: transform 0.3s var(--ease), border-color 0.3s ease, box-shadow 0.3s ease; }
+    .cf-card:hover { transform: translateY(-4px); border-color: var(--ink); box-shadow: 8px 8px 0 rgba(31, 35, 30, 0.07); }
+    .cf-kicker { margin-bottom: 10px; color: var(--accent); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.14em; }
+    .cf-card h3 { margin: 0 0 8px; font-family: var(--serif); font-size: 1.3rem; font-weight: 700; line-height: 1.42; }
+    .cf-card p { flex: 1; margin: 0 0 16px; color: var(--ink-soft); font-size: 0.86rem; line-height: 1.82; }
+    .cf-go { color: var(--accent-deep); font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.06em; }
+
+    /* ===== 05 知识图谱 ===== */
+    .knowledge { background: var(--cream); border-top: 1px solid var(--line); }
+    .kmap-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line-strong); background: var(--paper); }
+    .kmap-stat { padding: 20px 22px 18px; border-left: 1px solid var(--line); }
+    .kmap-stat:first-child { border-left: 0; }
+    .kmap-stat strong { display: block; font-family: var(--latin); font-size: clamp(1.7rem, 2.5vw, 2.25rem); font-weight: 700; line-height: 1.1; color: var(--ink); }
+    .kmap-stat span { display: block; margin-top: 6px; color: var(--muted); font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.08em; }
+    .kmap-card { margin-top: 20px; padding: 28px 30px 26px; border: 1px solid var(--line-strong); background: var(--paper); box-shadow: 10px 10px 0 rgba(31, 35, 30, 0.05); }
+    .kmap-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+    .kmap-kicker { display: block; margin-bottom: 6px; color: var(--accent); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.13em; }
+    .kmap-head h3 { margin: 0; font-family: var(--serif); font-size: 1.42rem; font-weight: 700; line-height: 1.4; }
+    .kmap-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; color: var(--muted); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.05em; line-height: 1.6; }
+    .kmap-legend i { display: inline-block; width: 15px; height: 5px; margin-right: 5px; vertical-align: middle; }
+    .lg-left { background: var(--green); }
+    .lg-right { background: var(--accent); }
+    .kmap-scroll { overflow-x: auto; margin: 8px -8px 0; padding: 8px 8px 0; -webkit-overflow-scrolling: touch; }
+    #sankey { display: block; width: 100%; min-width: 860px; height: auto; }
+    .sankey-flow { fill-opacity: 0.62; transition: fill-opacity 0.25s ease; }
+    .sankey-flow.is-active { fill-opacity: 0.9; }
+    .sankey-flow.is-dim { fill-opacity: 0.1; }
+    .sankey-node { transition: opacity 0.25s ease; }
+    .sankey-node.is-dim { opacity: 0.35; }
+    .sankey-label { font-family: var(--serif); font-size: 14px; font-weight: 600; fill: var(--ink); }
+    .sankey-count { font-family: var(--mono); font-size: 11px; fill: var(--muted); letter-spacing: 0.04em; }
+    .sankey-node-hit { cursor: pointer; }
+    .kmap-swipe-hint { display: none; margin: 8px 0 0; color: var(--muted); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.08em; text-align: center; }
+    .kmap-topics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 16px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .kmap-topic { display: flex; align-items: baseline; gap: 8px; min-height: 42px; padding: 10px 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--ink-soft); font: inherit; font-size: 0.85rem; line-height: 1.45; text-align: left; cursor: pointer; transition: background 0.22s ease, color 0.22s ease, border-color 0.22s ease; }
+    .kmap-topic:hover { border-color: var(--ink); color: var(--ink); }
+    .kmap-topic[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--cream); }
+    .kmap-topic .kt-no { flex: 0 0 auto; font-family: var(--mono); font-size: 0.6rem; color: var(--accent); }
+    .kmap-topic[aria-selected="true"] .kt-no { color: var(--accent-soft); }
+    .kmap-topic .kt-name { flex: 1; }
+    .kmap-topic .kt-count { flex: 0 0 auto; font-family: var(--mono); font-size: 0.62rem; color: var(--muted); }
+    .kmap-topic[aria-selected="true"] .kt-count { color: rgba(255, 253, 247, 0.72); }
+    .kmap-detail { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 30px; margin-top: 16px; padding: 22px 24px 20px; border-left: 3px solid var(--accent); background: var(--cream); }
+    .kd-kicker { display: block; margin-bottom: 7px; color: var(--accent); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.12em; line-height: 1.5; }
+    .kmap-detail h4 { margin: 0 0 6px; font-family: var(--serif); font-size: 1.26rem; font-weight: 700; line-height: 1.42; }
+    .kd-desc { margin: 0 0 12px; color: var(--ink-soft); font-size: 0.87rem; line-height: 1.82; }
+    .kd-flows { color: var(--ink-soft); font-family: var(--mono); font-size: 0.63rem; letter-spacing: 0.03em; line-height: 1.8; }
+    .kd-flows b { color: var(--accent-deep); font-weight: 500; }
+    .kd-articles ul { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+    .kd-articles li + li { border-top: 1px dashed var(--line); }
+    .kd-articles a { display: flex; gap: 10px; padding: 10px 0; color: var(--ink); font-size: 0.87rem; line-height: 1.7; text-decoration: none; transition: color 0.2s ease; }
+    .kd-articles a::before { content: "↗"; flex: 0 0 auto; color: var(--accent); font-family: var(--mono); font-size: 0.72rem; line-height: 1.9; }
+    .kd-articles a:hover { color: var(--accent-deep); }
+    .kmap-note { max-width: 880px; margin: 18px 0 0; color: var(--muted); font-size: 0.76rem; line-height: 1.75; }
+
+    /* ===== 09 联系 ===== */
     .contact {
       position: relative;
       overflow: hidden;
@@ -1557,6 +1650,12 @@
       .cred-strip-item { border-left: 0; border-top: 1px solid var(--line); }
       .cred-strip-item:first-child { border-top: 0; }
       .cap-layout { grid-template-columns: 1fr; gap: 20px; }
+      .case-card { grid-template-columns: 1fr; }
+      .case-rail { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 16px 20px; }
+      .case-year { margin-top: 0; margin-left: auto; padding-top: 0; border-top: 0; }
+      .cf-grid { grid-template-columns: 1fr; }
+      .kmap-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kmap-detail { grid-template-columns: 1fr; gap: 20px; }
       .cap-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-left: 1px solid rgba(255, 253, 247, 0.18); }
       .cap-tab { padding: 18px 14px; border-right: 1px solid rgba(255, 253, 247, 0.18); gap: 10px; }
       .cap-tab::before { top: 14px; bottom: 14px; }
@@ -1616,6 +1715,22 @@
       .cap-panel h3 { font-size: 1.62rem; }
       .cap-desc { font-size: 0.9rem; }
       .cap-list li { font-size: 0.87rem; }
+      .case-main { padding: 22px 20px 20px; }
+      .case-blocks { grid-template-columns: 1fr; }
+      .case-block { padding: 14px 0 2px; border-left: 0; border-top: 1px dashed var(--line); }
+      .case-block:first-child { border-top: 0; padding-top: 14px; }
+      .case-foot { align-items: flex-start; }
+      .case-metrics { gap: 6px 16px; }
+      .kmap-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kmap-stat { padding: 16px 16px 14px; }
+      .kmap-stat:nth-child(3) { border-left: 0; }
+      .kmap-stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+      .kmap-card { padding: 20px 18px 20px; }
+      .kmap-head h3 { font-size: 1.24rem; }
+      .kmap-swipe-hint { display: block; }
+      .kmap-topics { gap: 7px; }
+      .kmap-topic { font-size: 0.8rem; padding: 9px 10px; }
+      .kmap-detail { padding: 18px 18px 16px; }
       .j-item { grid-template-columns: 1fr; gap: 7px; padding: 20px 0; }
       .j-item:hover { padding-left: 12px; }
       .j-title { font-size: 1.08rem; }
@@ -1678,6 +1793,7 @@
       .cap-tab { border-right: 0; padding: 15px 12px; }
       .cap-tab[aria-selected="true"] { padding-left: 18px; }
       .cap-tab .tab-arrow { display: block; }
+      .kmap-topics { grid-template-columns: 1fr; }
       .contact-actions { flex-direction: column; align-items: stretch; }
       .contact-actions .btn { width: 100%; }
       .contact-title em { transform: rotate(-1deg); }
@@ -1709,10 +1825,10 @@
 
       <nav class="nav" aria-label="主导航">
         <a href="#about">关于</a>
-        <a href="#credentials">证书</a>
+        <a href="#work">案例</a>
         <a href="#capabilities">能力</a>
+        <a href="#knowledge">知识图谱</a>
         <a href="#journey">在场</a>
-        <a href="#gallery">现场</a>
         <a href="#writing">文章</a>
         <a href="#contact">联系</a>
       </nav>
@@ -1728,13 +1844,15 @@
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <a class="m-link" href="#about">关于我 <span>01</span></a>
-    <a class="m-link" href="#credentials">证书与能力 <span>02</span></a>
-    <a class="m-link" href="#capabilities">能力罗盘 <span>03</span></a>
-    <a class="m-link" href="#journey">持续在场 <span>04</span></a>
-    <a class="m-link" href="#gallery">现场 <span>05</span></a>
-    <a class="m-link" href="#writing">文章 <span>06</span></a>
-    <a class="m-link" href="#contact">联系 <span>07</span></a>
-    <p class="m-note">AI大眼萌 · Cyril<br>民航地空通信 × 通信调度 × AI 实践<br>公众号「AI大眼萌」主理人 · 坐标上海</p>
+    <a class="m-link" href="#work">工程案例 <span>02</span></a>
+    <a class="m-link" href="#credentials">证书与资质 <span>03</span></a>
+    <a class="m-link" href="#capabilities">能力体系 <span>04</span></a>
+    <a class="m-link" href="#knowledge">知识图谱 <span>05</span></a>
+    <a class="m-link" href="#journey">在场经历 <span>06</span></a>
+    <a class="m-link" href="#gallery">现场 <span>07</span></a>
+    <a class="m-link" href="#writing">文章 <span>08</span></a>
+    <a class="m-link" href="#contact">联系 <span>09</span></a>
+    <p class="m-note">AI大眼萌 · Cyril<br>数学底子 × 民航地空通信 × AI 工程<br>公众号「AI大眼萌」主理人 · 坐标上海</p>
   </div>
 
   <main id="main">
@@ -1750,17 +1868,17 @@
             </p>
 
             <h1 id="heroTitle">
-              <span class="line">从通信现场出发，</span>
-              <span class="line">在 <span class="latin">AI</span> 与管理之间，</span>
+              <span class="line">用数学的底子，</span>
+              <span class="line">解系统的问题，</span>
               <span class="line"><span class="accent-word">把事做成。</span></span>
             </h1>
 
             <p class="hero-lead">
-              你好，我是<strong>AI大眼萌</strong>（Cyril），坐标上海，毕业于同济大学数学与应用数学系。<strong>专精于民航地空通信与通信调度领域</strong>，也把高可靠现场养成的严谨，带进项目管理、AI 实践与信息安全——信息系统项目管理师、人工智能训练师（一级）、PMP。证书是注脚，持续学习与把事情做成才是正文。
+              你好，我是<strong>AI大眼萌</strong>（Cyril），毕业于同济大学数学与应用数学系。数学给我的不只是公式，而是一套面对复杂系统的习惯：建模、找约束、做取舍、下判断。我<strong>专精于民航地空通信与通信调度</strong>，也把同样的系统思维带进项目管理、AI 工程化与架构设计。信息系统项目管理师、人工智能训练师（一级）、PMP——头衔是门槛，作品与判断才是正文。
             </p>
 
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#credentials">查看证书与实践 <span class="arrow" aria-hidden="true">↓</span></a>
+              <a class="btn btn-primary" href="#work">查看工程案例 <span class="arrow" aria-hidden="true">↓</span></a>
               <button class="btn btn-ghost" type="button" data-copy-bio>
                 <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                   <rect x="5" y="5" width="8.5" height="8.5" rx="1.2" stroke="currentColor" stroke-width="1.2"/>
@@ -1780,8 +1898,8 @@
                 <span class="meta-value">民航地空通信 · 通信调度</span>
               </div>
               <div class="meta-item">
-                <span class="meta-label">LANGUAGE / 语言</span>
-                <span class="meta-value">英语 CET-6 · 法语 CFT4</span>
+                <span class="meta-label">METHOD / 底座</span>
+                <span class="meta-value">数学建模 · 系统判断 · 工程落地</span>
               </div>
               <div class="meta-item meta-item-wide">
                 <span class="meta-label">WRITING / 写作</span>
@@ -1811,13 +1929,13 @@
                   <path id="sealPath" d="M56,56 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0"/>
                 </defs>
                 <text>
-                  <textPath href="#sealPath" startOffset="0">CYRIL · SHANGHAI · PROJECT · AI · SECURITY · </textPath>
+                  <textPath href="#sealPath" startOffset="0">CYRIL · MATH · COMMUNICATION · SYSTEMS · AI · </textPath>
                 </text>
               </svg>
               <span class="seal-center">萌</span>
             </div>
 
-            <div class="hero-chip">上海 · 地空通信 × 调度 × AI</div>
+            <div class="hero-chip">数学底子 · 通信现场 · AI 工程</div>
           </div>
         </div>
       </div>
@@ -1859,58 +1977,60 @@
         <div class="section-head reveal">
           <div class="section-label"><span class="idx">01</span><span class="rule"></span><span>ABOUT</span></div>
           <div>
-            <h2 class="section-title" id="aboutTitle">不止于证书，<br>更关心事情<em>如何落地</em>。</h2>
-            <p class="section-lead">从高可靠现场出发，把拼搏、学习与落地写进每一天。</p>
+            <h2 class="section-title" id="aboutTitle">数学是底稿，<br>工程是<em>答案</em>。</h2>
+            <p class="section-lead">不是从证书出发，而是从问题出发：用数学定义结构，用工程交付结果。</p>
           </div>
         </div>
 
         <div class="section-body">
           <div class="about-copy">
-            <p class="reveal">我毕业于同济大学数学与应用数学系，专业根底在民航地空通信与通信调度领域。那是一个对可靠性、响应速度和协同精度要求极高的现场：每一次通信、每一条调度指令，都要在有限时间里被准确接住。这样的现场训练，让我习惯先看清边界，再在约束里找解法——稳住，然后往前推进。</p>
-            <p class="reveal" style="--delay:.1s">这套“先稳住、再推进”的方法，也被我带进项目管理、AI 实践和信息安全。从人工智能三级、二级一路学到高级技师（一级），从市级技能大赛到腾讯黑客松，我一直用真实任务检验自己：先做出来，再打磨；今天能落地的，不拖到明天。工作之外，我在腾讯云架构师技术同盟担任上海理事，也以「AI大眼萌」持续写作，把工具实测、技术拆解和踩坑复盘变成别人可以复用的经验。</p>
+            <p class="reveal">我毕业于同济大学数学与应用数学系。数学留给我的核心资产，不是某一条公式，而是一种处理复杂性的方式：先把混乱的现实抽象成模型，再分清变量、约束与目标，最后在不确定里做取舍。无论是通信链路里的可靠性问题、项目里的资源边界，还是 AI 系统里的概率与误差，我习惯先找到结构，再决定怎么做。</p>
+            <p class="reveal" style="--delay:.1s">我的专业深耕在民航地空通信与通信调度领域——一个对可靠性、实时性和协同精度要求极高的现场，没有“差不多”，每一次判断都要有依据。这套高可靠现场的训练，被我带进项目管理、AI 工程化与架构设计：我既关心“能不能做”，也关心“为什么这样做、边界在哪里、出了问题怎么兜底”。工作之外，我在腾讯云架构师技术同盟担任上海理事，以「AI大眼萌」持续输出工程拆解、架构判断与 AI 实践——写作对我而言，是把经验抽象成可复用方法的过程。</p>
           </div>
 
           <div class="pillar-grid">
             <article class="pillar reveal">
               <div class="pillar-top">
-                <span class="pillar-num">01 / 拼搏</span>
+                <span class="pillar-num">01 / 数学建模</span>
                 <span class="pillar-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                    <path d="M4 19l5.5-9 3.5 5.5 2.5-4L20 19H4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                    <path d="M15.5 5v4M15.5 5l3 1.4-3 1.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M4 19V5M4 19h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M6 16c2.2-6.2 5.6-6.2 7.8 0 1.5-4.2 3.2-6.5 5.2-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <circle cx="16" cy="7" r="1.6" stroke="currentColor" stroke-width="1.3"/>
                   </svg>
                 </span>
               </div>
-              <h3>在约束里，多走一步</h3>
-              <p>民航地空通信与通信调度的现场，没有“差不多”。它让我习惯先稳住、再拆解：把大目标拆成下一步，把“不可能”往前推一格。</p>
+              <h3>先建模，再动手</h3>
+              <p>把模糊问题写成可讨论的结构：变量、约束、目标与边界。数学不是背景标签，而是我做技术判断的第一层工具。</p>
               <div class="chips">
-                <span class="chip">民航地空通信</span>
-                <span class="chip">通信调度</span>
+                <span class="chip">抽象建模</span>
+                <span class="chip">约束分析</span>
+                <span class="chip">概率与风险</span>
               </div>
             </article>
 
             <article class="pillar reveal" style="--delay:.08s">
               <div class="pillar-top">
-                <span class="pillar-num">02 / 学习</span>
+                <span class="pillar-num">02 / 工程判断</span>
                 <span class="pillar-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                    <path d="M12 3.5l1.7 4.8 4.8 1.7-4.8 1.7L12 16.5l-1.7-4.8L5.5 10l4.8-1.7L12 3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                    <path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                    <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
                   </svg>
                 </span>
               </div>
-              <h3>不会，就学到会</h3>
-              <p>从人工智能三级、二级到高级技师（一级），从项目管理到信息安全，证书不是终点，而是我给自己的学习路标。技术会变，更新自己的速度不能慢。</p>
+              <h3>知道为什么，也敢说不</h3>
+              <p>从民航地空通信与通信调度的高可靠现场，到 AI 与架构决策：先厘清边界与失效模式，再在成本、效率与可靠性之间做取舍。</p>
               <div class="chips">
-                <span class="chip">人工智能训练师 · 一级</span>
-                <span class="chip">信息系统项目管理师</span>
-                <span class="chip">PMP</span>
+                <span class="chip">民航地空通信</span>
+                <span class="chip">通信调度</span>
+                <span class="chip">架构取舍</span>
               </div>
             </article>
 
             <article class="pillar reveal" style="--delay:.16s">
               <div class="pillar-top">
-                <span class="pillar-num">03 / 落地</span>
+                <span class="pillar-num">03 / 交付结果</span>
                 <span class="pillar-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                     <circle cx="11" cy="13" r="7.5" stroke="currentColor" stroke-width="1.5"/>
@@ -1919,28 +2039,28 @@
                   </svg>
                 </span>
               </div>
-              <h3>先做出来，再打磨</h3>
-              <p>在技能大赛和腾讯黑客松里，用实战检验想法；在公众号里，把踩坑写成能复用的文章。我相信执行力不是“很忙”，而是让事情真的发生。</p>
+              <h3>让方案跑在真实世界</h3>
+              <p>不止提出想法，也把方案推进到可运行、可验证、可复盘：从协议冻结、测试门禁到真机验收，每一步都拿结果说话。</p>
               <div class="chips">
-                <span class="chip">2025 市赛三等奖</span>
-                <span class="chip">腾讯黑客松</span>
-                <span class="chip">公众号 93 篇</span>
+                <span class="chip">端到端落地</span>
+                <span class="chip">工程门禁</span>
+                <span class="chip">真实场景</span>
               </div>
             </article>
           </div>
 
           <div class="about-note reveal">
             <blockquote class="about-quote">
-              拼搏不是蛮干，是在关键处多走一步；创新不是追新，是把新工具用到真问题上。
-              <cite>— 我的工作信条</cite>
+              数学帮我看见结构，工程让我把结构变成结果。
+              <cite>— 我的工作方法</cite>
             </blockquote>
             <div>
               <h3 class="now-title">NOW / 现在关注</h3>
               <ul class="now-list">
-                <li class="now-item"><span>01</span>民航地空通信与通信调度的持续精进</li>
-                <li class="now-item"><span>02</span>AI 工具在真实工作流里的落地</li>
-                <li class="now-item"><span>03</span>项目管理的结构化实践</li>
-                <li class="now-item"><span>04</span>上海技术社区与「AI大眼萌」的持续写作</li>
+                <li class="now-item"><span>01</span>面向真实系统的智能体架构与工程治理</li>
+                <li class="now-item"><span>02</span>民航地空通信与通信调度的高可靠实践</li>
+                <li class="now-item"><span>03</span>数学建模、概率思维与 AI 原理的交叉解释</li>
+                <li class="now-item"><span>04</span>把项目经验沉淀为可复用的方法与文章</li>
               </ul>
             </div>
           </div>
@@ -1948,14 +2068,158 @@
       </div>
     </section>
 
-    <!-- ===== 02 证书与能力 ===== -->
+    <!-- ===== 02 工程案例 ===== -->
+    <section class="section work" id="work" aria-labelledby="workTitle">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-label"><span class="idx">02</span><span class="rule"></span><span>SELECTED WORK</span></div>
+          <div>
+            <h2 class="section-title" id="workTitle">不只看头衔，<br>看<em>怎么解问题</em>。</h2>
+            <p class="section-lead">三个可追溯的工程样本：把真实问题、技术判断与落地结果放在同一张桌面上。</p>
+          </div>
+        </div>
+
+        <div class="section-body">
+          <div class="case-stack">
+            <article class="case-card reveal">
+              <div class="case-rail">
+                <span class="case-no">CASE 01</span>
+                <span class="case-domain">端侧硬件 × 多模态 Agent</span>
+                <span class="case-year">2026 · 真机验证</span>
+              </div>
+              <div class="case-main">
+                <h3>让键盘读懂心情：ESP32-S3 上的端到端硬件开发</h3>
+                <p class="case-summary">给一块正在使用的 AI 键盘增加「语音 → 情绪识别 → 五色灯效」。真正的难点不是调用模型，而是让 AI 在 1 万行固件里改得准、可验证、不烧砖。</p>
+                <div class="case-blocks">
+                  <div class="case-block">
+                    <h4>问题</h4>
+                    <p>键盘基于 ESP32-S3，音频、灯效、电源、协议多套子系统交织；直接让 AI 改固件，容易猜错 GPIO、静默改分区，烧错一次就是砖。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>技术判断</h4>
+                    <p>把固件与三个 Agent Skill 分成「代码 / 硬件事实 / 工具链 / 流程」四个权威；写码前冻结 36 字节 EIMR 协议和不可碰红线，复用原语音键的音频通道；先在电脑跑宿主测试，再只读审计、人工确认烧录。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>落地结果</h4>
+                    <p>5 种心情灯效在真机跑通，电脑端同步显示转写、标签与置信度；未联网、短按、超时、抢断等异常路径逐项验收。新增 3 组测试与原 60 项一起转绿，AI 只在人工授权后烧录。</p>
+                  </div>
+                </div>
+                <div class="case-foot">
+                  <div class="case-metrics">
+                    <span><strong>36 B</strong>协议先冻结</span>
+                    <span><strong>63 项</strong>宿主测试转绿</span>
+                    <span><strong>5 种</strong>灯效真机验收</span>
+                  </div>
+                  <div class="case-links">
+                    <a class="case-link" href="https://mp.weixin.qq.com/s/0LNMgevGjRX6EHhkcXLEdg" target="_blank" rel="noopener noreferrer">阅读工程实录 ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case-card reveal">
+              <div class="case-rail">
+                <span class="case-no">CASE 02</span>
+                <span class="case-domain">前端产品 × 流式 AI</span>
+                <span class="case-year">2026 · 已上线</span>
+              </div>
+              <div class="case-main">
+                <h3>一个网页跑通会议全链路：Meeting Recorder</h3>
+                <p class="case-summary">线上开会只能听、散会抓不住结论，传统会议机器人又要装插件、存数据。我把它做成一个不装插件、不设后台数据库的纯前端网页。</p>
+                <div class="case-blocks">
+                  <div class="case-block">
+                    <h4>问题</h4>
+                    <p>会议内容敏感、场景碎片化：手机录不到远端音频，手动记笔记会漏听；如果再加一台服务器和数据库，隐私与部署成本都会上升。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>技术判断</h4>
+                    <p>选 Vue 3 + Vite 纯前端，不设后台数据库；用户自带 AI Key，会议内容只发往自己配置的服务。按 SDD 先写需求、技术设计与验收标准，再接流式 ASR、结构化纪要和 Canvas 白板；导出同时支持本地 Markdown 与飞书云文档。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>落地结果</h4>
+                    <p>打开网页即可完成实时转写、自动纪要、基于全文的会议问答、笔记白板与归档；配套部署只需静态文件加轻量转发代理，不保留会议内容。</p>
+                  </div>
+                </div>
+                <div class="case-foot">
+                  <div class="case-metrics">
+                    <span><strong>5 大</strong>能力一条链路</span>
+                    <span><strong>0 插件</strong>打开即用</span>
+                    <span><strong>0 留存</strong>不设后台数据库</span>
+                  </div>
+                  <div class="case-links">
+                    <a class="case-link" href="https://asr.cyrilcao.com" target="_blank" rel="noopener noreferrer">打开线上应用 ↗</a>
+                    <a class="case-link" href="https://mp.weixin.qq.com/s/nG1v3NpX9m0nPrBSoAEVAQ" target="_blank" rel="noopener noreferrer">阅读开发复盘 ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case-card reveal">
+              <div class="case-rail">
+                <span class="case-no">CASE 03</span>
+                <span class="case-domain">民航通信 × 高可用架构</span>
+                <span class="case-year">2025 · 体系拆解</span>
+              </div>
+              <div class="case-main">
+                <h3>航空通信高可用容灾：把「不能断」拆成可设计的系统</h3>
+                <p class="case-summary">民航地空通信中断，影响的是安全与运行连续性。难点不在单点技术，而在让架构冗余、故障流程与智能运维彼此咬合。</p>
+                <div class="case-blocks">
+                  <div class="case-block">
+                    <h4>问题</h4>
+                    <p>单点依赖、抗干扰能力不足、应急切换失效，是航空通信系统的三类典型脆弱性；如果冗余只是堆设备，关键时刻仍然可能「有备份、切不过去」。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>技术判断</h4>
+                    <p>以「架构冗余—流程闭环—智能运维」三位一体拆解：冗余遵循物理隔离 + 逻辑独立，多链路按质量动态切换；故障处置接入 ITIL 五步闭环与 PDCA 复盘；AIOps 从指标、告警和预测切入，定位为增强人工决策而非替代。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>体系输出</h4>
+                    <p>形成覆盖系统冗余、链路切换、优雅降级、监控告警与 AIOps 演进的高可用容灾框架，给出可用性指标、告警分级与自动化派单的可执行路径，目标支撑 99.999% 可用性。</p>
+                  </div>
+                </div>
+                <div class="case-foot">
+                  <div class="case-metrics">
+                    <span><strong>3 位一体</strong>架构 · 流程 · 智能</span>
+                    <span><strong>5 步闭环</strong>ITIL 故障管理</span>
+                    <span><strong>99.999%</strong>可用性目标</span>
+                  </div>
+                  <div class="case-links">
+                    <a class="case-link" href="https://mp.weixin.qq.com/s/jLl_T13XjbvsXMxBIljsrQ" target="_blank" rel="noopener noreferrer">阅读架构拆解 ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="case-frameworks reveal">
+            <div class="cf-head"><span>FRAMEWORKS / 可复用框架</span><span>从具体问题里抽象出来的决策工具</span></div>
+            <div class="cf-grid">
+              <a class="cf-card" href="https://mp.weixin.qq.com/s/nZ7uSEVGFz-WZzp5gPQeRQ" target="_blank" rel="noopener noreferrer">
+                <span class="cf-kicker">AGENT GOVERNANCE</span>
+                <h3>Agent Skills 工程三件套</h3>
+                <p>把架构师看重的工程纪律拆成流程编排、可组合控制与质量门禁，让 Agent 的每一步都有证据，而不是靠临场发挥。</p>
+                <span class="cf-go">查看原文 ↗</span>
+              </a>
+              <a class="cf-card" href="https://mp.weixin.qq.com/s/77ZykqKqcEOwrU4H30NriA" target="_blank" rel="noopener noreferrer">
+                <span class="cf-kicker">ARCHITECTURE DECISION</span>
+                <h3>企业智能体部署决策地图</h3>
+                <p>面对五类企业场景，用 TCO、系统边界与本体工程回答「买服务还是造轮子」，把技术选型变成可解释的决策。</p>
+                <span class="cf-go">查看原文 ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 证书与资质 ===== -->
     <section class="section credentials" id="credentials" aria-labelledby="credentialsTitle">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-label"><span class="idx">02</span><span class="rule"></span><span>CREDENTIALS</span></div>
+          <div class="section-label"><span class="idx">03</span><span class="rule"></span><span>CREDENTIALS</span></div>
           <div>
-            <h2 class="section-title" id="credentialsTitle">每一张证书，<br>都是一次<em>重新学习</em>。</h2>
-            <p class="section-lead">从人工智能三级、二级到高级技师（一级），每一张证书都是一次重新学习；也把学到的内容放回真实问题里检验。</p>
+            <h2 class="section-title" id="credentialsTitle">证书是门槛，<br>判断力才是<em>作品</em>。</h2>
+            <p class="section-lead">这些证书构成我的知识底盘；真正定义我的，是把知识放进真实系统、做出取舍并交付结果的判断力。</p>
           </div>
         </div>
 
@@ -2037,7 +2301,7 @@
             <div class="cred-strip-item">
               <div class="cs-label">EDUCATION / 教育</div>
               <div class="cs-main">同济大学 · 数学与应用数学</div>
-              <div class="cs-sub">毕业于数学与应用数学系</div>
+              <div class="cs-sub">思维底座：抽象建模 · 约束分析 · 系统判断</div>
             </div>
             <div class="cred-strip-item">
               <div class="cs-label">LANGUAGES / 语言</div>
@@ -2047,7 +2311,7 @@
             <div class="cred-strip-item">
               <div class="cs-label">COMMUNITY / 社区</div>
               <div class="cs-main">腾讯云架构师技术同盟 · 上海理事</div>
-              <div class="cs-sub">参与上海地区技术交流与社区共建</div>
+              <div class="cs-sub">技术交流之外，我更看重把工程实践讲清楚</div>
             </div>
             <div class="cred-strip-item">
               <div class="cs-label">MORE HONORS / 其他荣誉</div>
@@ -2067,118 +2331,123 @@
       </div>
     </section>
 
-    <!-- ===== 03 能力罗盘 ===== -->
+    <!-- ===== 04 能力体系 ===== -->
     <section class="section capabilities" id="capabilities" aria-labelledby="capabilitiesTitle">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-label"><span class="idx">03</span><span class="rule"></span><span>CAPABILITIES</span></div>
+          <div class="section-label"><span class="idx">04</span><span class="rule"></span><span>CAPABILITIES</span></div>
           <div>
-            <h2 class="section-title" id="capabilitiesTitle">在高可靠现场打底，<br>在变化里<em>快速落地</em>。</h2>
-            <p class="section-lead">从民航地空通信、通信调度，到项目管理、AI 与信息安全——五个关键词，同一种做事方式：先稳住，再学习，然后把它做成。</p>
+            <h2 class="section-title" id="capabilitiesTitle">把数学的严谨，<br>变成系统的<em>确定性</em>。</h2>
+            <p class="section-lead">五个能力维度不是并列的标签：数学建模是底座，民航地空通信与通信调度是专业现场，AI 工程化、架构安全与项目交付是向外延伸的解法。</p>
           </div>
         </div>
 
         <div class="section-body">
           <div class="cap-layout reveal">
             <div class="cap-tabs" role="tablist" aria-label="能力维度" aria-orientation="vertical">
-              <button class="cap-tab" type="button" role="tab" id="tab-comms" aria-selected="true" aria-controls="panel-comms" tabindex="0" data-index="01">
-                <span class="tab-no">01</span><span class="tab-name">通信与调度</span><span class="tab-arrow" aria-hidden="true">↗</span>
+              <button class="cap-tab" type="button" role="tab" id="tab-math" aria-selected="true" aria-controls="panel-math" tabindex="0" data-index="01">
+                <span class="tab-no">01</span><span class="tab-name">数学建模</span><span class="tab-arrow" aria-hidden="true">↗</span>
               </button>
-              <button class="cap-tab" type="button" role="tab" id="tab-pm" aria-selected="false" aria-controls="panel-pm" tabindex="-1" data-index="02">
-                <span class="tab-no">02</span><span class="tab-name">项目管理</span><span class="tab-arrow" aria-hidden="true">↗</span>
+              <button class="cap-tab" type="button" role="tab" id="tab-comms" aria-selected="false" aria-controls="panel-comms" tabindex="-1" data-index="02">
+                <span class="tab-no">02</span><span class="tab-name">通信与调度</span><span class="tab-arrow" aria-hidden="true">↗</span>
               </button>
               <button class="cap-tab" type="button" role="tab" id="tab-ai" aria-selected="false" aria-controls="panel-ai" tabindex="-1" data-index="03">
-                <span class="tab-no">03</span><span class="tab-name">AI 实践</span><span class="tab-arrow" aria-hidden="true">↗</span>
+                <span class="tab-no">03</span><span class="tab-name">AI 工程化</span><span class="tab-arrow" aria-hidden="true">↗</span>
               </button>
               <button class="cap-tab" type="button" role="tab" id="tab-sec" aria-selected="false" aria-controls="panel-sec" tabindex="-1" data-index="04">
-                <span class="tab-no">04</span><span class="tab-name">安全与架构</span><span class="tab-arrow" aria-hidden="true">↗</span>
+                <span class="tab-no">04</span><span class="tab-name">架构与安全</span><span class="tab-arrow" aria-hidden="true">↗</span>
               </button>
-              <button class="cap-tab" type="button" role="tab" id="tab-community" aria-selected="false" aria-controls="panel-community" tabindex="-1" data-index="05">
-                <span class="tab-no">05</span><span class="tab-name">社区与连接</span><span class="tab-arrow" aria-hidden="true">↗</span>
+              <button class="cap-tab" type="button" role="tab" id="tab-pm" aria-selected="false" aria-controls="panel-pm" tabindex="-1" data-index="05">
+                <span class="tab-no">05</span><span class="tab-name">项目交付</span><span class="tab-arrow" aria-hidden="true">↗</span>
               </button>
             </div>
 
             <div class="cap-panel-wrap">
-              <div class="cap-panel" role="tabpanel" id="panel-comms" aria-labelledby="tab-comms">
-                <div class="cap-kicker"><span>AVIATION COMMUNICATION &amp; DISPATCH</span><span class="count"><span id="tabIndex">01</span> / 05</span></div>
-                <h3>高可靠现场，先稳住再优化。</h3>
-                <p class="cap-desc">我专精于民航地空通信与通信调度领域。这是一个对稳定性、响应速度与协同精度要求极高的场景，也塑造了我面对复杂系统时的基本判断。</p>
+              <div class="cap-panel" role="tabpanel" id="panel-math" aria-labelledby="tab-math">
+                <div class="cap-kicker"><span>MATHEMATICAL MODELING</span><span class="count"><span id="tabIndex">01</span> / 05</span></div>
+                <h3>先建模，再动手。</h3>
+                <p class="cap-desc">同济大学数学与应用数学系的训练，给了我处理复杂问题的底层方式：把现实抽象成结构，再在约束里找解。</p>
                 <ul class="cap-list">
-                  <li>专精民航地空通信与通信调度，关注通信链路、调度协同与安全边界之间的配合。</li>
-                  <li>在高可靠场景里，先明确边界与预案，再谈效率与优化；不让“差不多”进入关键环节。</li>
-                  <li>把这套现场方法带进项目管理与 AI 实践：先保证可用，再持续迭代。</li>
+                  <li>先拆变量、约束与目标：通信链路可靠性、项目资源边界、AI 概率误差，本质都是同一类建模题。</li>
+                  <li>用概率与统计判断 AI 的确定性与边界：理解模型为什么会产生误差，也知道哪些结论可以信、哪些需要验证。</li>
+                  <li>习惯把工程问题写成可推演的结构，再决定用什么工具、走哪条路径，而不是先堆方案。</li>
+                </ul>
+                <div class="chips">
+                  <span class="chip">抽象建模</span>
+                  <span class="chip">约束分析</span>
+                  <span class="chip">概率思维</span>
+                  <span class="chip">第一性原理</span>
+                </div>
+              </div>
+
+              <div class="cap-panel" role="tabpanel" id="panel-comms" aria-labelledby="tab-comms" hidden>
+                <div class="cap-kicker"><span>AVIATION COMMUNICATION &amp; DISPATCH</span><span class="count">02 / 05</span></div>
+                <h3>高可靠现场，把确定性做出来。</h3>
+                <p class="cap-desc">专精于民航地空通信与通信调度领域。这是一个对稳定性、实时性与协同精度要求极高的场景，也塑造了我面对复杂系统时的基本判断。</p>
+                <ul class="cap-list">
+                  <li>熟悉民航地空通信链路、通信调度协同与安全边界之间的关系，习惯从失效模式反推设计。</li>
+                  <li>在高可靠场景里，先明确边界、冗余与预案，再谈效率与优化；关键环节不接受“差不多”。</li>
+                  <li>把这套现场方法带进系统架构与 AI 工程：先保证可用、可回退，再持续演进。</li>
                 </ul>
                 <div class="chips">
                   <span class="chip">民航地空通信</span>
                   <span class="chip">通信调度</span>
-                  <span class="chip">高可靠协同</span>
-                  <span class="chip">稳定优先</span>
+                  <span class="chip">高可用</span>
+                  <span class="chip">容灾与降级</span>
+                </div>
+              </div>
+
+              <div class="cap-panel" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" hidden>
+                <div class="cap-kicker"><span>AI ENGINEERING</span><span class="count">03 / 05</span></div>
+                <h3>把 AI 放进工程约束里。</h3>
+                <p class="cap-desc">关注的不只是“模型能做什么”，而是怎样让 Agent 在真实仓库、真实设备与真实流程里可靠地交付。</p>
+                <ul class="cap-list">
+                  <li>用 Agent Skills 工程三件套、SDD 与质量门禁约束 AI 开发流程，让每一步都有证据、可回滚。</li>
+                  <li>实践覆盖端到端硬件改造、会议转写产品、智能体部署决策与多模态创作，从协议冻结到真机验收完整走通。</li>
+                  <li>人工智能训练师高级技师（一级）；持续把一线判断写成可复用的方法，而不是停留在工具测评。</li>
+                </ul>
+                <div class="chips">
+                  <span class="chip">Agent Skills</span>
+                  <span class="chip">SDD</span>
+                  <span class="chip">端到端硬件</span>
+                  <span class="chip">智能体部署决策</span>
+                  <span class="chip">多模态实践</span>
+                </div>
+              </div>
+
+              <div class="cap-panel" role="tabpanel" id="panel-sec" aria-labelledby="tab-sec" hidden>
+                <div class="cap-kicker"><span>ARCHITECTURE, SRE &amp; SECURITY</span><span class="count">04 / 05</span></div>
+                <h3>让系统跑得快，也扛得住。</h3>
+                <p class="cap-desc">从航空通信高可用容灾到 SRE 工程实践，我用架构、流程与可观测性共同定义一个系统是否可靠。</p>
+                <ul class="cap-list">
+                  <li>以「架构冗余—流程闭环—智能运维」拆解高可用：物理隔离 + 逻辑独立、多链路冗余、优雅降级。</li>
+                  <li>关注 SRE 工程实践、监控告警、故障复盘与 AIOps 人机协同，让可靠性可以被设计和验证。</li>
+                  <li>信息安全工程师与 ISC2 CC 的知识底座，把威胁建模、权限边界与数据最小化前置到方案阶段。</li>
+                </ul>
+                <div class="chips">
+                  <span class="chip">高可用容灾</span>
+                  <span class="chip">优雅降级</span>
+                  <span class="chip">SRE</span>
+                  <span class="chip">威胁建模</span>
+                  <span class="chip">ISC2 CC</span>
                 </div>
               </div>
 
               <div class="cap-panel" role="tabpanel" id="panel-pm" aria-labelledby="tab-pm" hidden>
-                <div class="cap-kicker"><span>PROJECT MANAGEMENT</span><span class="count">02 / 05</span></div>
-                <h3>让目标、边界和节奏都清楚。</h3>
-                <p class="cap-desc">项目管理的价值，不是多写几份文档，而是在不确定里建立共同语言，让团队知道下一步往哪里走。</p>
+                <div class="cap-kicker"><span>PROJECT DELIVERY</span><span class="count">05 / 05</span></div>
+                <h3>在不确定里，把事推进到结果。</h3>
+                <p class="cap-desc">项目管理的价值不是多写文档，而是在资源、时间与风险之间做取舍，让团队知道下一步往哪走。</p>
                 <ul class="cap-list">
-                  <li>以信息系统项目管理师与 PMP 的知识体系，把高可靠现场的习惯带进目标拆解、风险识别与闭环推进。</li>
-                  <li>在多方协作中，把模糊需求翻译成可执行的计划。</li>
-                  <li>关注交付质量，也关注过程能否被复用和持续。</li>
+                  <li>以信息系统项目管理师（软考高级）与 PMP 的知识体系，把现场经验转成目标拆解、风险识别与闭环推进。</li>
+                  <li>在多方协作中把模糊需求翻译成可执行的计划，先定义验收标准，再安排节奏。</li>
+                  <li>强调可验证的交付：每个阶段都有产物、有检查点，也有能复用的复盘。</li>
                 </ul>
                 <div class="chips">
                   <span class="chip">信息系统项目管理师</span>
                   <span class="chip">PMP</span>
                   <span class="chip">目标拆解</span>
-                  <span class="chip">风险识别</span>
-                </div>
-              </div>
-
-              <div class="cap-panel" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" hidden>
-                <div class="cap-kicker"><span>AI IN PRACTICE</span><span class="count">03 / 05</span></div>
-                <h3>不追概念，先找真实落点。</h3>
-                <p class="cap-desc">从人工智能三级、二级到高级技师（一级），再到竞赛与社区现场，我持续把“会用”变成“用对”。</p>
-                <ul class="cap-list">
-                  <li>理解数据、模型与场景之间的关系，关注 AI 工具的能力边界。</li>
-                  <li>在 2025 上海市专项职业技能大赛中获人工智能训练师三等奖，在腾讯黑客松等现场持续练手。</li>
-                  <li>更关心 AI 能否真正节省时间、提升质量，而不是停留在演示；遇到新工具，先动手做一个最小可用的版本。</li>
-                </ul>
-                <div class="chips">
-                  <span class="chip">人工智能训练师 · 一级</span>
-                  <span class="chip">2025 市赛三等奖</span>
-                  <span class="chip">腾讯黑客松</span>
-                </div>
-              </div>
-
-              <div class="cap-panel" role="tabpanel" id="panel-sec" aria-labelledby="tab-sec" hidden>
-                <div class="cap-kicker"><span>SECURITY &amp; ARCHITECTURE</span><span class="count">04 / 05</span></div>
-                <h3>让系统跑得快，也走得稳。</h3>
-                <p class="cap-desc">安全不是上线前的最后一道检查，而应该成为方案设计时就存在的视角。</p>
-                <ul class="cap-list">
-                  <li>具备信息安全工程师与 ISC2 CC 的知识底座，关注风险识别与安全边界。</li>
-                  <li>从架构视角理解技术选型，在效率、成本与安全之间寻找平衡。</li>
-                  <li>把安全意识前置到方案设计，而不是等问题发生后再补救。</li>
-                </ul>
-                <div class="chips">
-                  <span class="chip">信息安全工程师</span>
-                  <span class="chip">ISC2 CC</span>
-                  <span class="chip">腾讯云架构师技术同盟</span>
-                </div>
-              </div>
-
-              <div class="cap-panel" role="tabpanel" id="panel-community" aria-labelledby="tab-community" hidden>
-                <div class="cap-kicker"><span>COMMUNITY &amp; CONNECTION</span><span class="count">05 / 05</span></div>
-                <h3>一个人走得快，一群人走得远。</h3>
-                <p class="cap-desc">技术社区对我来说不是“曝光”，而是一个持续校准认知、认识同行、交换方法的地方。</p>
-                <ul class="cap-list">
-                  <li>担任腾讯云架构师技术同盟上海理事，参与上海地区技术社区交流与共建。</li>
-                  <li>在佘山交流、架构师闭门会、SACC 与黑客松现场，持续和同行交换工具箱。</li>
-                  <li>以「AI大眼萌」为统一署名写公众号，把工具实测、技术拆解和踩坑复盘写成可复用的文章。</li>
-                </ul>
-                <div class="chips">
-                  <span class="chip">上海理事</span>
-                  <span class="chip">公众号「AI大眼萌」</span>
-                  <span class="chip">英语 CET-6</span>
-                  <span class="chip">法语 CFT4</span>
+                  <span class="chip">风险闭环</span>
+                  <span class="chip">验收标准</span>
                 </div>
               </div>
             </div>
@@ -2187,14 +2456,63 @@
       </div>
     </section>
 
-    <!-- ===== 04 持续在场 ===== -->
+    <!-- ===== 05 知识图谱 ===== -->
+    <section class="section knowledge" id="knowledge" aria-labelledby="knowledgeTitle">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-label"><span class="idx">05</span><span class="rule"></span><span>KNOWLEDGE MAP</span></div>
+          <div>
+            <h2 class="section-title" id="knowledgeTitle">写作不是堆叠，<br>是一张<em>知识网络</em>。</h2>
+            <p class="section-lead">把 89 篇可检索文章归为 6 个主题簇，再映射到 7 个理论与能力维度。连线宽度代表文章篇数；点选主题，查看它贡献了什么。</p>
+          </div>
+        </div>
+
+        <div class="section-body">
+          <div class="kmap-stats reveal">
+            <div class="kmap-stat"><strong>89</strong><span>篇可检索文章</span></div>
+            <div class="kmap-stat"><strong>6</strong><span>个文章主题簇</span></div>
+            <div class="kmap-stat"><strong>7</strong><span>个理论 / 能力维度</span></div>
+            <div class="kmap-stat"><strong>17</strong><span>条贡献连线</span></div>
+          </div>
+
+          <div class="kmap-card reveal">
+            <div class="kmap-head">
+              <div>
+                <span class="kmap-kicker">ARTICLE CONTRIBUTION → THEORETICAL DIMENSIONS</span>
+                <h3>从文章贡献到理论维度</h3>
+              </div>
+              <div class="kmap-legend">
+                <span><i class="lg-left"></i>文章主题</span>
+                <span><i class="lg-right"></i>理论 / 能力维度</span>
+                <span>单位：篇</span>
+              </div>
+            </div>
+
+            <div class="kmap-scroll" tabindex="0" aria-label="知识图谱，可左右滑动查看">
+              <svg id="sankey" viewBox="45 0 930 566" role="img" aria-labelledby="sankeyTitle sankeyDesc">
+                <title id="sankeyTitle">文章主题到理论维度的 Sankey 图</title>
+                <desc id="sankeyDesc">89 篇可检索文章从 6 个文章主题簇流向 7 个理论维度，连线宽度表示文章篇数。</desc>
+              </svg>
+            </div>
+            <p class="kmap-swipe-hint">← 左右滑动查看完整图谱 →</p>
+
+            <div class="kmap-topics" id="kmapTopics" role="tablist" aria-label="选择文章主题"></div>
+            <div class="kmap-detail" id="kmapDetail" aria-live="polite"></div>
+          </div>
+
+          <p class="kmap-note">口径：基于公众号后台导出的 93 条发表记录，剔除 1 条失效记录并合并 3 条重复截断摘要后为 89 篇；每篇按主主题归入一个簇，再按内容贡献拆分到理论维度，连线宽度按篇数计。数据与原文链接可在下方「文章」区核对。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 06 在场经历 ===== -->
     <section class="section journey" id="journey" aria-labelledby="journeyTitle">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-label"><span class="idx">04</span><span class="rule"></span><span>JOURNEY</span></div>
+          <div class="section-label"><span class="idx">06</span><span class="rule"></span><span>JOURNEY</span></div>
           <div>
-            <h2 class="section-title" id="journeyTitle">持续在场，<br><em>持续更新</em>。</h2>
-            <p class="section-lead">2025—2026 的学习、比赛与现场。没有突然开窍的时刻，只有一次次到场、动手和复盘。</p>
+            <h2 class="section-title" id="journeyTitle">判断力，<br>来自一次次<em>到场</em>。</h2>
+            <p class="section-lead">2025—2026 的工程实践、比赛与现场：每一次到场，都是把“想法”推进成“结果”的过程。</p>
           </div>
         </div>
 
@@ -2207,6 +2525,24 @@
                 <div class="year-label">NOW / 进行时</div>
               </div>
               <div class="year-entries">
+                <article class="j-item">
+                  <div class="j-date">2026.09</div>
+                  <div>
+                    <h3 class="j-title">EasyInput 键盘「心情灯效」真机跑通</h3>
+                    <p class="j-desc">用 1 个固件 + 3 个 Agent Skill 完成端到端硬件开发：冻结 36 字节 EIMR 协议，63 项宿主测试转绿，5 种心情灯效通过真机验收。</p>
+                  </div>
+                  <span class="j-tag live">工程</span>
+                </article>
+
+                <article class="j-item">
+                  <div class="j-date">2026.07</div>
+                  <div>
+                    <h3 class="j-title">Meeting Recorder 上线</h3>
+                    <p class="j-desc">纯前端、不装插件、不设后台数据库的会议网页：实时转写、自动纪要、全文问答、白板与归档五条链路跑通。</p>
+                  </div>
+                  <span class="j-tag live">上线</span>
+                </article>
+
                 <article class="j-item">
                   <div class="j-date">2026.11</div>
                   <div>
@@ -2341,11 +2677,11 @@
       </div>
     </section>
 
-    <!-- ===== 05 现场 ===== -->
+    <!-- ===== 07 现场 ===== -->
     <section class="section gallery" id="gallery" aria-labelledby="galleryTitle">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-label"><span class="idx">05</span><span class="rule"></span><span>ON SITE</span></div>
+          <div class="section-label"><span class="idx">07</span><span class="rule"></span><span>ON SITE</span></div>
           <div>
             <h2 class="section-title" id="galleryTitle">在现场，<br>和同行<em>交换工具箱</em>。</h2>
             <p class="section-lead">技术社区、行业交流、学习现场与荣誉时刻。点开任意一张，看看当时的切片。</p>
@@ -2467,14 +2803,14 @@
       </div>
     </section>
 
-    <!-- ===== 06 公众号写作 ===== -->
+    <!-- ===== 08 公众号写作 ===== -->
     <section class="section writing" id="writing" aria-labelledby="writingTitle">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-label"><span class="idx">06</span><span class="rule"></span><span>WRITING</span></div>
+          <div class="section-label"><span class="idx">08</span><span class="rule"></span><span>WRITING</span></div>
           <div>
-            <h2 class="section-title" id="writingTitle">把踩过的坑，<br>写成<em>可复用的方法</em>。</h2>
-            <p class="section-lead">主理微信公众号「AI大眼萌」。从 AI 编程、工具实测到 Agent 与架构实践，持续把动手过程整理成可以照着走的文章。</p>
+            <h2 class="section-title" id="writingTitle">把工程判断，<br>写成<em>可复用的方法</em>。</h2>
+            <p class="section-lead">主理微信公众号「AI大眼萌」。围绕民航通信、Agent 工程、SRE 架构、企业 AI 决策与多模态实践，把一线判断整理成可追溯、可复用的文章；上图知识图谱即由这些文章聚类而成。</p>
           </div>
         </div>
 
@@ -2676,16 +3012,16 @@
       </div>
     </section>
 
-    <!-- ===== 07 联系 ===== -->
+    <!-- ===== 09 联系 ===== -->
     <section class="contact" id="contact" aria-labelledby="contactTitle">
       <div class="wrap">
-        <div class="section-label"><span class="idx">07</span><span class="rule"></span><span>CONTACT</span></div>
+        <div class="section-label"><span class="idx">09</span><span class="rule"></span><span>CONTACT</span></div>
 
         <div class="contact-grid">
           <div class="reveal">
             <h2 class="contact-title" id="contactTitle">保持连接，<br>一起<em>交换工具箱</em>。</h2>
-            <p class="contact-lead">想聊民航地空通信、通信调度、项目管理或 AI 落地，或上海技术社区的活动？欢迎发邮件，或在 GitHub、CSDN 找到我。</p>
-            <p class="contact-small">公开邮箱与社交账号见右侧名片；扫码关注微信公众号「AI大眼萌」，主要更新 AI 工具实测、技术拆解与踩坑复盘。</p>
+            <p class="contact-lead">想聊民航地空通信与通信调度、Agent 工程、系统架构，或 AI 在真实业务里的落地？欢迎发邮件，或在 GitHub、CSDN 找到我。</p>
+            <p class="contact-small">公开邮箱与社交账号见右侧名片；扫码关注微信公众号「AI大眼萌」，主要更新 AI 工程实践、架构拆解与工具实测。</p>
 
             <div class="contact-actions">
               <a class="btn btn-paper" href="mailto:506199758@qq.com">发邮件聊聊 <span class="arrow" aria-hidden="true">↗</span></a>
@@ -2702,18 +3038,18 @@
             <div class="contact-topics" aria-label="可以聊的话题">
               <span class="chip">民航地空通信</span>
               <span class="chip">通信调度</span>
-              <span class="chip">项目管理</span>
-              <span class="chip">AI 工具落地</span>
-              <span class="chip">信息安全</span>
+              <span class="chip">Agent 工程</span>
+              <span class="chip">系统架构</span>
+              <span class="chip">数学与 AI</span>
+              <span class="chip">项目交付</span>
               <span class="chip">上海技术社区</span>
-              <span class="chip">公众号写作</span>
             </div>
           </div>
 
           <aside class="contact-card reveal" aria-label="轻量名片">
             <div class="cc-head"><span>LIGHT CARD / 轻量名片</span><span>NO. 2026</span></div>
             <h3>AI大眼萌</h3>
-            <p class="cc-role">Cyril · 民航地空通信 × 通信调度 · 项目与 AI</p>
+            <p class="cc-role">Cyril · 数学底子 × 通信现场 × AI 工程</p>
             <dl class="cc-list">
               <div class="cc-row"><dt>坐标</dt><dd>上海</dd></div>
               <div class="cc-row"><dt>专精</dt><dd>民航地空通信 · 通信调度</dd></div>
@@ -2729,7 +3065,7 @@
               <div class="cc-qr-copy">
                 <span class="cc-qr-kicker">WECHAT / 微信</span>
                 <strong>扫码关注「AI大眼萌」</strong>
-                <p>微信扫一扫，获取 AI 工具实测、技术拆解与踩坑复盘。</p>
+                <p>微信扫一扫，获取 AI 工程实践、架构拆解与工具实测。</p>
               </div>
             </div>
             <div class="cc-foot">
@@ -2742,7 +3078,7 @@
     </section>
 
     <!-- 用于“复制个人简介”的文本 -->
-    <p id="bioText" hidden>AI大眼萌（Cyril）｜坐标上海，毕业于同济大学数学与应用数学系，专精于民航地空通信与通信调度领域。信息系统项目管理师、人工智能训练师（高级技师/一级）、PMP、信息安全工程师、ISC2 CC；腾讯云架构师技术同盟上海理事；英语 CET-6、法语 CFT4。微信公众号「AI大眼萌」；邮箱 506199758@qq.com；GitHub：https://github.com/caoxiaoye ；CSDN：https://blog.csdn.net/caoxiaoye 。</p>
+    <p id="bioText" hidden>AI大眼萌（Cyril）｜毕业于同济大学数学与应用数学系，专精于民航地空通信与通信调度领域；用数学建模与系统思维做工程判断，实践覆盖 AI 工程化、架构与安全、项目交付。信息系统项目管理师、人工智能训练师（高级技师/一级）、PMP、信息安全工程师、ISC2 CC；腾讯云架构师技术同盟上海理事；英语 CET-6、法语 CFT4。微信公众号「AI大眼萌」；邮箱 506199758@qq.com；GitHub：https://github.com/caoxiaoye ；CSDN：https://blog.csdn.net/caoxiaoye 。</p>
   </main>
 
   <!-- ===== 页脚 ===== -->
@@ -2755,9 +3091,11 @@
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <a href="#about">关于我</a>
-          <a href="#credentials">证书与能力</a>
-          <a href="#capabilities">能力罗盘</a>
-          <a href="#journey">持续在场</a>
+          <a href="#work">工程案例</a>
+          <a href="#credentials">证书与资质</a>
+          <a href="#capabilities">能力体系</a>
+          <a href="#knowledge">知识图谱</a>
+          <a href="#journey">在场经历</a>
           <a href="#gallery">现场</a>
           <a href="#writing">文章</a>
           <a href="#contact">联系</a>
@@ -2765,7 +3103,7 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 AI大眼萌 · 个人主页</span>
-        <span class="note">内容依据本人提供资料、2025—2026 年度总结与公众号后台数据整理；真实姓名、证书原件及证件信息不公开，部分照片中的姓名已做隐私处理。</span>
+        <span class="note">内容依据本人提供资料、2025—2026 年度总结、公众号文章与后台数据整理；真实姓名、工作单位、证书原件及证件信息不公开，部分照片中的姓名已做隐私处理。</span>
       </div>
     </div>
   </footer>
@@ -2924,6 +3262,322 @@
           activateTab(tabs[next], true);
         });
       });
+
+      /* ---------- 知识图谱：文章主题 → 理论维度 Sankey ---------- */
+      var KMAP = {
+        clusters: [
+          {
+            id: 'c1', no: '01', name: '通信与高可靠', count: 6, color: '#2f5d73',
+            desc: '从航空通信高可用容灾、SRE 到 6G 与 AI 融合、智简通信范式，关注的是同一件事：系统在极端条件下如何保持连续、可恢复、可演进。',
+            flows: [{ to: 'r1', v: 4 }, { to: 'r2', v: 2 }],
+            picks: [
+              ['航空通信系统的高可用容灾保障：架构设计、运维实践与 AIOps 展望', 'https://mp.weixin.qq.com/s/jLl_T13XjbvsXMxBIljsrQ'],
+              ['6G 与 AI 融合：未来通信技术的发展趋势与应用前景', 'https://mp.weixin.qq.com/s/NBCD1JCCbHspcC7anYQJqw']
+            ]
+          },
+          {
+            id: 'c2', no: '02', name: 'Agent 工程与治理', count: 16, color: '#cb471d',
+            desc: '从 Agent Skills、SDD、MCP 与 Harness 协议，到端到端硬件和会议应用，把「让 AI 写代码」升级为「让 AI 在约束下交付」。',
+            flows: [{ to: 'r3', v: 10 }, { to: 'r2', v: 4 }, { to: 'r5', v: 2 }],
+            picks: [
+              ['别再只让 AI 写代码了：架构师用 Agent Skills 三件套把工程纪律焊进流程', 'https://mp.weixin.qq.com/s/nZ7uSEVGFz-WZzp5gPQeRQ'],
+              ['我对键盘说了一句话，它把我的心情亮了出来｜端到端硬件开发实录', 'https://mp.weixin.qq.com/s/0LNMgevGjRX6EHhkcXLEdg']
+            ]
+          },
+          {
+            id: 'c3', no: '03', name: '数学·模型·认知', count: 9, color: '#7a5c2e',
+            desc: '用数学和第一性原理拆开大模型：从 QKV、注意力到下一词预测，也讨论知识抽象、结构化思维、模型对照与 AI4Science。',
+            flows: [{ to: 'r4', v: 7 }, { to: 'r7', v: 2 }],
+            picks: [
+              ['你以为 AI 在“理解”你？其实它只做了一道初中数学题', 'https://mp.weixin.qq.com/s/G3zjBGpSWMAVL3ERsil1pw'],
+              ['AI 与科学的双向革命：AI4Science 与 Science4AI 如何重塑未来？', 'https://mp.weixin.qq.com/s/eDy5q_Ss8Ivv2AqUBGhaDg']
+            ]
+          },
+          {
+            id: 'c4', no: '04', name: '企业 AI 与决策', count: 10, color: '#5c6b4f',
+            desc: '关注技术选型、ROI、产业政策与组织变革：企业 AI 为什么落不了地？智能体该买还是造？人在新的分工里靠什么立足？',
+            flows: [{ to: 'r5', v: 7 }, { to: 'r7', v: 3 }],
+            picks: [
+              ['95% 的企业 AI 项目没有回报：钱到底花错在哪儿了？', 'https://mp.weixin.qq.com/s/G8wnqIeOlWCNcgdXSUxaog'],
+              ['AI 从热潮到落地：企业 AI 的六道坎', 'https://mp.weixin.qq.com/s/-L-zk_fcUkSfQQvFJ9ngVg']
+            ]
+          },
+          {
+            id: 'c5', no: '05', name: 'AI 编程与工程实践', count: 21, color: '#9a4a3f',
+            desc: '从 Cursor、CodeBuddy、Coze 到 Ollama、MCP 与 LangChain，重点是工具背后的工程方式：怎么拆任务、怎么验证、怎么真正交付。',
+            flows: [{ to: 'r2', v: 4 }, { to: 'r3', v: 6 }, { to: 'r4', v: 2 }, { to: 'r6', v: 5 }, { to: 'r7', v: 4 }],
+            picks: [
+              ['不装插件、不连服务器：一个网页搞定录音转写、自动纪要与飞书归档', 'https://mp.weixin.qq.com/s/nG1v3NpX9m0nPrBSoAEVAQ'],
+              ['CodeBuddy Code 深度实战：从零构建智能电商推荐系统', 'https://mp.weixin.qq.com/s/qA2kUNimfmJNS3zZVGkpTA']
+            ]
+          },
+          {
+            id: 'c6', no: '06', name: '多模态创作与普及', count: 27, color: '#4d5d6e',
+            desc: '把 Seedance、SeeDream、数字人与 AI 音乐放进真实创作场景，也把 AI 翻译成普通人能上手的工具与方法——这是产品感，也是技术传播能力。',
+            flows: [{ to: 'r4', v: 2 }, { to: 'r6', v: 17 }, { to: 'r7', v: 8 }],
+            picks: [
+              ['一次抽卡无后期｜Seedance2.0 vs MAGI-2 15 秒带货广告实测', 'https://mp.weixin.qq.com/s/BH4Mw9W0qlRJqdshkvUZDA'],
+              ['陪娃学历史：用 Doubao-Seed-Evolving 做一个能逛的中华历史喵网站', 'https://mp.weixin.qq.com/s/rFopunslVQ_2r8XXJfmqaQ']
+            ]
+          }
+        ],
+        dims: [
+          { id: 'r1', name: '通信与网络理论', color: '#2f5d73' },
+          { id: 'r2', name: '系统架构与可靠性', color: '#223e33' },
+          { id: 'r3', name: '智能体工程与治理', color: '#cb471d' },
+          { id: 'r4', name: '数学建模与算法原理', color: '#7a5c2e' },
+          { id: 'r5', name: '技术决策与组织管理', color: '#5c6b4f' },
+          { id: 'r6', name: '产品与内容工程', color: '#9a4a3f' },
+          { id: 'r7', name: '技术传播与 AI 素养', color: '#4d5d6e' }
+        ]
+      };
+
+      (function initKnowledgeMap() {
+        var svg = doc.getElementById('sankey');
+        var topicsEl = doc.getElementById('kmapTopics');
+        var detailEl = doc.getElementById('kmapDetail');
+        if (!svg || !topicsEl || !detailEl) return;
+
+        var NS = 'http://www.w3.org/2000/svg';
+        var W = 1000, H = 566, top = 24, bottom = 24;
+        var leftX = 230, leftW = 12, rightX = 780, rightW = 12;
+        var gap = 14;
+        var total = 0;
+        var dimById = {};
+        KMAP.dims.forEach(function (d) { dimById[d.id] = d; d.count = 0; });
+
+        KMAP.clusters.forEach(function (c) {
+          total += c.count;
+          c.flows.forEach(function (f) { dimById[f.to].count += f.v; });
+        });
+
+        var chartH = H - top - bottom;
+        var nodeArea = chartH - gap * (KMAP.dims.length - 1);
+        var scale = nodeArea / total;
+        var rightTop = top;
+        var rightBottom = top + chartH;
+        var leftSpan = nodeArea + gap * (KMAP.clusters.length - 1);
+        var leftTop = top + (chartH - leftSpan) / 2;
+
+        var y = leftTop;
+        KMAP.clusters.forEach(function (c) {
+          c.h = c.count * scale;
+          c.y = y;
+          c.off = 0;
+          y += c.h + gap;
+        });
+
+        y = rightTop;
+        KMAP.dims.forEach(function (d) {
+          d.h = d.count * scale;
+          d.y = y;
+          d.off = 0;
+          y += d.h + gap;
+        });
+
+        function svgEl(tag, attrs, text) {
+          var el = doc.createElementNS(NS, tag);
+          if (attrs) {
+            Object.keys(attrs).forEach(function (key) { el.setAttribute(key, attrs[key]); });
+          }
+          if (text !== undefined) el.textContent = text;
+          return el;
+        }
+
+        var defs = svgEl('defs');
+        svg.appendChild(defs);
+
+        var flows = [];
+        KMAP.clusters.forEach(function (c, ci) {
+          c.flows.forEach(function (f) {
+            var d = dimById[f.to];
+            var h = f.v * scale;
+            var y0 = c.y + c.off;
+            var y1 = d.y + d.off;
+            c.off += h;
+            d.off += h;
+            flows.push({ from: c, to: d, v: f.v, h: h, y0: y0, y1: y1, ci: ci, fi: flows.filter(function (x) { return x.from === c; }).length });
+          });
+        });
+
+        flows.forEach(function (f) {
+          var grad = svgEl('linearGradient', {
+            id: 'kmap-grad-' + f.from.id + '-' + f.to.id,
+            x1: '0', y1: '0', x2: '1', y2: '0'
+          });
+          grad.appendChild(svgEl('stop', { offset: '0%', 'stop-color': f.from.color, 'stop-opacity': '0.82' }));
+          grad.appendChild(svgEl('stop', { offset: '100%', 'stop-color': f.to.color, 'stop-opacity': '0.88' }));
+          defs.appendChild(grad);
+        });
+
+        var flowLayer = svgEl('g', { 'aria-hidden': 'true' });
+        svg.appendChild(flowLayer);
+        var leftEdge = leftX + leftW;
+        var rightEdge = rightX;
+        var midX = (leftEdge + rightEdge) / 2;
+
+        flows.forEach(function (f) {
+          var y0 = f.y0, y1 = f.y1, h = f.h;
+          var d = [
+            'M', leftEdge, y0,
+            'C', midX, y0, midX, y1, rightEdge, y1,
+            'L', rightEdge, y1 + h,
+            'C', midX, y1 + h, midX, y0 + h, leftEdge, y0 + h,
+            'Z'
+          ].join(' ');
+          var path = svgEl('path', {
+            d: d,
+            fill: 'url(#kmap-grad-' + f.from.id + '-' + f.to.id + ')',
+            class: 'sankey-flow',
+            'data-from': f.from.id,
+            'data-to': f.to.id
+          });
+          path.appendChild(svgEl('title', null, f.from.name + ' → ' + f.to.name + '：' + f.v + ' 篇'));
+          flowLayer.appendChild(path);
+          f.el = path;
+        });
+
+        var nodesLayer = svgEl('g');
+        svg.appendChild(nodesLayer);
+        var nodeEls = [];
+
+        KMAP.clusters.forEach(function (c) {
+          var group = svgEl('g', { class: 'sankey-node', 'data-cid': c.id });
+          group.setAttribute('tabindex', '0');
+          group.setAttribute('role', 'button');
+          group.setAttribute('aria-label', '文章主题：' + c.name + '，' + c.count + ' 篇');
+          group.appendChild(svgEl('rect', {
+            x: 0, y: c.y - 7, width: leftX + leftW, height: c.h + 14,
+            fill: '#000', 'fill-opacity': '0.001'
+          }));
+          group.appendChild(svgEl('rect', {
+            x: leftX, y: c.y, width: leftW, height: c.h, rx: 2, fill: c.color
+          }));
+          group.appendChild(svgEl('text', {
+            x: leftX - 14, y: c.y + c.h / 2 - 3, 'text-anchor': 'end', class: 'sankey-label'
+          }, c.name));
+          group.appendChild(svgEl('text', {
+            x: leftX - 14, y: c.y + c.h / 2 + 13, 'text-anchor': 'end', class: 'sankey-count'
+          }, c.count + ' 篇'));
+          nodesLayer.appendChild(group);
+          c.nodeEl = group;
+          nodeEls.push({ el: group, type: 'c', id: c.id });
+        });
+
+        KMAP.dims.forEach(function (d) {
+          var group = svgEl('g', { class: 'sankey-node', 'data-did': d.id });
+          group.appendChild(svgEl('rect', {
+            x: rightX, y: d.y, width: rightW, height: d.h, rx: 2, fill: d.color
+          }));
+          group.appendChild(svgEl('text', {
+            x: rightX + rightW + 14, y: d.y + d.h / 2 - 3, class: 'sankey-label'
+          }, d.name));
+          group.appendChild(svgEl('text', {
+            x: rightX + rightW + 14, y: d.y + d.h / 2 + 13, class: 'sankey-count'
+          }, d.count + ' 篇'));
+          nodesLayer.appendChild(group);
+          d.nodeEl = group;
+          nodeEls.push({ el: group, type: 'd', id: d.id });
+        });
+
+        function setFocus(cid, did) {
+          var connectedDims = {};
+          if (cid && !did) {
+            KMAP.clusters.forEach(function (c) {
+              if (c.id !== cid) return;
+              c.flows.forEach(function (f) { connectedDims[f.to] = true; });
+            });
+          }
+          flows.forEach(function (f) {
+            var active = (!cid || f.from.id === cid) && (!did || f.to.id === did);
+            f.el.classList.toggle('is-active', active);
+            f.el.classList.toggle('is-dim', !active);
+          });
+          nodeEls.forEach(function (n) {
+            var active = true;
+            if (cid && did) {
+              active = (n.type === 'c' && n.id === cid) || (n.type === 'd' && n.id === did);
+            } else if (cid) {
+              active = (n.type === 'c' && n.id === cid) || (n.type === 'd' && connectedDims[n.id]);
+            }
+            n.el.classList.toggle('is-dim', !active);
+          });
+        }
+
+        var buttons = [];
+        var current = 0;
+
+        function applySelection(index) {
+          current = index;
+          var cluster = KMAP.clusters[index];
+          buttons.forEach(function (btn, i) {
+            btn.setAttribute('aria-selected', i === index ? 'true' : 'false');
+            btn.tabIndex = i === index ? 0 : -1;
+          });
+          var flowText = cluster.flows.map(function (f) {
+            return dimById[f.to].name + ' <b>' + f.v + ' 篇</b>';
+          }).join(' · ');
+          var picks = cluster.picks.map(function (p) {
+            return '<li><a href="' + p[1] + '" target="_blank" rel="noopener noreferrer">' + p[0] + '</a></li>';
+          }).join('');
+          detailEl.innerHTML =
+            '<div class="kd-main">' +
+              '<span class="kd-kicker">TOPIC ' + cluster.no + ' / ' + cluster.count + ' 篇文章</span>' +
+              '<h4>' + cluster.name + '</h4>' +
+              '<p class="kd-desc">' + cluster.desc + '</p>' +
+              '<div class="kd-flows"><b>理论贡献</b> · ' + flowText + '</div>' +
+            '</div>' +
+            '<div class="kd-articles">' +
+              '<span class="kd-kicker">REPRESENTATIVE ARTICLES / 代表文章</span>' +
+              '<ul>' + picks + '</ul>' +
+            '</div>';
+          setFocus(cluster.id, null);
+        }
+
+        KMAP.clusters.forEach(function (cluster, index) {
+          var btn = doc.createElement('button');
+          btn.type = 'button';
+          btn.className = 'kmap-topic';
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('aria-selected', index === 0 ? 'true' : 'false');
+          btn.innerHTML = '<span class="kt-no">' + cluster.no + '</span><span class="kt-name">' + cluster.name + '</span><span class="kt-count">' + cluster.count + ' 篇</span>';
+          btn.addEventListener('click', function () { applySelection(index); });
+          btn.addEventListener('keydown', function (event) {
+            if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft' && event.key !== 'Home' && event.key !== 'End') return;
+            event.preventDefault();
+            var next = index;
+            if (event.key === 'ArrowRight') next = (index + 1) % KMAP.clusters.length;
+            else if (event.key === 'ArrowLeft') next = (index - 1 + KMAP.clusters.length) % KMAP.clusters.length;
+            else if (event.key === 'Home') next = 0;
+            else if (event.key === 'End') next = KMAP.clusters.length - 1;
+            applySelection(next);
+            buttons[next].focus();
+          });
+          topicsEl.appendChild(btn);
+          buttons.push(btn);
+        });
+
+        KMAP.clusters.forEach(function (cluster, index) {
+          cluster.nodeEl.addEventListener('mouseenter', function () { setFocus(cluster.id, null); });
+          cluster.nodeEl.addEventListener('mouseleave', function () { var currentCluster = KMAP.clusters[current]; setFocus(currentCluster.id, null); });
+          cluster.nodeEl.addEventListener('focus', function () { setFocus(cluster.id, null); });
+          cluster.nodeEl.addEventListener('blur', function () { var currentCluster = KMAP.clusters[current]; setFocus(currentCluster.id, null); });
+          cluster.nodeEl.addEventListener('click', function () { applySelection(index); });
+          cluster.nodeEl.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+              event.preventDefault();
+              applySelection(index);
+            }
+          });
+        });
+
+        flows.forEach(function (f) {
+          f.el.addEventListener('mouseenter', function () { setFocus(f.from.id, f.to.id); });
+          f.el.addEventListener('mouseleave', function () { var currentCluster = KMAP.clusters[current]; setFocus(currentCluster.id, null); });
+        });
+
+        if (KMAP.clusters.length) applySelection(0);
+      })();
 
       /* ---------- 现场筛选 ---------- */
       var filterBtns = Array.prototype.slice.call(doc.querySelectorAll('.filter-btn'));
