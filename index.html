@@ -1368,8 +1368,28 @@
     .case-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
     .case-link { color: var(--accent-deep); font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.05em; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; white-space: nowrap; transition: color 0.2s ease; }
     .case-link:hover { color: var(--ink); }
+    .product-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .product-card { position: relative; display: flex; flex-direction: column; padding: 27px 26px 22px; border: 1px solid var(--line-strong); background: var(--paper); overflow: hidden; transition: transform 0.35s var(--ease), box-shadow 0.35s ease; }
+    .product-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); }
+    .product-card:nth-child(2)::before { background: var(--green); }
+    .product-card:hover { transform: translateY(-4px); box-shadow: 10px 10px 0 rgba(31, 35, 30, 0.07); }
+    .product-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin-bottom: 15px; }
+    .product-kicker { color: var(--accent-deep); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.13em; }
+    .product-status { display: inline-flex; align-items: center; gap: 7px; color: var(--green); font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.1em; }
+    .product-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+    .product-card h3 { margin: 0 0 7px; font-family: var(--serif); font-size: clamp(1.36rem, 2vw, 1.68rem); font-weight: 900; line-height: 1.36; letter-spacing: -0.012em; }
+    .product-card h3 a { color: inherit; text-decoration: none; transition: color 0.2s ease; }
+    .product-card h3 a:hover { color: var(--accent-deep); }
+    .product-sub { margin: 0 0 14px; color: var(--accent-deep); font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.03em; line-height: 1.68; }
+    .product-desc { flex: 1; margin: 0 0 18px; color: var(--ink-soft); font-size: 0.87rem; line-height: 1.84; }
+    .product-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .product-tags span { padding: 5px 9px; border: 1px solid var(--line); background: var(--cream); color: var(--ink-soft); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.03em; white-space: nowrap; }
+    .product-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding-top: 14px; border-top: 1px dashed var(--line); }
+    .product-repo { color: var(--muted); font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.04em; text-decoration: none; border-bottom: 1px solid var(--line-strong); padding-bottom: 2px; white-space: nowrap; transition: color 0.2s ease, border-color 0.2s ease; }
+    .product-repo:hover { color: var(--ink); border-color: var(--ink); }
     .case-frameworks { margin-top: 38px; }
     .cf-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line-strong); color: var(--ink-soft); font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.13em; line-height: 1.6; }
+    .cf-head.work-subhead { margin-top: 38px; }
     .cf-head span:last-child { color: var(--muted); letter-spacing: 0.05em; }
     .cf-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
     .cf-card { display: flex; flex-direction: column; padding: 24px 24px 22px; border: 1px solid var(--line); background: var(--paper); color: inherit; text-decoration: none; transition: transform 0.3s var(--ease), border-color 0.3s ease, box-shadow 0.3s ease; }
@@ -1655,6 +1675,7 @@
       .case-rail { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 16px 20px; }
       .case-year { margin-top: 0; margin-left: auto; padding-top: 0; border-top: 0; }
       .cf-grid { grid-template-columns: 1fr; }
+      .product-grid { grid-template-columns: 1fr; }
       .kmap-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .kmap-detail { grid-template-columns: 1fr; gap: 20px; }
       .cap-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-left: 1px solid rgba(255, 253, 247, 0.18); }
@@ -1716,6 +1737,7 @@
       .cap-panel h3 { font-size: 1.62rem; }
       .cap-desc { font-size: 0.9rem; }
       .cap-list li { font-size: 0.87rem; }
+      .product-card { padding: 23px 20px 20px; }
       .case-main { padding: 22px 20px 20px; }
       .case-blocks { grid-template-columns: 1fr; }
       .case-block { padding: 14px 0 2px; border-left: 0; border-top: 1px dashed var(--line); }
@@ -1826,7 +1848,7 @@
 
       <nav class="nav" aria-label="主导航">
         <a href="#about">关于</a>
-        <a href="#work">案例</a>
+        <a href="#work">作品</a>
         <a href="#capabilities">能力</a>
         <a href="#knowledge">知识图谱</a>
         <a href="#journey">在场</a>
@@ -1845,7 +1867,7 @@
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <a class="m-link" href="#about">关于我 <span>01</span></a>
-    <a class="m-link" href="#work">工程案例 <span>02</span></a>
+    <a class="m-link" href="#work">作品与案例 <span>02</span></a>
     <a class="m-link" href="#credentials">证书与资质 <span>03</span></a>
     <a class="m-link" href="#capabilities">能力体系 <span>04</span></a>
     <a class="m-link" href="#knowledge">知识图谱 <span>05</span></a>
@@ -1853,7 +1875,7 @@
     <a class="m-link" href="#gallery">现场 <span>07</span></a>
     <a class="m-link" href="#writing">文章 <span>08</span></a>
     <a class="m-link" href="#contact">联系 <span>09</span></a>
-    <p class="m-note">AI大眼萌 · Cyril<br>数学底子 × 民航地空通信 × AI 工程<br>公众号「AI大眼萌」主理人 · 坐标上海</p>
+    <p class="m-note">AI大眼萌 · Cyril<br>数学思维 × 民航地空通信 × AI 工程<br>公众号「AI大眼萌」主理人 · 坐标上海</p>
   </div>
 
   <main id="main">
@@ -1869,7 +1891,7 @@
             </p>
 
             <h1 id="heroTitle">
-              <span class="line">用数学的底子，</span>
+              <span class="line">以数学思维，</span>
               <span class="line">解系统的问题，</span>
               <span class="line"><span class="accent-word">把事做成。</span></span>
             </h1>
@@ -1879,7 +1901,7 @@
             </p>
 
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#work">查看工程案例 <span class="arrow" aria-hidden="true">↓</span></a>
+              <a class="btn btn-primary" href="#work">查看作品与案例 <span class="arrow" aria-hidden="true">↓</span></a>
               <button class="btn btn-ghost" type="button" data-copy-bio>
                 <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                   <rect x="5" y="5" width="8.5" height="8.5" rx="1.2" stroke="currentColor" stroke-width="1.2"/>
@@ -1936,7 +1958,7 @@
               <span class="seal-center">萌</span>
             </div>
 
-            <div class="hero-chip">数学底子 · 通信现场 · AI 工程</div>
+            <div class="hero-chip">数学思维 · 通信现场 · AI 工程</div>
           </div>
         </div>
       </div>
@@ -1978,7 +2000,7 @@
         <div class="section-head reveal">
           <div class="section-label"><span class="idx">01</span><span class="rule"></span><span>ABOUT</span></div>
           <div>
-            <h2 class="section-title" id="aboutTitle">数学是底稿，<br>工程是<em>答案</em>。</h2>
+            <h2 class="section-title" id="aboutTitle">数学是思维，<br>工程是<em>答案</em>。</h2>
             <p class="section-lead">不是从证书出发，而是从问题出发：用数学定义结构，用工程交付结果。</p>
           </div>
         </div>
@@ -2076,11 +2098,47 @@
           <div class="section-label"><span class="idx">02</span><span class="rule"></span><span>SELECTED WORK</span></div>
           <div>
             <h2 class="section-title" id="workTitle">不只看头衔，<br>看<em>怎么解问题</em>。</h2>
-            <p class="section-lead">三个可追溯的工程样本：把真实问题、技术判断与落地结果放在同一张桌面上。</p>
+            <p class="section-lead">两个已上线作品与三个可追溯的工程样本：把真实问题、技术判断与落地结果放在同一张桌面上。</p>
           </div>
         </div>
 
         <div class="section-body">
+          <div class="products-block reveal">
+            <div class="cf-head"><span>LIVE PRODUCTS / 已上线作品</span><span>从 0 到 1 上线，并开放 Gitee 仓库</span></div>
+            <div class="product-grid">
+              <article class="product-card">
+                <div class="product-top">
+                  <span class="product-kicker">LIVE PRODUCT / AI 工作方法</span>
+                  <span class="product-status">ONLINE</span>
+                </div>
+                <h3><a href="https://workbuddy.cyrilcao.com/" target="_blank" rel="noopener noreferrer">WorkBuddy 入门黄皮书 ↗</a></h3>
+                <p class="product-sub">《把活交给 AI · WorkBuddy 小白上手橙皮书》</p>
+                <p class="product-desc">把 WorkBuddy 讲清楚为「能干活的同事」：从 5 分钟跑通、办公急救、知识管理，到定时自动化、Skill 与多 Agent，给出当天能用的指令、模板与安全边界。写给零基础职场人的实战手册——签字的笔，始终握在用户手里。</p>
+                <div class="product-tags"><span>19 章正文</span><span>4 个附录</span><span>在线阅读</span></div>
+                <div class="product-foot">
+                  <a class="case-link" href="https://workbuddy.cyrilcao.com/" target="_blank" rel="noopener noreferrer">在线阅读 ↗</a>
+                  <a class="product-repo" href="https://gitee.com/AICute/work-buddy-orange-book" target="_blank" rel="noopener noreferrer">Gitee 仓库 ↗</a>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-top">
+                  <span class="product-kicker">LIVE PRODUCT / AI 文化产品</span>
+                  <span class="product-status">ONLINE</span>
+                </div>
+                <h3><a href="https://cats.cyrilcao.com/" target="_blank" rel="noopener noreferrer">喵说历史 · 中华上下五千年 ↗</a></h3>
+                <p class="product-sub">19 个朝代 · 130 位喵化历史人物</p>
+                <p class="product-desc">把中华上下五千年做成一条可滚动、可探索的喵化时间轴：用朝代时间、关键事件与人物档案串起历史脉络。所有内容基于正史校对，趣味而不失真，也验证了从内容策划、AI 绘图到 Web 产品化的完整交付链路。</p>
+                <div class="product-tags"><span>19 个朝代</span><span>130 位喵化人物</span><span>正史校对</span></div>
+                <div class="product-foot">
+                  <a class="case-link" href="https://cats.cyrilcao.com/" target="_blank" rel="noopener noreferrer">在线体验 ↗</a>
+                  <a class="product-repo" href="https://gitee.com/AICute/ChildHistory" target="_blank" rel="noopener noreferrer">Gitee 仓库 ↗</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="cf-head work-subhead reveal"><span>ENGINEERING CASES / 深度拆解</span><span>问题 → 技术判断 → 落地结果</span></div>
           <div class="case-stack">
             <article class="case-card reveal">
               <div class="case-rail">
@@ -3051,7 +3109,7 @@
           <aside class="contact-card reveal" aria-label="轻量名片">
             <div class="cc-head"><span>LIGHT CARD / 轻量名片</span><span>NO. 2026</span></div>
             <h3>AI大眼萌</h3>
-            <p class="cc-role">Cyril · 数学底子 × 通信现场 × AI 工程</p>
+            <p class="cc-role">Cyril · 数学思维 × 通信现场 × AI 工程</p>
             <dl class="cc-list">
               <div class="cc-row"><dt>坐标</dt><dd>上海</dd></div>
               <div class="cc-row"><dt>专精</dt><dd>民航地空通信 · 通信调度</dd></div>
@@ -3093,7 +3151,7 @@
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <a href="#about">关于我</a>
-          <a href="#work">工程案例</a>
+          <a href="#work">作品与案例</a>
           <a href="#credentials">证书与资质</a>
           <a href="#capabilities">能力体系</a>
           <a href="#knowledge">知识图谱</a>
