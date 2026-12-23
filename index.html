@@ -325,7 +325,7 @@
     /* ===== 首屏 ===== */
     .hero {
       position: relative;
-      padding: 152px 0 86px;
+      padding: 164px 0 112px;
       overflow: hidden;
     }
     .hero::before {
@@ -333,8 +333,8 @@
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(900px 620px at 84% -6%, rgba(203, 71, 29, 0.13), transparent 64%),
-        radial-gradient(680px 520px at -8% 42%, rgba(34, 62, 51, 0.07), transparent 68%);
+        radial-gradient(860px 560px at 86% -4%, rgba(203, 71, 29, 0.08), transparent 65%),
+        radial-gradient(640px 480px at -6% 48%, rgba(34, 62, 51, 0.05), transparent 70%);
       pointer-events: none;
     }
     .hero::after {
@@ -351,9 +351,9 @@
       position: relative;
       z-index: 2;
       display: grid;
-      grid-template-columns: minmax(0, 1.18fr) minmax(360px, 0.82fr);
+      grid-template-columns: minmax(0, 1.22fr) minmax(320px, 0.78fr);
       align-items: center;
-      gap: 64px;
+      gap: 80px;
     }
 
     .hero-eyebrow {
@@ -415,87 +415,86 @@
     }
 
     .hero-lead {
-      max-width: 600px;
-      margin: 0 0 34px;
+      max-width: 560px;
+      margin: 0 0 38px;
       color: var(--ink-soft);
-      font-size: 1.04rem;
+      font-size: 1.06rem;
       line-height: 1.95;
       animation: rise 0.95s var(--ease) 0.22s both;
     }
-    .hero-lead strong { color: var(--ink); font-weight: 500; }
+    .hero-lead strong { color: var(--ink); font-weight: 600; }
+    .hero-thesis {
+      display: block;
+      margin-bottom: 12px;
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 1.24rem;
+      font-weight: 700;
+      line-height: 1.6;
+      letter-spacing: -0.01em;
+    }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 14px;
       animation: rise 0.95s var(--ease) 0.3s both;
     }
 
     .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px 38px;
-      margin-top: 44px;
-      padding-top: 22px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px 28px;
+      margin-top: 52px;
+      padding-top: 26px;
       border-top: 1px solid var(--line);
       animation: rise 0.95s var(--ease) 0.38s both;
     }
-    .meta-item { min-width: 120px; }
-    .meta-item-wide { flex-basis: 100%; }
-    .meta-label { display: block; margin-bottom: 5px; font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
-    .meta-value { display: block; font-size: 0.86rem; color: var(--ink); line-height: 1.6; }
+    .meta-item { min-width: 0; }
+    .meta-item-wide { grid-column: auto; }
+    .meta-label { display: block; margin-bottom: 6px; font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
+    .meta-value { display: block; font-size: 0.86rem; color: var(--ink); line-height: 1.55; }
 
     .hero-visual {
       position: relative;
       justify-self: end;
-      width: min(100%, 456px);
-      padding: 18px 22px 6px 0;
+      width: min(100%, 400px);
+      padding: 12px 12px 12px 0;
       animation: rise 1s var(--ease) 0.25s both;
     }
     .hero-disc {
       position: absolute;
       z-index: 0;
-      top: -36px;
-      right: -26px;
-      width: 70%;
+      top: -20px;
+      right: -16px;
+      width: 56%;
       aspect-ratio: 1;
       border-radius: 50%;
-      background: var(--accent);
+      background: rgba(203, 71, 29, 0.12);
     }
     .hero-ring {
       position: absolute;
       z-index: 0;
-      left: -42px;
-      bottom: -22px;
-      width: 68%;
+      left: -28px;
+      bottom: -14px;
+      width: 54%;
       aspect-ratio: 1;
-      border: 1px solid var(--line-strong);
+      border: 1px solid var(--line);
       border-radius: 50%;
     }
-    .hero-lines {
-      position: absolute;
-      inset: -26px -34px -12px -22px;
-      z-index: 0;
-      background-image:
-        linear-gradient(to right, rgba(31, 35, 30, 0.07) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(31, 35, 30, 0.07) 1px, transparent 1px);
-      background-size: 44px 44px;
-      -webkit-mask-image: radial-gradient(circle at 60% 45%, #000 20%, transparent 72%);
-      mask-image: radial-gradient(circle at 60% 45%, #000 20%, transparent 72%);
-      pointer-events: none;
-    }
+    .hero-lines { display: none; }
 
     .portrait-card {
       position: relative;
       z-index: 2;
       padding: 12px 12px 0;
-      border: 1px solid var(--ink);
+      border: 1px solid var(--line-strong);
       background: var(--cream);
-      box-shadow: 16px 16px 0 var(--ink);
-      transform: rotate(-1.3deg);
+      box-shadow: 0 24px 60px rgba(31, 35, 30, 0.1);
+      transform: none;
       transition: transform 0.55s var(--ease), box-shadow 0.55s var(--ease);
     }
-    .portrait-card:hover { transform: rotate(0deg) translateY(-4px); box-shadow: 20px 22px 0 var(--ink); }
+    .portrait-card:hover { transform: translateY(-4px); box-shadow: 0 32px 72px rgba(31, 35, 30, 0.14); }
     .portrait-media { aspect-ratio: 4 / 5; overflow: hidden; background: var(--paper-deep); }
     .portrait-media img {
       display: block;
@@ -517,37 +516,38 @@
     .seal {
       position: absolute;
       z-index: 4;
-      top: 28px;
-      right: -30px;
-      width: 112px;
-      height: 112px;
+      top: 18px;
+      right: -24px;
+      width: 96px;
+      height: 96px;
       display: grid;
       place-items: center;
       border-radius: 50%;
       background: var(--ink);
       color: var(--cream);
-      box-shadow: 0 14px 34px rgba(31, 35, 30, 0.22);
+      box-shadow: 0 12px 28px rgba(31, 35, 30, 0.16);
     }
     .seal svg { position: absolute; inset: 0; width: 100%; height: 100%; animation: spin 24s linear infinite; }
     .seal text { font-family: var(--mono); font-size: 8px; letter-spacing: 2.25px; fill: var(--cream); }
-    .seal-center { position: relative; font-family: var(--serif); font-size: 1.42rem; font-weight: 900; line-height: 1; }
+    .seal-center { position: relative; font-family: var(--serif); font-size: 1.32rem; font-weight: 900; line-height: 1; }
 
     .hero-chip {
       position: absolute;
       z-index: 5;
-      left: -46px;
-      bottom: 54px;
+      left: -24px;
+      bottom: 48px;
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 11px 15px;
+      padding: 10px 14px;
+      border: 1px solid var(--line-strong);
       border-radius: 4px;
-      background: var(--ink);
-      color: var(--cream);
-      font-size: 0.76rem;
+      background: var(--cream);
+      color: var(--ink);
+      font-size: 0.74rem;
       letter-spacing: 0.04em;
       line-height: 1.4;
-      box-shadow: 6px 6px 0 rgba(203, 71, 29, 0.48);
+      box-shadow: 0 12px 28px rgba(31, 35, 30, 0.1);
     }
     .hero-chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent-soft); flex: 0 0 auto; }
 
@@ -581,12 +581,12 @@
     .marquee-item::after { content: "✦"; color: var(--accent-soft); font-family: var(--sans); font-size: 0.68rem; }
 
     /* ===== 通用区块 ===== */
-    .section { position: relative; padding: 112px 0; }
+    .section { position: relative; padding: 136px 0; }
     .section-head {
       display: grid;
-      grid-template-columns: 190px minmax(0, 1fr);
+      grid-template-columns: 180px minmax(0, 1fr);
       gap: 32px;
-      margin-bottom: 54px;
+      margin-bottom: 68px;
     }
     .section-label {
       display: flex;
@@ -634,14 +634,14 @@
       transform: rotate(-0.8deg);
     }
     .section-lead {
-      max-width: 560px;
-      margin: 18px 0 0;
+      max-width: 620px;
+      margin: 20px 0 0;
       color: var(--ink-soft);
-      font-size: 0.98rem;
-      line-height: 1.9;
+      font-size: 1rem;
+      line-height: 1.92;
     }
 
-    .section-body { margin-left: 222px; }
+    .section-body { margin-left: 0; }
 
     /* 滚动显现 */
     .reveal {
@@ -676,7 +676,7 @@
     .pillar-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
+      gap: 28px;
       margin-top: 52px;
     }
     .pillar {
@@ -684,7 +684,7 @@
       display: flex;
       flex-direction: column;
       overflow: hidden;
-      padding: 28px 26px 26px;
+      padding: 34px 30px 30px;
       border: 1px solid var(--line);
       background: var(--cream);
       transition: transform 0.35s var(--ease), border-color 0.35s ease, box-shadow 0.35s ease;
@@ -701,7 +701,7 @@
       transform-origin: left;
       transition: transform 0.4s var(--ease);
     }
-    .pillar:hover { transform: translateY(-6px); border-color: var(--ink); box-shadow: 8px 8px 0 rgba(31, 35, 30, 0.08); }
+    .pillar:hover { transform: translateY(-4px); border-color: var(--line-strong); box-shadow: 0 18px 42px rgba(31, 35, 30, 0.06); }
     .pillar:hover::before { transform: scaleX(1); }
     .pillar-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
     .pillar-num { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.12em; color: var(--muted); }
@@ -1336,43 +1336,43 @@
 
     /* ===== 02 工程案例 ===== */
     .work { background: var(--cream); border-top: 1px solid var(--line); }
-    .case-stack { display: grid; gap: 26px; }
+    .case-stack { display: grid; gap: 32px; }
     .case-card {
       display: grid;
-      grid-template-columns: 172px minmax(0, 1fr);
-      border: 1px solid var(--line-strong);
+      grid-template-columns: 184px minmax(0, 1fr);
+      border: 1px solid var(--line);
       background: var(--paper);
-      transition: transform 0.35s var(--ease), box-shadow 0.35s ease;
+      transition: transform 0.35s var(--ease), border-color 0.35s ease, box-shadow 0.35s ease;
     }
-    .case-card:hover { transform: translateY(-4px); box-shadow: 10px 10px 0 rgba(31, 35, 30, 0.07); }
-    .case-rail { display: flex; flex-direction: column; gap: 11px; padding: 28px 22px 26px; background: var(--green); color: var(--cream); }
+    .case-card:hover { transform: translateY(-4px); border-color: var(--line-strong); box-shadow: 0 20px 48px rgba(31, 35, 30, 0.06); }
+    .case-rail { display: flex; flex-direction: column; gap: 12px; padding: 32px 24px 28px; background: var(--green); color: var(--cream); }
     .case-card:nth-child(2) .case-rail { background: var(--accent); }
     .case-card:nth-child(3) .case-rail { background: var(--ink); }
     .case-no { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em; color: var(--accent-soft); }
     .case-card:nth-child(2) .case-no { color: rgba(255, 253, 247, 0.86); }
     .case-domain { font-family: var(--serif); font-size: 1.16rem; font-weight: 700; line-height: 1.45; }
     .case-year { margin-top: auto; padding-top: 18px; border-top: 1px solid rgba(255, 253, 247, 0.22); font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.08em; line-height: 1.6; color: rgba(255, 253, 247, 0.72); }
-    .case-main { padding: 28px 30px 24px; }
-    .case-main h3 { margin: 0 0 10px; font-family: var(--serif); font-size: clamp(1.42rem, 2.1vw, 1.92rem); font-weight: 900; line-height: 1.38; letter-spacing: -0.015em; }
-    .case-summary { max-width: 780px; margin: 0 0 22px; color: var(--ink-soft); font-size: 0.94rem; line-height: 1.85; }
+    .case-main { padding: 34px 36px 28px; }
+    .case-main h3 { margin: 0 0 12px; font-family: var(--serif); font-size: clamp(1.42rem, 2.1vw, 1.92rem); font-weight: 900; line-height: 1.38; letter-spacing: -0.015em; }
+    .case-summary { max-width: 780px; margin: 0 0 26px; color: var(--ink-soft); font-size: 0.96rem; line-height: 1.88; }
     .case-blocks { display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.42fr) minmax(0, 1.1fr); border-top: 1px solid var(--line); }
-    .case-block { padding: 17px 20px 2px; border-left: 1px solid var(--line); }
+    .case-block { padding: 20px 24px 4px; border-left: 1px solid var(--line); }
     .case-block:first-child { padding-left: 0; border-left: 0; }
     .case-block:last-child { padding-right: 0; }
     .case-block h4 { margin: 0 0 8px; font-family: var(--mono); font-size: 0.62rem; font-weight: 500; letter-spacing: 0.13em; color: var(--accent); }
-    .case-block p { margin: 0; color: var(--ink-soft); font-size: 0.85rem; line-height: 1.82; }
-    .case-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-top: 20px; padding-top: 16px; border-top: 1px dashed var(--line); }
+    .case-block p { margin: 0; color: var(--ink-soft); font-size: 0.87rem; line-height: 1.86; }
+    .case-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-top: 24px; padding-top: 18px; border-top: 1px dashed var(--line); }
     .case-metrics { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 22px; }
     .case-metrics span { font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.03em; color: var(--muted); white-space: nowrap; }
     .case-metrics strong { margin-right: 4px; color: var(--ink); font-family: var(--latin); font-size: 1.16rem; font-weight: 700; letter-spacing: 0; }
     .case-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
     .case-link { color: var(--accent-deep); font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.05em; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; white-space: nowrap; transition: color 0.2s ease; }
     .case-link:hover { color: var(--ink); }
-    .product-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-    .product-card { position: relative; display: flex; flex-direction: column; padding: 27px 26px 22px; border: 1px solid var(--line-strong); background: var(--paper); overflow: hidden; transition: transform 0.35s var(--ease), box-shadow 0.35s ease; }
+    .product-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+    .product-card { position: relative; display: flex; flex-direction: column; padding: 32px 30px 26px; border: 1px solid var(--line); background: var(--paper); overflow: hidden; transition: transform 0.35s var(--ease), border-color 0.35s ease, box-shadow 0.35s ease; }
     .product-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); }
     .product-card:nth-child(2)::before { background: var(--green); }
-    .product-card:hover { transform: translateY(-4px); box-shadow: 10px 10px 0 rgba(31, 35, 30, 0.07); }
+    .product-card:hover { transform: translateY(-4px); border-color: var(--line-strong); box-shadow: 0 20px 48px rgba(31, 35, 30, 0.06); }
     .product-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin-bottom: 15px; }
     .product-kicker { color: var(--accent-deep); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.13em; }
     .product-status { display: inline-flex; align-items: center; gap: 7px; color: var(--green); font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.1em; }
@@ -1401,12 +1401,12 @@
 
     /* ===== 05 知识图谱 ===== */
     .knowledge { background: var(--cream); border-top: 1px solid var(--line); }
-    .kmap-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line-strong); background: var(--paper); }
-    .kmap-stat { padding: 20px 22px 18px; border-left: 1px solid var(--line); }
-    .kmap-stat:first-child { border-left: 0; }
-    .kmap-stat strong { display: block; font-family: var(--latin); font-size: clamp(1.7rem, 2.5vw, 2.25rem); font-weight: 700; line-height: 1.1; color: var(--ink); }
-    .kmap-stat span { display: block; margin-top: 6px; color: var(--muted); font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.08em; }
-    .kmap-card { margin-top: 20px; padding: 28px 30px 26px; border: 1px solid var(--line-strong); background: var(--paper); box-shadow: 10px 10px 0 rgba(31, 35, 30, 0.05); }
+    .kmap-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line); background: transparent; margin-bottom: 8px; }
+    .kmap-stat { padding: 24px 24px 22px; border-left: 1px solid var(--line); }
+    .kmap-stat:first-child { border-left: 0; padding-left: 0; }
+    .kmap-stat strong { display: block; font-family: var(--latin); font-size: clamp(1.75rem, 2.5vw, 2.3rem); font-weight: 700; line-height: 1.1; color: var(--ink); }
+    .kmap-stat span { display: block; margin-top: 8px; color: var(--muted); font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.08em; }
+    .kmap-card { margin-top: 24px; padding: 34px 36px 30px; border: 1px solid var(--line); background: var(--cream); box-shadow: 0 20px 48px rgba(31, 35, 30, 0.04); }
     .kmap-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
     .kmap-kicker { display: block; margin-bottom: 6px; color: var(--accent); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.13em; }
     .kmap-head h3 { margin: 0; font-family: var(--serif); font-size: 1.42rem; font-weight: 700; line-height: 1.4; }
@@ -1519,15 +1519,15 @@
       justify-self: end;
       width: 100%;
       max-width: 440px;
-      padding: 30px 32px 26px;
+      padding: 34px 36px 28px;
       border: 1px solid var(--ink);
       background: var(--cream);
       color: var(--ink);
-      box-shadow: 16px 18px 0 rgba(31, 35, 30, 0.92);
-      transform: rotate(1.5deg);
-      transition: transform 0.45s var(--ease);
+      box-shadow: 0 28px 64px rgba(21, 24, 21, 0.28);
+      transform: none;
+      transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease);
     }
-    .contact-card:hover { transform: rotate(0deg) translateY(-4px); }
+    .contact-card:hover { transform: translateY(-4px); box-shadow: 0 34px 74px rgba(21, 24, 21, 0.34); }
     .cc-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--line); color: var(--muted); font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.13em; line-height: 1.5; }
     .contact-card h3 { margin: 24px 0 4px; font-family: var(--serif); font-size: 2.25rem; font-weight: 900; line-height: 1.25; letter-spacing: 0.06em; }
     .cc-role { margin: 0 0 22px; color: var(--accent); font-size: 0.86rem; font-weight: 500; letter-spacing: 0.02em; line-height: 1.6; }
@@ -1643,9 +1643,9 @@
       .hero { padding: 126px 0 72px; }
       .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr); gap: 36px; }
       .hero-chip { left: -16px; }
-      .section { padding: 92px 0; }
-      .section-head { grid-template-columns: 160px minmax(0, 1fr); gap: 24px; margin-bottom: 44px; }
-      .section-body { margin-left: 184px; }
+      .section { padding: 100px 0; }
+      .section-head { grid-template-columns: 160px minmax(0, 1fr); gap: 24px; margin-bottom: 48px; }
+      .section-body { margin-left: 0; }
       .year-grid { grid-template-columns: 160px minmax(0, 1fr); gap: 24px; }
       .cap-layout, .cred-grid { gap: 18px; }
       .contact-grid { gap: 44px; }
@@ -1705,11 +1705,9 @@
       .hero-lead { font-size: 0.96rem; line-height: 1.88; margin-bottom: 28px; }
       .hero-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; margin-top: 34px; padding-top: 18px; }
       .meta-item { min-width: 0; }
-      .meta-item:nth-child(3),
-      .meta-item:nth-child(4) { grid-column: 1 / -1; }
       .hero-visual { width: min(82%, 360px); margin-left: 8px; padding: 14px 18px 4px 0; }
-      .portrait-card { box-shadow: 12px 12px 0 var(--ink); }
-      .portrait-card:hover { box-shadow: 14px 15px 0 var(--ink); }
+      .portrait-card { box-shadow: 0 18px 40px rgba(31, 35, 30, 0.1); }
+      .portrait-card:hover { box-shadow: 0 22px 48px rgba(31, 35, 30, 0.14); }
       .seal { right: -22px; top: 18px; width: 92px; height: 92px; }
       .seal-center { font-size: 1.2rem; }
       .hero-chip { left: -10px; bottom: 72px; padding: 9px 12px; font-size: 0.7rem; }
@@ -1847,7 +1845,27 @@
     .method-grid { margin-top: 0; }
     .method-foot { margin-top: auto; padding-top: 14px; border-top: 1px dashed var(--line); color: var(--muted); font-family: var(--mono); font-size: 0.63rem; line-height: 1.7; }
 
-    .cred-compact { margin-top: 32px; border: 1px solid var(--line-strong); background: var(--cream); }
+    .cred-compact { margin-top: 36px; border: 1px solid var(--line); background: var(--cream); }
+    .value-strip { margin-top: 36px; padding: 28px 30px; border: 1px solid var(--line); background: var(--paper-deep); }
+    .value-strip-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--line-strong); font-family: var(--mono); font-size: 0.63rem; letter-spacing: 0.12em; color: var(--muted); }
+    .value-strip-head strong { color: var(--ink); font-weight: 500; }
+    .value-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    .value-item h4 { margin: 0 0 8px; font-family: var(--serif); font-size: 1.04rem; font-weight: 700; color: var(--ink); }
+    .value-item p { margin: 0; color: var(--ink-soft); font-size: 0.85rem; line-height: 1.78; }
+    .value-anchor { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-top: 22px; padding-top: 18px; border-top: 1px dashed var(--line-strong); font-size: 0.88rem; line-height: 1.78; color: var(--ink); }
+    .value-anchor-tag { flex: 0 0 auto; font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.1em; color: var(--accent-deep); text-transform: uppercase; }
+    .case-tradeoff { margin-top: 18px; padding: 14px 18px; border-left: 2px solid var(--accent); background: rgba(31, 35, 30, 0.03); font-size: 0.84rem; line-height: 1.76; color: var(--ink-soft); }
+    .case-tradeoff strong { font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.1em; color: var(--accent-deep); margin-right: 10px; text-transform: uppercase; }
+    .case-diagram { margin-top: 22px; padding: 20px 22px 16px; border: 1px solid var(--line); background: var(--cream); }
+    .case-diagram-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-bottom: 12px; font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.11em; color: var(--muted); }
+    .case-diagram-head strong { color: var(--ink); font-weight: 500; }
+    .case-diagram svg { display: block; width: 100%; height: auto; }
+    .case-math { margin: 12px 0 0; padding-top: 12px; border-top: 1px dashed var(--line); font-family: var(--mono); font-size: 0.68rem; line-height: 1.75; color: var(--ink-soft); }
+    .engage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 26px; }
+    .engage-item { padding: 14px 16px; border: 1px solid rgba(255, 253, 247, 0.28); background: rgba(21, 24, 21, 0.14); }
+    .engage-item strong { display: block; margin-bottom: 5px; font-family: var(--serif); font-size: 0.94rem; font-weight: 700; color: var(--cream); }
+    .engage-item span { display: block; font-size: 0.76rem; line-height: 1.65; color: rgba(255, 253, 247, 0.78); }
+    @media (max-width: 900px) { .value-grid, .engage-grid { grid-template-columns: 1fr; gap: 14px; } }
     .cr-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; padding: 13px 22px; border-bottom: 1px solid var(--line); color: var(--muted); font-family: var(--mono); font-size: 0.63rem; letter-spacing: 0.1em; }
     .cr-head strong { color: var(--ink); font-weight: 500; }
     .cr-body { display: grid; grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr); }
@@ -1923,11 +1941,11 @@
   <!-- ===== 顶部导航 ===== -->
   <header class="site-header" id="siteHeader">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="AI大眼萌个人主页，回到顶部">
-        <span class="brand-mark" aria-hidden="true">萌</span>
+      <a class="brand" href="#top" aria-label="Cyril 个人主页，回到顶部">
+        <span class="brand-mark" aria-hidden="true">C</span>
         <span>
-          <span class="brand-name">AI大眼萌</span>
-          <span class="brand-sub">CYRIL</span>
+          <span class="brand-name">Cyril · 资深系统架构师</span>
+          <span class="brand-sub">公众号「AI大眼萌」主理人</span>
         </span>
       </a>
 
@@ -1939,7 +1957,7 @@
         <a href="#contact">联系</a>
       </nav>
 
-      <a class="header-cta" href="#contact">交换工具箱 <span aria-hidden="true">↗</span></a>
+      <a class="header-cta" href="#contact">合作与交流 <span aria-hidden="true">↗</span></a>
 
       <button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobileMenu">
         <span></span><span></span><span></span>
@@ -1976,11 +1994,12 @@
             </h1>
 
             <p class="hero-lead">
-              你好，我是<strong>AI大眼萌</strong>（Cyril），一名<strong>资深系统架构师</strong>，毕业于同济大学数学与应用数学系、法国里尔第一大学数学专业。数学给我的不只是公式，而是一套面对复杂系统的习惯：建模、找约束、做取舍、下判断。我<strong>专精于民航地空通信与通信调度</strong>，擅长在高可靠、强约束的系统里做架构设计、技术取舍与工程落地，也把这种系统思维带进 AI 工程化与项目交付。信息系统项目管理师、人工智能训练师（一级）、PMP——头衔是门槛，作品与判断才是正文。
+              <span class="hero-thesis">在概率性的 AI 世界与零容错的民航通信系统之间，搭建可验证的工程桥梁。</span>
+              我是<strong>AI大眼萌（Cyril）</strong>，<strong>资深系统架构师</strong>。同济大学与法国里尔一大数学背景，专精<strong>民航地空通信与通信调度</strong>；擅长以数学建模、高可用架构与工程门禁，把复杂技术落地为确定性结果。
             </p>
 
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#work">查看作品与案例 <span class="arrow" aria-hidden="true">↓</span></a>
+              <a class="btn btn-primary" href="#work">查看代表作与案例 <span class="arrow" aria-hidden="true">↓</span></a>
               <button class="btn btn-ghost" type="button" data-copy-bio>
                 <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                   <rect x="5" y="5" width="8.5" height="8.5" rx="1.2" stroke="currentColor" stroke-width="1.2"/>
@@ -1992,20 +2011,20 @@
 
             <div class="hero-meta" aria-label="个人信息速览">
               <div class="meta-item">
-                <span class="meta-label">BASE / 坐标</span>
-                <span class="meta-value">上海 · 中国</span>
+                <span class="meta-label">ROLE / 定位</span>
+                <span class="meta-value">资深系统架构师 · 上海</span>
               </div>
               <div class="meta-item">
-                <span class="meta-label">ROLE / 角色</span>
-                <span class="meta-value">资深系统架构师</span>
-              </div>
-              <div class="meta-item">
-                <span class="meta-label">FOCUS / 专精</span>
+                <span class="meta-label">DOMAIN / 专精</span>
                 <span class="meta-value">民航地空通信 · 通信调度</span>
               </div>
-              <div class="meta-item meta-item-wide">
-                <span class="meta-label">WRITING / 写作</span>
-                <span class="meta-value">微信公众号「AI大眼萌」· 累计发表 93 篇（78 篇原创）</span>
+              <div class="meta-item">
+                <span class="meta-label">CREDENTIALS / 资质</span>
+                <span class="meta-value">软考高项 · 人工智能一级 · PMP</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">INFLUENCE / 沉淀</span>
+                <span class="meta-value">93 篇公众号 · 9 万+ 阅读</span>
               </div>
             </div>
           </div>
@@ -2050,18 +2069,18 @@
         <div class="spine-steps">
           <a class="spine-step" href="#about">
             <span class="ss-kicker">01 / THINK</span>
-            <span class="ss-title">数学思维</span>
-            <span class="ss-desc">建模、约束与抽象——怎么看问题</span>
+            <span class="ss-title">数学建模</span>
+            <span class="ss-desc">看清系统约束、边界与概率本质</span>
           </a>
           <a class="spine-step" href="#work">
             <span class="ss-kicker">02 / BUILD</span>
-            <span class="ss-title">架构判断与落地</span>
-            <span class="ss-desc">在高可靠现场做取舍——怎么做成</span>
+            <span class="ss-title">架构决断与交付</span>
+            <span class="ss-desc">高可靠容灾与 AI 工程门禁落地</span>
           </a>
           <a class="spine-step" href="#knowledge">
             <span class="ss-kicker">03 / SHARE</span>
-            <span class="ss-title">方法沉淀</span>
-            <span class="ss-desc">把工程经验写成体系——如何复用</span>
+            <span class="ss-title">体系沉淀</span>
+            <span class="ss-desc">89 篇可检索文章与可复用方法论</span>
           </a>
         </div>
       </div>
@@ -2131,6 +2150,31 @@
             </article>
           </div>
 
+          <div class="value-strip reveal" aria-label="组织与合作价值视角">
+            <div class="value-strip-head">
+              <span>VALUE DELIVERY / 组织与合作方视角</span>
+              <strong>在强约束场景下，提供可验证的架构确定性</strong>
+            </div>
+            <div class="value-grid">
+              <div class="value-item">
+                <h4>高可靠系统的确定性保障</h4>
+                <p>源自民航地空通信与调度现场的架构直觉：前置识别单点依赖与失效模式，用物理隔离与闭环流程守住关键业务连续性。</p>
+              </div>
+              <div class="value-item">
+                <h4>AI 工程化治理与 ROI 把控</h4>
+                <p>不止于调通 Demo，而是通过协议冻结、Spec 规范与自动化测试门禁，为企业级 Agent 选型（自建 vs 采购）提供可解释的 TCO 决策。</p>
+              </div>
+              <div class="value-item">
+                <h4>跨界协同与技术传播力</h4>
+                <p>兼具软考高项、PMP、信安认证与中英法三语基础，能在研发、运维与业务决策层之间快速对齐语言，加速复杂项目收敛。</p>
+              </div>
+            </div>
+            <div class="value-anchor">
+              <span class="value-anchor-tag">LEADERSHIP ANCHOR / 跨团队实战锚点</span>
+              <span>带领通信团队联合机务团队，攻关 A320Neo 机队基于 FOMAX 系统的空地报文优化项目，打通空地数据链路，实现报文费用的精益化管理。</span>
+            </div>
+          </div>
+
           <div class="cred-compact reveal" id="credentials">
             <div class="cr-head"><span>FOUNDATION / 专业底盘</span><strong>证书是门槛，判断力才是作品</strong></div>
             <div class="cr-body">
@@ -2167,8 +2211,170 @@
         </div>
 
         <div class="section-body">
+          <div class="cf-head reveal"><span>ARCHITECTURE &amp; ENGINEERING / 核心架构与工程交付</span><span>问题 → 技术判断 → 取舍与落地结果</span></div>
+          <div class="case-stack">
+            <article class="case-card reveal">
+              <div class="case-rail">
+                <span class="case-no">CASE 01</span>
+                <span class="case-domain">民航通信 × 高可用架构</span>
+                <span class="case-year">2025 · 体系拆解</span>
+              </div>
+              <div class="case-main">
+                <h3>航空通信高可用容灾：把「不能断」拆成可设计的系统</h3>
+                <p class="case-summary">民航地空通信中断，影响的是安全与运行连续性。难点不在单点技术，而在让架构冗余、故障流程与智能运维彼此咬合。</p>
+                <div class="case-blocks">
+                  <div class="case-block">
+                    <h4>问题</h4>
+                    <p>单点依赖、抗干扰能力不足、应急切换失效，是航空通信系统的三类典型脆弱性；如果冗余只是堆设备，关键时刻仍然可能「有备份、切不过去」。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>技术判断</h4>
+                    <p>以「架构冗余—流程闭环—智能运维」三位一体拆解：冗余遵循物理隔离 + 逻辑独立，多链路按质量动态切换；故障处置接入 ITIL 五步闭环与 PDCA 复盘；AIOps 定位为只读增强人工决策，严禁无边界自动变更。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>体系输出</h4>
+                    <p>形成覆盖系统冗余、链路切换、优雅降级、监控告警与 AIOps 演进的高可用容灾框架，给出可用性指标、告警分级与自动化派单的可执行路径，目标支撑 99.999% 可用性。</p>
+                  </div>
+                </div>
+
+                <div class="case-diagram" aria-label="民航通信高可用容灾拓扑与可用性数学约束">
+                  <div class="case-diagram-head">
+                    <strong>TOPOLOGY &amp; BOUNDARY / 双平面隔离与人机边界示意图</strong>
+                    <span>物理隔离 + 逻辑独立 · AIOps 只读辅助</span>
+                  </div>
+                  <svg viewBox="0 0 820 185" role="img" aria-label="主备双平面物理隔离、健康探测切换状态机与 AIOps 只读辅助边界图">
+                    <defs>
+                      <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 8 5 L 0 9 z" fill="#1f231e"/>
+                      </marker>
+                      <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 8 5 L 0 9 z" fill="#cb471d"/>
+                      </marker>
+                    </defs>
+                    <!-- Plane A -->
+                    <rect x="8" y="14" width="210" height="58" rx="3" fill="#fbf7ed" stroke="#223e33" stroke-width="1.5"/>
+                    <text x="22" y="37" font-family="Noto Serif SC, serif" font-size="13" font-weight="700" fill="#1f231e">主用通信平面 (Plane A)</text>
+                    <text x="22" y="57" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4d5046">物理隔离链路 · 实时状态探测</text>
+                    <!-- Plane B -->
+                    <rect x="8" y="108" width="210" height="58" rx="3" fill="#fbf7ed" stroke="#747264" stroke-width="1.2" stroke-dasharray="4 3"/>
+                    <text x="22" y="131" font-family="Noto Serif SC, serif" font-size="13" font-weight="700" fill="#1f231e">冗余备用平面 (Plane B)</text>
+                    <text x="22" y="151" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4d5046">逻辑独立控制 · 异构链路热备</text>
+                    <!-- Arrows to Switchover -->
+                    <line x1="218" y1="43" x2="294" y2="76" stroke="#1f231e" stroke-width="1.3" marker-end="url(#arr-ink)"/>
+                    <line x1="218" y1="137" x2="294" y2="104" stroke="#1f231e" stroke-width="1.3" marker-end="url(#arr-ink)"/>
+                    <!-- Switchover State Machine -->
+                    <rect x="298" y="54" width="220" height="72" rx="3" fill="#223e33" stroke="#223e33"/>
+                    <text x="408" y="80" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="13" font-weight="700" fill="#fffdf7">动态切换与降级状态机</text>
+                    <text x="408" y="100" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#f58a5b">质量探测 → 裂脑防抖 → 优雅降级</text>
+                    <text x="408" y="116" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="rgba(255,253,247,0.75)">ITIL 5 步故障闭环接入</text>
+                    <!-- Arrow to Control / Human Boundary -->
+                    <line x1="518" y1="90" x2="584" y2="90" stroke="#cb471d" stroke-width="1.4" marker-end="url(#arr-acc)"/>
+                    <!-- AIOps & Human Gate -->
+                    <rect x="588" y="14" width="224" height="68" rx="3" fill="#fbf7ed" stroke="#cb471d" stroke-width="1.4"/>
+                    <text x="602" y="37" font-family="Noto Serif SC, serif" font-size="12.5" font-weight="700" fill="#a83715">AIOps 智能运维（只读辅助）</text>
+                    <text x="602" y="56" font-family="JetBrains Mono, monospace" font-size="10" fill="#4d5046">根因聚类 · 异常预测 · 派单建议</text>
+                    <text x="602" y="72" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#cb471d">禁止直接下发控制面变更</text>
+                    <rect x="588" y="102" width="224" height="64" rx="3" fill="#1f231e"/>
+                    <text x="602" y="126" font-family="Noto Serif SC, serif" font-size="12.5" font-weight="700" fill="#fffdf7">人工授权与 PDCA 复盘</text>
+                    <text x="602" y="146" font-family="JetBrains Mono, monospace" font-size="10" fill="rgba(255,253,247,0.78)">确定性兜底 · 变更留痕可审计</text>
+                    <line x1="700" y1="82" x2="700" y2="98" stroke="#cb471d" stroke-width="1.2" stroke-dasharray="3 2" marker-end="url(#arr-acc)"/>
+                  </svg>
+                  <p class="case-math">可用性数学约束：若两条独立链路单路可用性为 99.9%，理论上并联可达 1 − (1 − 0.999)² = 99.9999%；工程实际受限于共因失效（供电/路由同源）与探测收敛窗口，因此必须通过物理隔离与状态机防抖将现实可用性锚定在 99.999%（年中断 ≤ 5.26 分钟）。</p>
+                </div>
+
+                <div class="case-tradeoff"><strong>TRADE-OFF / 取舍与代价</strong>放弃「全自动 AIOps 自愈闭环」的炫技路径，坚持人工确认门禁与逻辑隔离——以略微保守的切换响应，换取零误操作与确定性兜底。</div>
+
+                <div class="case-foot">
+                  <div class="case-metrics">
+                    <span><strong>3 位一体</strong>架构 · 流程 · 智能</span>
+                    <span><strong>5 步闭环</strong>ITIL 故障管理</span>
+                    <span><strong>99.999%</strong>可用性目标</span>
+                  </div>
+                  <div class="case-links">
+                    <a class="case-link" href="https://mp.weixin.qq.com/s/jLl_T13XjbvsXMxBIljsrQ" target="_blank" rel="noopener noreferrer">阅读架构拆解 ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case-card reveal">
+              <div class="case-rail">
+                <span class="case-no">CASE 02</span>
+                <span class="case-domain">端侧硬件 × 多模态 Agent</span>
+                <span class="case-year">2026 · 真机验证</span>
+              </div>
+              <div class="case-main">
+                <h3>让键盘读懂心情：ESP32-S3 上的端到端硬件开发</h3>
+                <p class="case-summary">给一块正在使用的 AI 键盘增加「语音 → 情绪识别 → 五色灯效」。真正的难点不是调用模型，而是让 AI 在 1 万行固件里改得准、可验证、不烧砖。</p>
+                <div class="case-blocks">
+                  <div class="case-block">
+                    <h4>问题</h4>
+                    <p>键盘基于 ESP32-S3，音频、灯效、电源、协议多套子系统交织；直接让 AI 改固件，容易猜错 GPIO、静默改分区，烧错一次就是砖。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>技术判断</h4>
+                    <p>把固件与三个 Agent Skill 分成「代码 / 硬件事实 / 工具链 / 流程」四个权威；写码前冻结 36 字节 EIMR 协议和不可碰红线，复用原语音键的音频通道；先在电脑跑宿主测试，再只读审计、人工确认烧录。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>落地结果</h4>
+                    <p>5 种心情灯效在真机跑通，电脑端同步显示转写、标签与置信度；未联网、短按、超时、抢断等异常路径逐项验收。新增 3 组测试与原 60 项一起转绿，AI 只在人工授权后烧录。</p>
+                  </div>
+                </div>
+                <div class="case-tradeoff"><strong>TRADE-OFF / 取舍与代价</strong>采用固定 36 B 二进制 EIMR 帧而非 JSON/动态载荷，牺牲了部分字段扩展弹性，换取 ESP32-S3 端侧解析的零堆碎片与确定性时延。</div>
+                <div class="case-foot">
+                  <div class="case-metrics">
+                    <span><strong>36 B</strong>协议先冻结</span>
+                    <span><strong>63 项</strong>宿主测试转绿</span>
+                    <span><strong>5 种</strong>灯效真机验收</span>
+                  </div>
+                  <div class="case-links">
+                    <a class="case-link" href="https://mp.weixin.qq.com/s/0LNMgevGjRX6EHhkcXLEdg" target="_blank" rel="noopener noreferrer">阅读工程实录 ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case-card reveal">
+              <div class="case-rail">
+                <span class="case-no">CASE 03</span>
+                <span class="case-domain">前端产品 × 流式 AI</span>
+                <span class="case-year">2026 · 已上线</span>
+              </div>
+              <div class="case-main">
+                <h3>一个网页跑通会议全链路：Meeting Recorder</h3>
+                <p class="case-summary">线上开会只能听、散会抓不住结论，传统会议机器人又要装插件、存数据。我把它做成一个不装插件、不设后台数据库的纯前端网页。</p>
+                <div class="case-blocks">
+                  <div class="case-block">
+                    <h4>问题</h4>
+                    <p>会议内容敏感、场景碎片化：手机录不到远端音频，手动记笔记会漏听；如果再加一台服务器和数据库，隐私与部署成本都会上升。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>技术判断</h4>
+                    <p>选 Vue 3 + Vite 纯前端，不设后台数据库；用户自带 AI Key，会议内容只发往自己配置的服务。按 SDD 先写需求、技术设计与验收标准，再接流式 ASR、结构化纪要和 Canvas 白板；导出同时支持本地 Markdown 与飞书云文档。</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>落地结果</h4>
+                    <p>打开网页即可完成实时转写、自动纪要、基于全文的会议问答、笔记白板与归档；配套部署只需静态文件加轻量转发代理，不保留会议内容。</p>
+                  </div>
+                </div>
+                <div class="case-tradeoff"><strong>TRADE-OFF / 取舍与代价</strong>放弃服务端异步重试队列与多端历史云同步，换取「零敏感数据留存」与极低运维成本的企业隐私合规边界。</div>
+                <div class="case-foot">
+                  <div class="case-metrics">
+                    <span><strong>5 大</strong>能力一条链路</span>
+                    <span><strong>0 插件</strong>打开即用</span>
+                    <span><strong>0 留存</strong>不设后台数据库</span>
+                  </div>
+                  <div class="case-links">
+                    <a class="case-link" href="https://asr.cyrilcao.com" target="_blank" rel="noopener noreferrer">打开线上应用 ↗</a>
+                    <a class="case-link" href="https://mp.weixin.qq.com/s/nG1v3NpX9m0nPrBSoAEVAQ" target="_blank" rel="noopener noreferrer">阅读开发复盘 ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
           <div class="products-block reveal">
-            <div class="cf-head"><span>LIVE PRODUCTS / 已上线作品</span><span>从 0 到 1 上线，并开放 Gitee 仓库</span></div>
+            <div class="cf-head work-subhead"><span>INDEPENDENT PRODUCTS &amp; EVANGELISM / 独立产品与技术布道</span><span>从 0 到 1 上线，并开放 Gitee 仓库</span></div>
             <div class="product-grid">
               <article class="product-card">
                 <div class="product-top">
@@ -2200,118 +2406,6 @@
                 </div>
               </article>
             </div>
-          </div>
-
-          <div class="cf-head work-subhead reveal"><span>ENGINEERING CASES / 深度拆解</span><span>问题 → 技术判断 → 落地结果</span></div>
-          <div class="case-stack">
-            <article class="case-card reveal">
-              <div class="case-rail">
-                <span class="case-no">CASE 01</span>
-                <span class="case-domain">端侧硬件 × 多模态 Agent</span>
-                <span class="case-year">2026 · 真机验证</span>
-              </div>
-              <div class="case-main">
-                <h3>让键盘读懂心情：ESP32-S3 上的端到端硬件开发</h3>
-                <p class="case-summary">给一块正在使用的 AI 键盘增加「语音 → 情绪识别 → 五色灯效」。真正的难点不是调用模型，而是让 AI 在 1 万行固件里改得准、可验证、不烧砖。</p>
-                <div class="case-blocks">
-                  <div class="case-block">
-                    <h4>问题</h4>
-                    <p>键盘基于 ESP32-S3，音频、灯效、电源、协议多套子系统交织；直接让 AI 改固件，容易猜错 GPIO、静默改分区，烧错一次就是砖。</p>
-                  </div>
-                  <div class="case-block">
-                    <h4>技术判断</h4>
-                    <p>把固件与三个 Agent Skill 分成「代码 / 硬件事实 / 工具链 / 流程」四个权威；写码前冻结 36 字节 EIMR 协议和不可碰红线，复用原语音键的音频通道；先在电脑跑宿主测试，再只读审计、人工确认烧录。</p>
-                  </div>
-                  <div class="case-block">
-                    <h4>落地结果</h4>
-                    <p>5 种心情灯效在真机跑通，电脑端同步显示转写、标签与置信度；未联网、短按、超时、抢断等异常路径逐项验收。新增 3 组测试与原 60 项一起转绿，AI 只在人工授权后烧录。</p>
-                  </div>
-                </div>
-                <div class="case-foot">
-                  <div class="case-metrics">
-                    <span><strong>36 B</strong>协议先冻结</span>
-                    <span><strong>63 项</strong>宿主测试转绿</span>
-                    <span><strong>5 种</strong>灯效真机验收</span>
-                  </div>
-                  <div class="case-links">
-                    <a class="case-link" href="https://mp.weixin.qq.com/s/0LNMgevGjRX6EHhkcXLEdg" target="_blank" rel="noopener noreferrer">阅读工程实录 ↗</a>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <article class="case-card reveal">
-              <div class="case-rail">
-                <span class="case-no">CASE 02</span>
-                <span class="case-domain">前端产品 × 流式 AI</span>
-                <span class="case-year">2026 · 已上线</span>
-              </div>
-              <div class="case-main">
-                <h3>一个网页跑通会议全链路：Meeting Recorder</h3>
-                <p class="case-summary">线上开会只能听、散会抓不住结论，传统会议机器人又要装插件、存数据。我把它做成一个不装插件、不设后台数据库的纯前端网页。</p>
-                <div class="case-blocks">
-                  <div class="case-block">
-                    <h4>问题</h4>
-                    <p>会议内容敏感、场景碎片化：手机录不到远端音频，手动记笔记会漏听；如果再加一台服务器和数据库，隐私与部署成本都会上升。</p>
-                  </div>
-                  <div class="case-block">
-                    <h4>技术判断</h4>
-                    <p>选 Vue 3 + Vite 纯前端，不设后台数据库；用户自带 AI Key，会议内容只发往自己配置的服务。按 SDD 先写需求、技术设计与验收标准，再接流式 ASR、结构化纪要和 Canvas 白板；导出同时支持本地 Markdown 与飞书云文档。</p>
-                  </div>
-                  <div class="case-block">
-                    <h4>落地结果</h4>
-                    <p>打开网页即可完成实时转写、自动纪要、基于全文的会议问答、笔记白板与归档；配套部署只需静态文件加轻量转发代理，不保留会议内容。</p>
-                  </div>
-                </div>
-                <div class="case-foot">
-                  <div class="case-metrics">
-                    <span><strong>5 大</strong>能力一条链路</span>
-                    <span><strong>0 插件</strong>打开即用</span>
-                    <span><strong>0 留存</strong>不设后台数据库</span>
-                  </div>
-                  <div class="case-links">
-                    <a class="case-link" href="https://asr.cyrilcao.com" target="_blank" rel="noopener noreferrer">打开线上应用 ↗</a>
-                    <a class="case-link" href="https://mp.weixin.qq.com/s/nG1v3NpX9m0nPrBSoAEVAQ" target="_blank" rel="noopener noreferrer">阅读开发复盘 ↗</a>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <article class="case-card reveal">
-              <div class="case-rail">
-                <span class="case-no">CASE 03</span>
-                <span class="case-domain">民航通信 × 高可用架构</span>
-                <span class="case-year">2025 · 体系拆解</span>
-              </div>
-              <div class="case-main">
-                <h3>航空通信高可用容灾：把「不能断」拆成可设计的系统</h3>
-                <p class="case-summary">民航地空通信中断，影响的是安全与运行连续性。难点不在单点技术，而在让架构冗余、故障流程与智能运维彼此咬合。</p>
-                <div class="case-blocks">
-                  <div class="case-block">
-                    <h4>问题</h4>
-                    <p>单点依赖、抗干扰能力不足、应急切换失效，是航空通信系统的三类典型脆弱性；如果冗余只是堆设备，关键时刻仍然可能「有备份、切不过去」。</p>
-                  </div>
-                  <div class="case-block">
-                    <h4>技术判断</h4>
-                    <p>以「架构冗余—流程闭环—智能运维」三位一体拆解：冗余遵循物理隔离 + 逻辑独立，多链路按质量动态切换；故障处置接入 ITIL 五步闭环与 PDCA 复盘；AIOps 从指标、告警和预测切入，定位为增强人工决策而非替代。</p>
-                  </div>
-                  <div class="case-block">
-                    <h4>体系输出</h4>
-                    <p>形成覆盖系统冗余、链路切换、优雅降级、监控告警与 AIOps 演进的高可用容灾框架，给出可用性指标、告警分级与自动化派单的可执行路径，目标支撑 99.999% 可用性。</p>
-                  </div>
-                </div>
-                <div class="case-foot">
-                  <div class="case-metrics">
-                    <span><strong>3 位一体</strong>架构 · 流程 · 智能</span>
-                    <span><strong>5 步闭环</strong>ITIL 故障管理</span>
-                    <span><strong>99.999%</strong>可用性目标</span>
-                  </div>
-                  <div class="case-links">
-                    <a class="case-link" href="https://mp.weixin.qq.com/s/jLl_T13XjbvsXMxBIljsrQ" target="_blank" rel="noopener noreferrer">阅读架构拆解 ↗</a>
-                  </div>
-                </div>
-              </div>
-            </article>
           </div>
         </div>
       </div>
@@ -2369,8 +2463,8 @@
             <div class="writing-list-head reveal"><span>SELECTED / 沿主线挑选的代表文章</span><span>架构决策 · Agent 工程 · 高可靠通信</span></div>
 
             <div class="writing-highlight reveal">
-              <div><span class="wh-tag">传播最广</span><h3>Cursor 编写微信小程序全攻略</h3><span class="wh-meta">阅读 63,424 · 分享 7,563</span></div>
-              <a class="case-link" href="https://mp.weixin.qq.com/s/5EGF0vHVtQU1Pn-2kiip7Q" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+              <div><span class="wh-tag">企业决策 · ROI</span><h3>95% 的企业 AI 项目没有回报：钱到底花错在哪儿了？</h3><span class="wh-meta">架构选型 · 组织落地 · 成本边界</span></div>
+              <a class="case-link" href="https://mp.weixin.qq.com/s/G8wnqIeOlWCNcgdXSUxaog" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
             </div>
 
             <div class="writing-grid">
@@ -2632,9 +2726,23 @@
 
         <div class="contact-grid">
           <div class="reveal">
-            <h2 class="contact-title" id="contactTitle">保持连接，<br>一起<em>交换工具箱</em>。</h2>
-            <p class="contact-lead">想聊民航地空通信与通信调度、系统架构与高可用、Agent 工程，或 AI 在真实业务里的落地？欢迎发邮件，或在 GitHub、CSDN 找到我。</p>
-            <p class="contact-small">公开邮箱与社交账号见右侧名片；扫码关注微信公众号「AI大眼萌」，主要更新 AI 工程实践、架构拆解与工具实测。</p>
+            <h2 class="contact-title" id="contactTitle">把复杂约束，<br>收敛为<em>可验证的决策</em>。</h2>
+            <p class="contact-lead">面向企业技术团队、高管与 HRBP：提供高可用架构诊断、AI 工程化选型（Build vs. Buy）与研发流程治理咨询；也欢迎同行交流民航地空通信与 Agent 工程实践。</p>
+
+            <div class="engage-grid" aria-label="核心合作方式">
+              <div class="engage-item">
+                <strong>高可用架构诊断</strong>
+                <span>识别单点依赖与容灾盲区，梳理冗余隔离边界与 ITIL 故障闭环。</span>
+              </div>
+              <div class="engage-item">
+                <strong>AI 选型与 TCO 评审</strong>
+                <span>评估自建 vs. 采购决策地图、数据隐私边界与推理成本模型。</span>
+              </div>
+              <div class="engage-item">
+                <strong>研发流程治理</strong>
+                <span>建立 SDD 规范、协议先冻结与自动化门禁，控制 Agent 交付风险。</span>
+              </div>
+            </div>
 
             <div class="contact-actions">
               <a class="btn btn-paper" href="mailto:506199758@qq.com">发邮件聊聊 <span class="arrow" aria-hidden="true">↗</span></a>
@@ -2649,20 +2757,19 @@
             </div>
 
             <div class="contact-topics" aria-label="可以聊的话题">
-              <span class="chip">民航地空通信</span>
-              <span class="chip">通信调度</span>
-              <span class="chip">Agent 工程</span>
-              <span class="chip">系统架构</span>
-              <span class="chip">数学与 AI</span>
-              <span class="chip">项目交付</span>
-              <span class="chip">上海技术社区</span>
+              <span class="chip">高可用架构咨询</span>
+              <span class="chip">AI 工程化治理</span>
+              <span class="chip">民航地空通信 · 调度</span>
+              <span class="chip">Agent 系统交付</span>
+              <span class="chip">技术评审与顾问</span>
+              <span class="chip">架构师社区共建</span>
             </div>
           </div>
 
           <aside class="contact-card reveal" aria-label="轻量名片">
-            <div class="cc-head"><span>LIGHT CARD / 轻量名片</span><span>NO. 2026</span></div>
-            <h3>AI大眼萌</h3>
-            <p class="cc-role">Cyril · 资深系统架构师<br>数学思维 × 通信现场 × AI 工程</p>
+            <div class="cc-head"><span>EXECUTIVE CARD / 架构师名片</span><span>NO. 2026</span></div>
+            <h3>Cyril</h3>
+            <p class="cc-role">资深系统架构师 · 公众号「AI大眼萌」主理人<br>数学建模 × 民航高可靠系统 × AI 工程治理</p>
             <dl class="cc-list">
               <div class="cc-row"><dt>坐标</dt><dd>上海</dd></div>
               <div class="cc-row"><dt>专精</dt><dd>民航地空通信 · 通信调度</dd></div>
