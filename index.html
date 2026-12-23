@@ -1829,6 +1829,91 @@
       .marquee-track { animation: none; }
       .seal svg { animation: none; }
     }
+
+    /* ===== 主线化精简布局 ===== */
+    [id] { scroll-margin-top: 88px; }
+    .spine-bar { background: var(--ink); color: var(--cream); border-top: 1px solid var(--ink); }
+    .spine-inner { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 28px; align-items: center; padding-top: 24px; padding-bottom: 24px; }
+    .spine-label { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em; line-height: 1.7; color: rgba(255,253,247,0.56); }
+    .spine-label strong { display: block; color: var(--accent-soft); font-weight: 500; }
+    .spine-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .spine-step { position: relative; display: block; padding: 14px 18px 13px 34px; border: 1px solid rgba(255,253,247,0.18); color: var(--cream); text-decoration: none; transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s var(--ease); }
+    .spine-step:not(:last-child)::after { content: "→"; position: absolute; right: -13px; top: 50%; transform: translateY(-50%); z-index: 2; width: 12px; text-align: center; color: var(--accent-soft); font-family: var(--mono); font-size: 0.75rem; }
+    .spine-step:hover { border-color: var(--accent-soft); background: rgba(255,253,247,0.05); transform: translateY(-2px); }
+    .spine-step .ss-kicker { display: block; margin-bottom: 5px; color: var(--accent-soft); font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.12em; }
+    .spine-step .ss-title { display: block; font-family: var(--serif); font-size: 1.12rem; font-weight: 700; line-height: 1.35; }
+    .spine-step .ss-desc { display: block; margin-top: 4px; color: rgba(255,253,247,0.62); font-size: 0.76rem; line-height: 1.5; }
+
+    .method-grid { margin-top: 0; }
+    .method-foot { margin-top: auto; padding-top: 14px; border-top: 1px dashed var(--line); color: var(--muted); font-family: var(--mono); font-size: 0.63rem; line-height: 1.7; }
+
+    .cred-compact { margin-top: 32px; border: 1px solid var(--line-strong); background: var(--cream); }
+    .cr-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; padding: 13px 22px; border-bottom: 1px solid var(--line); color: var(--muted); font-family: var(--mono); font-size: 0.63rem; letter-spacing: 0.1em; }
+    .cr-head strong { color: var(--ink); font-weight: 500; }
+    .cr-body { display: grid; grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr); }
+    .cr-row { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; padding: 12px 22px; border-bottom: 1px dashed var(--line); font-size: 0.88rem; line-height: 1.68; }
+    .cr-row:last-child { border-bottom: 0; }
+    .cr-row dt { color: var(--muted); font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.04em; padding-top: 3px; }
+    .cr-row dd { margin: 0; color: var(--ink); }
+    .cr-row dd span { color: var(--muted); font-size: 0.78rem; }
+    .cr-honor { display: flex; gap: 16px; align-items: flex-start; padding: 16px 20px; border-left: 1px solid var(--line); background: var(--paper); }
+    .cr-honor img { width: 82px; height: 102px; object-fit: cover; border: 1px solid var(--line); flex: 0 0 auto; }
+    .cr-honor h3 { margin: 0 0 8px; font-family: var(--serif); font-size: 0.98rem; font-weight: 700; line-height: 1.5; }
+    .cr-honor p { margin: 0 0 5px; color: var(--ink-soft); font-size: 0.78rem; line-height: 1.65; }
+    .cr-honor .cr-privacy { margin-top: 10px; color: var(--muted); font-size: 0.68rem; }
+
+    .knowledge { background: var(--paper); border-top: 1px solid var(--line); }
+    .knowledge .kmap-card { margin-top: 0; }
+    .writing-sub { margin-top: 42px; padding-top: 30px; border-top: 1px solid var(--line-strong); }
+    .writing-sub .writing-list-head { margin-top: 0; margin-bottom: 18px; }
+    .writing-highlight { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-bottom: 8px; padding: 15px 20px; border: 1px solid var(--line-strong); border-left: 3px solid var(--accent); background: var(--cream); }
+    .writing-highlight .wh-tag { color: var(--accent-deep); font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.08em; }
+    .writing-highlight h3 { display: inline; margin: 0 10px 0 10px; font-family: var(--serif); font-size: 1.05rem; font-weight: 700; }
+    .writing-highlight .wh-meta { color: var(--muted); font-family: var(--mono); font-size: 0.66rem; }
+
+    .journey { background: var(--paper-deep); border-top: 1px solid var(--line); }
+    .proof-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 44px; align-items: start; }
+    .proof-subhead { margin-bottom: 14px; padding-bottom: 11px; border-bottom: 1px solid var(--line-strong); color: var(--ink-soft); font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.12em; display: flex; justify-content: space-between; gap: 10px; }
+    .m-row { padding: 16px 0 17px; border-bottom: 1px solid var(--line); }
+    .m-row-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; font-family: var(--mono); font-size: 0.63rem; letter-spacing: 0.06em; color: var(--muted); }
+    .m-row-top .m-tag { color: var(--accent-deep); }
+    .m-row h3 { margin: 0 0 5px; font-family: var(--serif); font-size: 1.05rem; font-weight: 700; line-height: 1.48; }
+    .m-row p { margin: 0; color: var(--ink-soft); font-size: 0.84rem; line-height: 1.76; }
+    .proof-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .proof-photos .gallery-card { display: block; width: 100%; margin: 0; padding-bottom: 11px; border: 1px solid var(--line); background: var(--cream); vertical-align: initial; }
+    .proof-photos .gallery-media { aspect-ratio: 4 / 3; background: var(--paper); }
+    .proof-photos .gallery-media img { width: 100%; height: 100%; object-fit: cover; }
+    .proof-photos .gallery-cap { padding: 10px 12px 0; }
+    .proof-photos .gallery-meta { margin-bottom: 4px; color: var(--accent-deep); font-size: 0.56rem; }
+    .proof-photos .gallery-meta .cat { color: var(--muted); }
+    .proof-photos .gallery-cap h3 { margin: 0; color: var(--ink); font-size: 0.92rem; line-height: 1.42; }
+    .proof-photos .gallery-cap p { display: none; }
+
+    @media (max-width: 1080px) {
+      .proof-grid { gap: 28px; }
+      .spine-inner { grid-template-columns: 130px minmax(0, 1fr); gap: 18px; }
+    }
+    @media (max-width: 900px) {
+      .spine-inner { grid-template-columns: 1fr; gap: 14px; }
+      .spine-label strong { display: inline; margin-right: 8px; }
+      .cr-body { grid-template-columns: 1fr; }
+      .cr-honor { border-left: 0; border-top: 1px solid var(--line); }
+      .proof-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .spine-inner { padding-top: 18px; padding-bottom: 18px; }
+      .spine-steps { gap: 12px; }
+      .spine-step { padding: 11px 10px; }
+      .spine-step:not(:last-child)::after { right: -11px; font-size: 0.65rem; }
+      .spine-step .ss-desc { display: none; }
+      .spine-step .ss-title { font-size: 0.96rem; }
+      .cr-row { grid-template-columns: 1fr; gap: 3px; padding: 11px 16px; }
+      .cr-honor { padding: 14px 16px; }
+      .proof-photos { gap: 12px; }
+      .proof-photos .gallery-cap h3 { font-size: 0.85rem; }
+      .writing-highlight h3 { display: block; margin: 4px 0; }
+    }
+
   </style>
 </head>
 
@@ -1847,12 +1932,10 @@
       </a>
 
       <nav class="nav" aria-label="主导航">
-        <a href="#about">关于</a>
+        <a href="#about">方法</a>
         <a href="#work">作品</a>
-        <a href="#capabilities">能力</a>
-        <a href="#knowledge">知识图谱</a>
-        <a href="#journey">在场</a>
-        <a href="#writing">文章</a>
+        <a href="#knowledge">写作</a>
+        <a href="#journey">现场</a>
         <a href="#contact">联系</a>
       </nav>
 
@@ -1866,15 +1949,11 @@
   </header>
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <a class="m-link" href="#about">关于我 <span>01</span></a>
+    <a class="m-link" href="#about">方法与底座 <span>01</span></a>
     <a class="m-link" href="#work">作品与案例 <span>02</span></a>
-    <a class="m-link" href="#credentials">证书与资质 <span>03</span></a>
-    <a class="m-link" href="#capabilities">能力体系 <span>04</span></a>
-    <a class="m-link" href="#knowledge">知识图谱 <span>05</span></a>
-    <a class="m-link" href="#journey">在场经历 <span>06</span></a>
-    <a class="m-link" href="#gallery">现场 <span>07</span></a>
-    <a class="m-link" href="#writing">文章 <span>08</span></a>
-    <a class="m-link" href="#contact">联系 <span>09</span></a>
+    <a class="m-link" href="#knowledge">知识与写作 <span>03</span></a>
+    <a class="m-link" href="#journey">现场与认可 <span>04</span></a>
+    <a class="m-link" href="#contact">联系 <span>05</span></a>
     <p class="m-note">AI大眼萌 · Cyril<br>资深系统架构师<br>数学思维 × 民航地空通信 × AI 工程<br>公众号「AI大眼萌」主理人 · 坐标上海</p>
   </div>
 
@@ -1964,59 +2043,46 @@
       </div>
     </section>
 
-    <!-- ===== 资质跑马灯 ===== -->
-    <div class="cred-marquee" aria-label="专业资质与身份">
-      <div class="marquee-track">
-        <div class="marquee-group">
-          <span class="marquee-item">资深系统架构师</span>
-          <span class="marquee-item">民航地空通信 · 通信调度</span>
-          <span class="marquee-item">信息系统项目管理师</span>
-          <span class="marquee-item">人工智能训练师 · 一级</span>
-          <span class="marquee-item">PMP</span>
-          <span class="marquee-item">信息安全工程师</span>
-          <span class="marquee-item">ISC2 CC</span>
-          <span class="marquee-item">英语 CET-6</span>
-          <span class="marquee-item">法语 CFT4</span>
-          <span class="marquee-item">腾讯云架构师技术同盟 · 上海理事</span>
-          <span class="marquee-item">公众号「AI大眼萌」</span>
-        </div>
-        <div class="marquee-group" aria-hidden="true">
-          <span class="marquee-item">资深系统架构师</span>
-          <span class="marquee-item">民航地空通信 · 通信调度</span>
-          <span class="marquee-item">信息系统项目管理师</span>
-          <span class="marquee-item">人工智能训练师 · 一级</span>
-          <span class="marquee-item">PMP</span>
-          <span class="marquee-item">信息安全工程师</span>
-          <span class="marquee-item">ISC2 CC</span>
-          <span class="marquee-item">英语 CET-6</span>
-          <span class="marquee-item">法语 CFT4</span>
-          <span class="marquee-item">腾讯云架构师技术同盟 · 上海理事</span>
-          <span class="marquee-item">公众号「AI大眼萌」</span>
+    <!-- ===== 叙事主线带 ===== -->
+    <div class="spine-bar" aria-label="网站叙事主线">
+      <div class="wrap spine-inner">
+        <div class="spine-label"><strong>MAIN LINE</strong>叙事主线</div>
+        <div class="spine-steps">
+          <a class="spine-step" href="#about">
+            <span class="ss-kicker">01 / THINK</span>
+            <span class="ss-title">数学思维</span>
+            <span class="ss-desc">建模、约束与抽象——怎么看问题</span>
+          </a>
+          <a class="spine-step" href="#work">
+            <span class="ss-kicker">02 / BUILD</span>
+            <span class="ss-title">架构判断与落地</span>
+            <span class="ss-desc">在高可靠现场做取舍——怎么做成</span>
+          </a>
+          <a class="spine-step" href="#knowledge">
+            <span class="ss-kicker">03 / SHARE</span>
+            <span class="ss-title">方法沉淀</span>
+            <span class="ss-desc">把工程经验写成体系——如何复用</span>
+          </a>
         </div>
       </div>
     </div>
 
-    <!-- ===== 01 关于我 ===== -->
+    <!-- ===== 01 方法与底座 ===== -->
     <section class="section about" id="about" aria-labelledby="aboutTitle">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-label"><span class="idx">01</span><span class="rule"></span><span>ABOUT</span></div>
+          <div class="section-label"><span class="idx">01</span><span class="rule"></span><span>METHOD</span></div>
           <div>
             <h2 class="section-title" id="aboutTitle">数学是思维，<br>工程是<em>答案</em>。</h2>
-            <p class="section-lead">资深系统架构师的工作不是堆技术，而是在约束里定结构：用数学建模，用架构取舍，用工程交付结果。</p>
+            <p class="section-lead">我是 AI大眼萌（Cyril），资深系统架构师。同济与里尔一大的数学训练给我建模的方法，民航地空通信与通信调度的高可靠现场给我判断的尺度，而工程交付让判断变成结果。</p>
           </div>
         </div>
 
         <div class="section-body">
-          <div class="about-copy">
-            <p class="reveal">我毕业于同济大学数学与应用数学系、法国里尔第一大学数学专业。两段数学训练留给我的核心资产，不是某一条公式，而是一种处理复杂性的方式：先把混乱的现实抽象成模型，再分清变量、约束与目标，最后在不确定里做取舍。无论是通信链路里的可靠性问题、项目里的资源边界，还是 AI 系统里的概率与误差，我习惯先找到结构，再决定怎么做。</p>
-            <p class="reveal" style="--delay:.1s">我的专业深耕在民航地空通信与通信调度领域——一个对可靠性、实时性和协同精度要求极高的现场，没有“差不多”，每一次判断都要有依据。这套高可靠现场的训练，构成我作为资深系统架构师的底色：做架构设计，先厘清边界、失效模式与回退路径，再在成本、效率与可靠性之间做取舍。工作之外，我在腾讯云架构师技术同盟担任上海理事，以「AI大眼萌」持续输出工程拆解、架构判断与 AI 实践——写作对我而言，是把经验抽象成可复用方法的过程。</p>
-          </div>
-
-          <div class="pillar-grid">
+          <div class="pillar-grid method-grid">
             <article class="pillar reveal">
               <div class="pillar-top">
-                <span class="pillar-num">01 / 数学建模</span>
+                <span class="pillar-num">01 / 数学思维</span>
                 <span class="pillar-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                     <path d="M4 19V5M4 19h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
@@ -2025,18 +2091,15 @@
                   </svg>
                 </span>
               </div>
-              <h3>先建模，再动手</h3>
-              <p>把模糊问题写成可讨论的结构：变量、约束、目标与边界。数学不是背景标签，而是我做技术判断的第一层工具。</p>
-              <div class="chips">
-                <span class="chip">抽象建模</span>
-                <span class="chip">约束分析</span>
-                <span class="chip">概率与风险</span>
-              </div>
+              <h3>先建模，看清约束</h3>
+              <p>把混乱的现实抽象成变量、约束与目标，用概率视角理解 AI 的误差与确定性，再决定用什么工具、走哪条路径。</p>
+              <div class="chips"><span class="chip">抽象建模</span><span class="chip">约束分析</span><span class="chip">概率思维</span></div>
+              <p class="method-foot">同济大学数学与应用数学 · 法国里尔第一大学数学专业</p>
             </article>
 
             <article class="pillar reveal" style="--delay:.08s">
               <div class="pillar-top">
-                <span class="pillar-num">02 / 系统架构</span>
+                <span class="pillar-num">02 / 架构判断</span>
                 <span class="pillar-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                     <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
@@ -2044,19 +2107,15 @@
                   </svg>
                 </span>
               </div>
-              <h3>先定边界，再定架构</h3>
-              <p>作为资深系统架构师，我习惯从可靠性、失效模式与演进路径出发：在民航地空通信与通信调度的高可靠现场，以及 AI 系统与复杂流程里，做架构设计与关键取舍。</p>
-              <div class="chips">
-                <span class="chip">民航地空通信</span>
-                <span class="chip">通信调度</span>
-                <span class="chip">高可靠架构</span>
-                <span class="chip">架构取舍</span>
-              </div>
+              <h3>先定边界，再做取舍</h3>
+              <p>做架构先厘清失效模式、冗余与回退路径，再在可靠性、成本与演进之间取舍，把安全边界前置到方案里。</p>
+              <div class="chips"><span class="chip">民航地空通信</span><span class="chip">通信调度</span><span class="chip">高可用架构</span></div>
+              <p class="method-foot">专业现场：民航地空通信与通信调度的高可靠系统</p>
             </article>
 
             <article class="pillar reveal" style="--delay:.16s">
               <div class="pillar-top">
-                <span class="pillar-num">03 / 交付结果</span>
+                <span class="pillar-num">03 / 工程结果</span>
                 <span class="pillar-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                     <circle cx="11" cy="13" r="7.5" stroke="currentColor" stroke-width="1.5"/>
@@ -2066,28 +2125,30 @@
                 </span>
               </div>
               <h3>让方案跑在真实世界</h3>
-              <p>不止提出想法，也把方案推进到可运行、可验证、可复盘：从协议冻结、测试门禁到真机验收，每一步都拿结果说话。</p>
-              <div class="chips">
-                <span class="chip">端到端落地</span>
-                <span class="chip">工程门禁</span>
-                <span class="chip">真实场景</span>
-              </div>
+              <p>把架构落成可执行的协议、测试门禁与验收标准；用项目方法管理节奏与风险，每个阶段都有可验证的产物。</p>
+              <div class="chips"><span class="chip">端到端落地</span><span class="chip">工程门禁</span><span class="chip">项目交付</span></div>
+              <p class="method-foot">目标不是“做完”，而是可运行、可验证、可复盘</p>
             </article>
           </div>
 
-          <div class="about-note reveal">
-            <blockquote class="about-quote">
-              数学帮我看见结构，工程让我把结构变成结果。
-              <cite>— 我的工作方法</cite>
-            </blockquote>
-            <div>
-              <h3 class="now-title">NOW / 现在关注</h3>
-              <ul class="now-list">
-                <li class="now-item"><span>01</span>面向真实系统的智能体架构与工程治理</li>
-                <li class="now-item"><span>02</span>民航地空通信与通信调度的高可靠实践</li>
-                <li class="now-item"><span>03</span>数学建模、概率思维与 AI 原理的交叉解释</li>
-                <li class="now-item"><span>04</span>把项目经验沉淀为可复用的方法与文章</li>
-              </ul>
+          <div class="cred-compact reveal" id="credentials">
+            <div class="cr-head"><span>FOUNDATION / 专业底盘</span><strong>证书是门槛，判断力才是作品</strong></div>
+            <div class="cr-body">
+              <dl class="cr-rows" style="margin:0">
+                <div class="cr-row"><dt>架构与交付</dt><dd>信息系统项目管理师（软考高级） · PMP</dd></div>
+                <div class="cr-row"><dt>AI 与安全</dt><dd>人工智能训练师（高级技师 / 一级） · 信息安全工程师 · ISC2 CC</dd></div>
+                <div class="cr-row"><dt>语言与社区</dt><dd>英语 CET-6 · 法语 CFT4 <span>｜</span> 腾讯云架构师技术同盟上海理事</dd></div>
+                <div class="cr-row"><dt>持续训练</dt><dd><span>人工智能三级证书 · 中央企业新一代移动通信人才特训班 · TAPD 敏捷研发精研班</span></dd></div>
+              </dl>
+              <div class="cr-honor">
+                <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E992bzhhhorBIvxm8lBc9muRnVe" width="900" height="1125" alt="2025年上海市专项职业技能大赛人工智能训练师三等奖奖牌（姓名已替换为公开身份）" loading="lazy" decoding="async">
+                <div>
+                  <h3>上海市专项职业技能大赛 · 三等奖</h3>
+                  <p>人工智能训练师赛项（2025.11）· 一级证书依据该赛成绩于 2026.01 获颁</p>
+                  <p>另获 2025 腾讯黑客松创新应用三等奖、公众号智能体赛道优胜奖</p>
+                  <p class="cr-privacy">证书原件、编号及真实身份信息不公开。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2100,8 +2161,8 @@
         <div class="section-head reveal">
           <div class="section-label"><span class="idx">02</span><span class="rule"></span><span>SELECTED WORK</span></div>
           <div>
-            <h2 class="section-title" id="workTitle">不只看头衔，<br>看<em>怎么解问题</em>。</h2>
-            <p class="section-lead">两个已上线作品与三个可追溯的工程样本：把真实问题、技术判断与落地结果放在同一张桌面上。</p>
+            <h2 class="section-title" id="workTitle">把判断，做成<em>能跑的系统</em>。</h2>
+            <p class="section-lead">两个已上线作品与三个工程样本，遵循同一条主线：从真实问题建模，到架构与技术取舍，再到可验证的落地结果。</p>
           </div>
         </div>
 
@@ -2252,291 +2313,30 @@
               </div>
             </article>
           </div>
-
-          <div class="case-frameworks reveal">
-            <div class="cf-head"><span>FRAMEWORKS / 可复用框架</span><span>从具体问题里抽象出来的决策工具</span></div>
-            <div class="cf-grid">
-              <a class="cf-card" href="https://mp.weixin.qq.com/s/nZ7uSEVGFz-WZzp5gPQeRQ" target="_blank" rel="noopener noreferrer">
-                <span class="cf-kicker">AGENT GOVERNANCE</span>
-                <h3>Agent Skills 工程三件套</h3>
-                <p>把架构师看重的工程纪律拆成流程编排、可组合控制与质量门禁，让 Agent 的每一步都有证据，而不是靠临场发挥。</p>
-                <span class="cf-go">查看原文 ↗</span>
-              </a>
-              <a class="cf-card" href="https://mp.weixin.qq.com/s/77ZykqKqcEOwrU4H30NriA" target="_blank" rel="noopener noreferrer">
-                <span class="cf-kicker">ARCHITECTURE DECISION</span>
-                <h3>企业智能体部署决策地图</h3>
-                <p>面对五类企业场景，用 TCO、系统边界与本体工程回答「买服务还是造轮子」，把技术选型变成可解释的决策。</p>
-                <span class="cf-go">查看原文 ↗</span>
-              </a>
-            </div>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== 03 证书与资质 ===== -->
-    <section class="section credentials" id="credentials" aria-labelledby="credentialsTitle">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="section-label"><span class="idx">03</span><span class="rule"></span><span>CREDENTIALS</span></div>
-          <div>
-            <h2 class="section-title" id="credentialsTitle">证书是门槛，<br>判断力才是<em>作品</em>。</h2>
-            <p class="section-lead">这些证书构成我的知识底盘；真正定义我的，是把知识放进真实系统、做出取舍并交付结果的判断力。</p>
-          </div>
-        </div>
 
-        <div class="section-body">
-          <div class="cred-grid">
-            <article class="award-card reveal">
-              <div class="award-media">
-                <span class="award-badge">HONOR / 荣誉</span>
-                <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E992bzhhhorBIvxm8lBc9muRnVe" width="900" height="1125" alt="2025年上海市专项职业技能大赛人工智能训练师三等奖奖牌（姓名已替换为公开身份）" decoding="async">
-              </div>
-              <div class="award-cap">
-                <span class="date">2025.11 · SHANGHAI</span>
-                <h3>上海市专项职业技能大赛</h3>
-                <p>人工智能训练师赛项 · 三等奖</p>
-              </div>
-            </article>
-
-            <div class="cred-cards">
-              <article class="cred-card reveal">
-                <div class="cred-top">
-                  <span class="cred-no">01 / HIGH LEVEL</span>
-                  <span class="cred-tag">项目管理</span>
-                </div>
-                <h3>信息系统项目管理师</h3>
-                <p class="cred-sub">Senior Information System Project Manager</p>
-                <p class="cred-desc">计算机技术与软件专业技术资格（水平）· 高级</p>
-                <div class="cred-foot">
-                  <span>软考高级</span>
-                  <span>系统思维</span>
-                </div>
-              </article>
-
-              <article class="cred-card featured reveal" style="--delay:.08s">
-                <span class="cred-watermark" aria-hidden="true">L1</span>
-                <div class="cred-top">
-                  <span class="cred-no">02 / LEVEL 1</span>
-                  <span class="cred-tag">AI 实践</span>
-                </div>
-                <h3>人工智能训练师</h3>
-                <p class="cred-sub">高级技师 / 一级</p>
-                <p class="cred-desc">职业技能等级认定 · 2026.01 获颁证书</p>
-                <div class="cred-foot">
-                  <span>职业技能等级 · 一级</span>
-                  <span>AI Trainer</span>
-                </div>
-              </article>
-
-              <article class="cred-card reveal">
-                <div class="cred-top">
-                  <span class="cred-no">03 / INTERNATIONAL</span>
-                  <span class="cred-tag">国际认证</span>
-                </div>
-                <h3>PMP</h3>
-                <p class="cred-sub">Project Management Professional</p>
-                <p class="cred-desc">国际项目管理专业人士资格认证，一套跨行业通用的项目管理语言。</p>
-                <div class="cred-foot">
-                  <span>PMI</span>
-                  <span>项目管理</span>
-                </div>
-              </article>
-
-              <article class="cred-card reveal" style="--delay:.08s">
-                <div class="cred-top">
-                  <span class="cred-no">04 / SECURITY</span>
-                  <span class="cred-tag">信息安全</span>
-                </div>
-                <h3>信息安全工程师</h3>
-                <p class="cred-sub">ISC2 CC · Certified in Cybersecurity</p>
-                <p class="cred-desc">信息安全工程师与 ISC2 CC 双认证，把安全意识前置到每一次技术选择。</p>
-                <div class="cred-foot">
-                  <span>信息安全工程师</span>
-                  <span>ISC2 CC</span>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <div class="cred-strip reveal">
-            <div class="cred-strip-item">
-              <div class="cs-label">EDUCATION / 教育</div>
-              <div class="cs-main">同济大学 · 数学与应用数学</div>
-              <div class="cs-main cs-main-sub">法国里尔第一大学 · 数学专业</div>
-              <div class="cs-sub">思维底座：抽象建模 · 约束分析 · 系统判断</div>
-            </div>
-            <div class="cred-strip-item">
-              <div class="cs-label">LANGUAGES / 语言</div>
-              <div class="cs-main">英语 CET-6 · 法语 CFT4</div>
-              <div class="cs-sub">保持跨语言学习与信息获取的习惯</div>
-            </div>
-            <div class="cred-strip-item">
-              <div class="cs-label">COMMUNITY / 社区</div>
-              <div class="cs-main">腾讯云架构师技术同盟 · 上海理事</div>
-              <div class="cs-sub">技术交流之外，我更看重把工程实践讲清楚</div>
-            </div>
-            <div class="cred-strip-item">
-              <div class="cs-label">MORE HONORS / 其他荣誉</div>
-              <div class="cs-main">2025 腾讯黑客松 · 创新应用三等奖</div>
-              <div class="cs-sub">2025 黑客松 · 微信公众号智能体赛道优胜奖</div>
-            </div>
-          </div>
-
-          <p class="cred-note reveal">
-            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <rect x="3" y="7" width="10" height="7" rx="1.5" stroke="currentColor" stroke-width="1.2"/>
-              <path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-            </svg>
-            为保护个人信息，证书原件、证书编号及身份证件信息不在本站公开展示。
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 04 能力体系 ===== -->
-    <section class="section capabilities" id="capabilities" aria-labelledby="capabilitiesTitle">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="section-label"><span class="idx">04</span><span class="rule"></span><span>CAPABILITIES</span></div>
-          <div>
-            <h2 class="section-title" id="capabilitiesTitle">把数学的严谨，<br>变成系统的<em>确定性</em>。</h2>
-            <p class="section-lead">五个能力维度围绕资深系统架构师的判断展开：数学建模是底座，民航地空通信与通信调度是专业现场，AI 工程化、架构安全与项目交付是向外延伸的解法。</p>
-          </div>
-        </div>
-
-        <div class="section-body">
-          <div class="cap-layout reveal">
-            <div class="cap-tabs" role="tablist" aria-label="能力维度" aria-orientation="vertical">
-              <button class="cap-tab" type="button" role="tab" id="tab-math" aria-selected="true" aria-controls="panel-math" tabindex="0" data-index="01">
-                <span class="tab-no">01</span><span class="tab-name">数学建模</span><span class="tab-arrow" aria-hidden="true">↗</span>
-              </button>
-              <button class="cap-tab" type="button" role="tab" id="tab-comms" aria-selected="false" aria-controls="panel-comms" tabindex="-1" data-index="02">
-                <span class="tab-no">02</span><span class="tab-name">通信与调度</span><span class="tab-arrow" aria-hidden="true">↗</span>
-              </button>
-              <button class="cap-tab" type="button" role="tab" id="tab-ai" aria-selected="false" aria-controls="panel-ai" tabindex="-1" data-index="03">
-                <span class="tab-no">03</span><span class="tab-name">AI 工程化</span><span class="tab-arrow" aria-hidden="true">↗</span>
-              </button>
-              <button class="cap-tab" type="button" role="tab" id="tab-sec" aria-selected="false" aria-controls="panel-sec" tabindex="-1" data-index="04">
-                <span class="tab-no">04</span><span class="tab-name">架构与安全</span><span class="tab-arrow" aria-hidden="true">↗</span>
-              </button>
-              <button class="cap-tab" type="button" role="tab" id="tab-pm" aria-selected="false" aria-controls="panel-pm" tabindex="-1" data-index="05">
-                <span class="tab-no">05</span><span class="tab-name">项目交付</span><span class="tab-arrow" aria-hidden="true">↗</span>
-              </button>
-            </div>
-
-            <div class="cap-panel-wrap">
-              <div class="cap-panel" role="tabpanel" id="panel-math" aria-labelledby="tab-math">
-                <div class="cap-kicker"><span>MATHEMATICAL MODELING</span><span class="count"><span id="tabIndex">01</span> / 05</span></div>
-                <h3>先建模，再动手。</h3>
-                <p class="cap-desc">同济大学与法国里尔第一大学的数学专业训练，给了我处理复杂问题的底层方式：把现实抽象成结构，再在约束里找解。</p>
-                <ul class="cap-list">
-                  <li>先拆变量、约束与目标：通信链路可靠性、项目资源边界、AI 概率误差，本质都是同一类建模题。</li>
-                  <li>用概率与统计判断 AI 的确定性与边界：理解模型为什么会产生误差，也知道哪些结论可以信、哪些需要验证。</li>
-                  <li>习惯把工程问题写成可推演的结构，再决定用什么工具、走哪条路径，而不是先堆方案。</li>
-                </ul>
-                <div class="chips">
-                  <span class="chip">抽象建模</span>
-                  <span class="chip">约束分析</span>
-                  <span class="chip">概率思维</span>
-                  <span class="chip">第一性原理</span>
-                </div>
-              </div>
-
-              <div class="cap-panel" role="tabpanel" id="panel-comms" aria-labelledby="tab-comms" hidden>
-                <div class="cap-kicker"><span>AVIATION COMMUNICATION &amp; DISPATCH</span><span class="count">02 / 05</span></div>
-                <h3>高可靠现场，把确定性做出来。</h3>
-                <p class="cap-desc">专精于民航地空通信与通信调度领域。这是一个对稳定性、实时性与协同精度要求极高的场景，也塑造了我面对复杂系统时的基本判断。</p>
-                <ul class="cap-list">
-                  <li>熟悉民航地空通信链路、通信调度协同与安全边界之间的关系，习惯从失效模式反推设计。</li>
-                  <li>在高可靠场景里，先明确边界、冗余与预案，再谈效率与优化；关键环节不接受“差不多”。</li>
-                  <li>把这套现场方法带进系统架构与 AI 工程：先保证可用、可回退，再持续演进。</li>
-                </ul>
-                <div class="chips">
-                  <span class="chip">民航地空通信</span>
-                  <span class="chip">通信调度</span>
-                  <span class="chip">高可用</span>
-                  <span class="chip">容灾与降级</span>
-                </div>
-              </div>
-
-              <div class="cap-panel" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" hidden>
-                <div class="cap-kicker"><span>AI ENGINEERING</span><span class="count">03 / 05</span></div>
-                <h3>把 AI 放进工程约束里。</h3>
-                <p class="cap-desc">关注的不只是“模型能做什么”，而是怎样让 Agent 在真实仓库、真实设备与真实流程里可靠地交付。</p>
-                <ul class="cap-list">
-                  <li>用 Agent Skills 工程三件套、SDD 与质量门禁约束 AI 开发流程，让每一步都有证据、可回滚。</li>
-                  <li>实践覆盖端到端硬件改造、会议转写产品、智能体部署决策与多模态创作，从协议冻结到真机验收完整走通。</li>
-                  <li>人工智能训练师高级技师（一级）；持续把一线判断写成可复用的方法，而不是停留在工具测评。</li>
-                </ul>
-                <div class="chips">
-                  <span class="chip">Agent Skills</span>
-                  <span class="chip">SDD</span>
-                  <span class="chip">端到端硬件</span>
-                  <span class="chip">智能体部署决策</span>
-                  <span class="chip">多模态实践</span>
-                </div>
-              </div>
-
-              <div class="cap-panel" role="tabpanel" id="panel-sec" aria-labelledby="tab-sec" hidden>
-                <div class="cap-kicker"><span>SENIOR SYSTEM ARCHITECT / ARCHITECTURE, SRE &amp; SECURITY</span><span class="count">04 / 05</span></div>
-                <h3>架构先行，让系统跑得快也扛得住。</h3>
-                <p class="cap-desc">作为资深系统架构师，我从航空通信高可用容灾到 SRE 工程实践，用架构、流程与可观测性共同定义一个系统是否可靠，也把安全边界前置到方案里。</p>
-                <ul class="cap-list">
-                  <li>做架构先看约束与失效模式：以「架构冗余—流程闭环—智能运维」拆解高可用——物理隔离 + 逻辑独立、多链路冗余、优雅降级。</li>
-                  <li>关注 SRE 工程实践、监控告警、故障复盘与 AIOps 人机协同，让可靠性可以被设计和验证。</li>
-                  <li>信息安全工程师与 ISC2 CC 的知识底座，把威胁建模、权限边界与数据最小化前置到方案阶段。</li>
-                </ul>
-                <div class="chips">
-                  <span class="chip">高可用容灾</span>
-                  <span class="chip">优雅降级</span>
-                  <span class="chip">SRE</span>
-                  <span class="chip">威胁建模</span>
-                  <span class="chip">ISC2 CC</span>
-                </div>
-              </div>
-
-              <div class="cap-panel" role="tabpanel" id="panel-pm" aria-labelledby="tab-pm" hidden>
-                <div class="cap-kicker"><span>PROJECT DELIVERY</span><span class="count">05 / 05</span></div>
-                <h3>在不确定里，把事推进到结果。</h3>
-                <p class="cap-desc">项目管理的价值不是多写文档，而是在资源、时间与风险之间做取舍，让团队知道下一步往哪走。</p>
-                <ul class="cap-list">
-                  <li>以信息系统项目管理师（软考高级）与 PMP 的知识体系，把现场经验转成目标拆解、风险识别与闭环推进。</li>
-                  <li>在多方协作中把模糊需求翻译成可执行的计划，先定义验收标准，再安排节奏。</li>
-                  <li>强调可验证的交付：每个阶段都有产物、有检查点，也有能复用的复盘。</li>
-                </ul>
-                <div class="chips">
-                  <span class="chip">信息系统项目管理师</span>
-                  <span class="chip">PMP</span>
-                  <span class="chip">目标拆解</span>
-                  <span class="chip">风险闭环</span>
-                  <span class="chip">验收标准</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 05 知识图谱 ===== -->
+    <!-- ===== 03 知识与写作 ===== -->
     <section class="section knowledge" id="knowledge" aria-labelledby="knowledgeTitle">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-label"><span class="idx">05</span><span class="rule"></span><span>KNOWLEDGE MAP</span></div>
+          <div class="section-label"><span class="idx">03</span><span class="rule"></span><span>THINKING</span></div>
           <div>
-            <h2 class="section-title" id="knowledgeTitle">写作不是堆叠，<br>是一张<em>知识网络</em>。</h2>
-            <p class="section-lead">把 89 篇可检索文章归为 6 个主题簇，再映射到 7 个理论与能力维度。连线宽度代表文章篇数；点选主题，查看它贡献了什么。</p>
+            <h2 class="section-title" id="knowledgeTitle">把工程判断，<br>沉淀成<em>知识体系</em>。</h2>
+            <p class="section-lead">主理公众号「AI大眼萌」。写作不是零散输出，而是把通信、架构与 AI 工程里的判断抽象成理论维度，再反哺下一轮实践。</p>
           </div>
         </div>
 
         <div class="section-body">
-          <div class="kmap-stats reveal">
-            <div class="kmap-stat"><strong>89</strong><span>篇可检索文章</span></div>
-            <div class="kmap-stat"><strong>6</strong><span>个文章主题簇</span></div>
-            <div class="kmap-stat"><strong>7</strong><span>个理论 / 能力维度</span></div>
-            <div class="kmap-stat"><strong>17</strong><span>条贡献连线</span></div>
+          <div class="kmap-stats reveal" aria-label="公众号写作与知识图谱数据">
+            <div class="kmap-stat"><strong>93</strong><span>篇发表 · 78 篇原创</span></div>
+            <div class="kmap-stat"><strong>89</strong><span>篇可检索（图谱样本）</span></div>
+            <div class="kmap-stat"><strong>90,483</strong><span>次累计阅读</span></div>
+            <div class="kmap-stat"><strong>10,644</strong><span>次分享</span></div>
           </div>
+          <p class="writing-source">数据截至 2026.12 · 来源：微信公众号「AI大眼萌」后台导出；图谱归为 6 个主题簇、映射到 7 个理论维度。</p>
 
           <div class="kmap-card reveal">
             <div class="kmap-head">
@@ -2564,396 +2364,44 @@
           </div>
 
           <p class="kmap-note">口径：基于公众号后台导出的 93 条发表记录，剔除 1 条失效记录并合并 3 条重复截断摘要后为 89 篇；每篇按主主题归入一个簇，再按内容贡献拆分到理论维度，连线宽度按篇数计。数据与原文链接可在下方「文章」区核对。</p>
-        </div>
-      </div>
-    </section>
 
-    <!-- ===== 06 在场经历 ===== -->
-    <section class="section journey" id="journey" aria-labelledby="journeyTitle">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="section-label"><span class="idx">06</span><span class="rule"></span><span>JOURNEY</span></div>
-          <div>
-            <h2 class="section-title" id="journeyTitle">判断力，<br>来自一次次<em>到场</em>。</h2>
-            <p class="section-lead">2025—2026 的工程实践、比赛与现场：每一次到场，都是把“想法”推进成“结果”的过程。</p>
-          </div>
-        </div>
+          <div class="writing-sub" id="writing">
+            <div class="writing-list-head reveal"><span>SELECTED / 沿主线挑选的代表文章</span><span>架构决策 · Agent 工程 · 高可靠通信</span></div>
 
-        <div class="section-body">
-          <!-- 2026 -->
-          <div class="year-block reveal">
-            <div class="year-grid">
-              <div class="year-sticky">
-                <div class="year-num">2026</div>
-                <div class="year-label">NOW / 进行时</div>
-              </div>
-              <div class="year-entries">
-                <article class="j-item">
-                  <div class="j-date">2026.09</div>
-                  <div>
-                    <h3 class="j-title">EasyInput 键盘「心情灯效」真机跑通</h3>
-                    <p class="j-desc">用 1 个固件 + 3 个 Agent Skill 完成端到端硬件开发：冻结 36 字节 EIMR 协议，63 项宿主测试转绿，5 种心情灯效通过真机验收。</p>
-                  </div>
-                  <span class="j-tag live">工程</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2026.07</div>
-                  <div>
-                    <h3 class="j-title">Meeting Recorder 上线</h3>
-                    <p class="j-desc">纯前端、不装插件、不设后台数据库的会议网页：实时转写、自动纪要、全文问答、白板与归档五条链路跑通。</p>
-                  </div>
-                  <span class="j-tag live">上线</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2026.11</div>
-                  <div>
-                    <h3 class="j-title">“秉科学之至・展艺术风华”开幕式</h3>
-                    <p class="j-desc">参加“秉科学之至・展艺术风华”开幕式，现场聆听钱峰院士致辞，以及樊春海院士题为《书写DNA：信息技术与生物技术交融迸发的无限潜力》的主题演讲。</p>
-                  </div>
-                  <span class="j-tag">学习</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2026.01</div>
-                  <div>
-                    <h3 class="j-title">获颁人工智能训练师 · 高级技师（一级）</h3>
-                    <p class="j-desc">取得职业技能等级证书，职业技能等级为高级技师 / 一级；证书依据 2025 上海市专项职业技能大赛成绩颁发。</p>
-                  </div>
-                  <span class="j-tag live">证书</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2026</div>
-                  <div>
-                    <h3 class="j-title">腾讯云架构师技术同盟 · 上海理事</h3>
-                    <p class="j-desc">参与上海地区架构师社区交流与共建，和同行在真实场景里交换经验与工具箱。</p>
-                  </div>
-                  <span class="j-tag live">进行中</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2026</div>
-                  <div>
-                    <h3 class="j-title">佘山交流 · 走进自然，交换 AI 工具箱</h3>
-                    <p class="j-desc">在户外交流与讨论中分享自己的 AI 工具箱，也听听同行正在解决什么问题。</p>
-                  </div>
-                  <span class="j-tag">社区</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2026</div>
-                  <div>
-                    <h3 class="j-title">MANTLE × OpenBuild · Turing Test 2026 Hackathon</h3>
-                    <p class="j-desc">走进开发者与黑客松现场，观察 AI 与开放协作的最新实践。</p>
-                  </div>
-                  <span class="j-tag">学习</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2026</div>
-                  <div>
-                    <h3 class="j-title">AI 时代的 OPC 模式与机遇</h3>
-                    <p class="j-desc">参与主题交流，关注 AI 时代个人、团队与组织之间的协作方式。</p>
-                  </div>
-                  <span class="j-tag">交流</span>
-                </article>
-              </div>
+            <div class="writing-highlight reveal">
+              <div><span class="wh-tag">传播最广</span><h3>Cursor 编写微信小程序全攻略</h3><span class="wh-meta">阅读 63,424 · 分享 7,563</span></div>
+              <a class="case-link" href="https://mp.weixin.qq.com/s/5EGF0vHVtQU1Pn-2kiip7Q" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
             </div>
-          </div>
 
-          <!-- 2025 -->
-          <div class="year-block reveal">
-            <div class="year-grid">
-              <div class="year-sticky">
-                <div class="year-num">2025</div>
-                <div class="year-label">THEN / 积累</div>
-              </div>
-              <div class="year-entries">
-                <article class="j-item">
-                  <div class="j-date">2025.12</div>
-                  <div>
-                    <h3 class="j-title">黑客松 · 微信公众号智能体赛道优胜奖</h3>
-                    <p class="j-desc">在黑客松实战中完成微信公众号智能体方向的探索，获得赛道优胜奖。</p>
-                  </div>
-                  <span class="j-tag">荣誉</span>
-                </article>
+            <div class="writing-grid">
+              <article class="writing-card reveal">
+                <div class="wc-top"><span class="wc-cat">AI 工程</span><span class="wc-date">2026.07.13</span></div>
+                <h3><a href="https://mp.weixin.qq.com/s/nZ7uSEVGFz-WZzp5gPQeRQ" target="_blank" rel="noopener noreferrer">别再只让 AI 写代码了：架构师用 Agent Skills 三件套把工程纪律焊进流程</a></h3>
+                <p>把架构师看重的工程纪律，拆成一套可执行的 Agent Skills 工作流。</p>
+                <div class="wc-foot"><span>架构治理 · 工程规范</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
+              </article>
 
-                <article class="j-item">
-                  <div class="j-date">2025.11</div>
-                  <div>
-                    <h3 class="j-title">2025 上海市专项职业技能大赛 · 人工智能训练师三等奖</h3>
-                    <p class="j-desc">在市级专项职业技能竞赛中完成人工智能训练师赛项，获三等奖。</p>
-                  </div>
-                  <span class="j-tag">荣誉</span>
-                </article>
+              <article class="writing-card reveal">
+                <div class="wc-top"><span class="wc-cat">架构决策</span><span class="wc-date">2026.10.19</span></div>
+                <h3><a href="https://mp.weixin.qq.com/s/77ZykqKqcEOwrU4H30NriA" target="_blank" rel="noopener noreferrer">买服务还是造轮子？五类企业的智能体部署决策地图</a></h3>
+                <p>用 TCO、系统边界与本体工程回答「买服务还是自建」，把选型变成可解释的决策。</p>
+                <div class="wc-foot"><span>TCO 与边界 · 选型判断</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
+              </article>
 
-                <article class="j-item">
-                  <div class="j-date">2025.11</div>
-                  <div>
-                    <h3 class="j-title">SACC 2025 中国系统架构师大会 / Show Me The Agent 大赛</h3>
-                    <p class="j-desc">走进架构师大会与 Agent 主题赛事现场，保持对技术前沿的在场感。</p>
-                  </div>
-                  <span class="j-tag">学习</span>
-                </article>
+              <article class="writing-card reveal">
+                <div class="wc-top"><span class="wc-cat">架构 · 运维</span><span class="wc-date">2025.08.16</span></div>
+                <h3><a href="https://mp.weixin.qq.com/s/89xw1yFwQe594C7iV6UyMw" target="_blank" rel="noopener noreferrer">SRE工程实践与架构设计深度解析</a></h3>
+                <p>系统梳理 SRE 工程实践与架构设计要点，连接高可靠架构与日常运维闭环。</p>
+                <div class="wc-foot"><span>阅读 3,206</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
+              </article>
 
-                <article class="j-item">
-                  <div class="j-date">2025.10</div>
-                  <div>
-                    <h3 class="j-title">TAPD 敏捷研发精研班</h3>
-                    <p class="j-desc">系统学习敏捷研发与协作方法，把工具背后的工作方式带回来。</p>
-                  </div>
-                  <span class="j-tag">学习</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2025.09</div>
-                  <div>
-                    <h3 class="j-title">腾讯黑客松 · 创新应用三等奖；佘山同盟户外讨论会</h3>
-                    <p class="j-desc">一边在赛场做创新应用，一边在户外和同行讨论技术与协作。</p>
-                  </div>
-                  <span class="j-tag">荣誉</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2025.08</div>
-                  <div>
-                    <h3 class="j-title">同盟会 · AI 时代架构师闭门会</h3>
-                    <p class="j-desc">参与闭门交流，关注 AI 时代架构师的角色变化与能力更新。</p>
-                  </div>
-                  <span class="j-tag">社区</span>
-                </article>
-
-                <article class="j-item">
-                  <div class="j-date">2025.06</div>
-                  <div>
-                    <h3 class="j-title">人工智能三级证书；中央企业新一代移动通信人才特训班</h3>
-                    <p class="j-desc">从人工智能基础能力到新一代移动通信，开启这一年的持续学习。</p>
-                  </div>
-                  <span class="j-tag">学习</span>
-                </article>
-              </div>
+              <article class="writing-card reveal">
+                <div class="wc-top"><span class="wc-cat">架构 · 通信</span><span class="wc-date">2025.06.26</span></div>
+                <h3><a href="https://mp.weixin.qq.com/s/NBCD1JCCbHspcC7anYQJqw" target="_blank" rel="noopener noreferrer">6G与AI融合：未来通信技术的发展趋势与应用前景</a></h3>
+                <p>从通信专业现场出发，梳理 6G 与 AI 融合的技术趋势与应用前景。</p>
+                <div class="wc-foot"><span>阅读 3,988</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
+              </article>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 07 现场 ===== -->
-    <section class="section gallery" id="gallery" aria-labelledby="galleryTitle">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="section-label"><span class="idx">07</span><span class="rule"></span><span>ON SITE</span></div>
-          <div>
-            <h2 class="section-title" id="galleryTitle">在现场，<br>和同行<em>交换工具箱</em>。</h2>
-            <p class="section-lead">技术社区、行业交流、学习现场与荣誉时刻。点开任意一张，看看当时的切片。</p>
-          </div>
-        </div>
-
-        <div class="section-body">
-          <div class="gallery-bar">
-            <div class="gallery-filters" role="group" aria-label="筛选现场照片">
-              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
-              <button class="filter-btn" type="button" data-filter="community" aria-pressed="false">社区交流</button>
-              <button class="filter-btn" type="button" data-filter="studio" aria-pressed="false">学习现场</button>
-              <button class="filter-btn" type="button" data-filter="academic" aria-pressed="false">学术报告</button>
-              <button class="filter-btn" type="button" data-filter="honor" aria-pressed="false">荣誉时刻</button>
-            </div>
-            <div class="gallery-count" id="galleryCount" aria-live="polite"><strong>07</strong> / 07</div>
-          </div>
-
-          <div class="masonry" id="galleryMasonry">
-            <article class="gallery-card" data-cat="academic" data-title="“秉科学之至・展艺术风华”开幕式" data-desc="钱峰院士致辞，樊春海院士作题为《书写DNA：信息技术与生物技术交融迸发的无限潜力》的主题演讲。">
-              <button class="gallery-open" type="button" aria-label="放大查看：秉科学之至・展艺术风华开幕式">
-                <span class="gallery-media">
-                  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oc0VbWFtuoJMefxWoYucrtgOnif" width="1400" height="933" alt="“秉科学之至・展艺术风华”开幕式现场，礼堂内参与者集体合影" decoding="async">
-                  <span class="zoom-hint" aria-hidden="true">↗</span>
-                </span>
-              </button>
-              <div class="gallery-cap">
-                <div class="gallery-meta"><span>2026.11</span><span class="cat">学术报告</span></div>
-                <h3>“秉科学之至・展艺术风华”开幕式</h3>
-                <p>钱峰院士致辞，樊春海院士作《书写DNA：信息技术与生物技术交融迸发的无限潜力》主题演讲。</p>
-              </div>
-            </article>
-
-            <article class="gallery-card" data-cat="community" data-title="走进自然，交换 AI 工具箱" data-desc="在腾讯云架构师技术同盟上海地区的户外交流中，拿起麦克风分享自己的 AI 工具箱。">
-              <button class="gallery-open" type="button" aria-label="放大查看：走进自然，交换 AI 工具箱">
-                <span class="gallery-media">
-                  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VQowbnK00ordLEx2IvgccJeInKf" width="1400" height="933" alt="AI大眼萌（Cyril）在佘山交流现场手持麦克风分享 AI 工具箱" decoding="async">
-                  <span class="zoom-hint" aria-hidden="true">↗</span>
-                </span>
-              </button>
-              <div class="gallery-cap">
-                <div class="gallery-meta"><span>2026 · 佘山</span><span class="cat">社区交流</span></div>
-                <h3>走进自然，交换 AI 工具箱</h3>
-                <p>在腾讯云架构师技术同盟上海地区的户外交流中，拿起麦克风分享自己的 AI 工具箱。</p>
-              </div>
-            </article>
-
-            <article class="gallery-card" data-cat="studio" data-title="MANTLE × OpenBuild · Turing Test 2026 Hackathon" data-desc="在开发者现场，感受 AI 与开放协作的节奏。">
-              <button class="gallery-open" type="button" aria-label="放大查看：MANTLE × OpenBuild Turing Test 2026 Hackathon">
-                <span class="gallery-media">
-                  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ODa1bdbZTo8XuExsdabcWbr9nLd" width="1300" height="867" alt="AI大眼萌（Cyril）在 MANTLE × OpenBuild 活动现场，身旁放着绿色标语牌" decoding="async">
-                  <span class="zoom-hint" aria-hidden="true">↗</span>
-                </span>
-              </button>
-              <div class="gallery-cap">
-                <div class="gallery-meta"><span>2026</span><span class="cat">学习现场</span></div>
-                <h3>MANTLE × OpenBuild · Turing Test 2026 Hackathon</h3>
-                <p>在开发者现场，感受 AI 与开放协作的节奏。</p>
-              </div>
-            </article>
-
-            <article class="gallery-card" data-cat="community" data-title="走进自然，也走进彼此的经验" data-desc="和同行在户外讨论交流，把技术话题放进更松弛的场景里。">
-              <button class="gallery-open" type="button" aria-label="放大查看：走进自然，也走进彼此的经验">
-                <span class="gallery-media">
-                  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QInfbK7mxoqEvWx4hDVcZDtwnec" width="1300" height="866" alt="AI大眼萌（Cyril）与同行在佘山户外林间合影" decoding="async">
-                  <span class="zoom-hint" aria-hidden="true">↗</span>
-                </span>
-              </button>
-              <div class="gallery-cap">
-                <div class="gallery-meta"><span>2026 · 佘山</span><span class="cat">社区交流</span></div>
-                <h3>走进自然，也走进彼此的经验</h3>
-                <p>和同行在户外讨论交流，把技术话题放进更松弛的场景里。</p>
-              </div>
-            </article>
-
-            <article class="gallery-card" data-cat="studio" data-title="Turing Test 2026 · 分享现场" data-desc="聆听项目分享，观察 AI 应用如何从想法走向原型。">
-              <button class="gallery-open" type="button" aria-label="放大查看：Turing Test 2026 分享现场">
-                <span class="gallery-media">
-                  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HKSlb05QpozZbqx4ogScYIbWnae" width="1400" height="933" alt="Turing Test 2026 Hackathon 分享现场，观众面向大屏幕" decoding="async">
-                  <span class="zoom-hint" aria-hidden="true">↗</span>
-                </span>
-              </button>
-              <div class="gallery-cap">
-                <div class="gallery-meta"><span>2026</span><span class="cat">学习现场</span></div>
-                <h3>Turing Test 2026 · 分享现场</h3>
-                <p>聆听项目分享，观察 AI 应用如何从想法走向原型。</p>
-              </div>
-            </article>
-
-            <article class="gallery-card" data-cat="community" data-title="腾讯云架构师技术同盟 · 上海" data-desc="作为上海理事，和一群认真做事的人定期见面、持续交换。">
-              <button class="gallery-open" type="button" aria-label="放大查看：腾讯云架构师技术同盟上海合影">
-                <span class="gallery-media">
-                  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YKCAbqd6Tok1Mex0N53cSTMunvc" width="1400" height="933" alt="腾讯云架构师技术同盟上海地区成员在佘山合影" decoding="async">
-                  <span class="zoom-hint" aria-hidden="true">↗</span>
-                </span>
-              </button>
-              <div class="gallery-cap">
-                <div class="gallery-meta"><span>2026 · 上海</span><span class="cat">社区交流</span></div>
-                <h3>腾讯云架构师技术同盟 · 上海</h3>
-                <p>作为上海理事，和一群认真做事的人定期见面、持续交换。</p>
-              </div>
-            </article>
-
-            <article class="gallery-card" data-cat="honor" data-title="上海市专项职业技能大赛 · 三等奖" data-desc="2025 上海市专项职业技能大赛，人工智能训练师赛项 · 三等奖。">
-              <button class="gallery-open" type="button" aria-label="放大查看：2025 上海市专项职业技能大赛三等奖奖牌">
-                <span class="gallery-media">
-                  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E992bzhhhorBIvxm8lBc9muRnVe" width="900" height="1125" alt="2025年上海市专项职业技能大赛人工智能训练师三等奖奖牌（姓名已替换为公开身份）" decoding="async">
-                  <span class="zoom-hint" aria-hidden="true">↗</span>
-                </span>
-              </button>
-              <div class="gallery-cap">
-                <div class="gallery-meta"><span>2025.11 · 上海</span><span class="cat">荣誉时刻</span></div>
-                <h3>上海市专项职业技能大赛</h3>
-                <p>人工智能训练师赛项 · 三等奖。</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 08 公众号写作 ===== -->
-    <section class="section writing" id="writing" aria-labelledby="writingTitle">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="section-label"><span class="idx">08</span><span class="rule"></span><span>WRITING</span></div>
-          <div>
-            <h2 class="section-title" id="writingTitle">把工程判断，<br>写成<em>可复用的方法</em>。</h2>
-            <p class="section-lead">主理微信公众号「AI大眼萌」。围绕民航通信、Agent 工程、SRE 架构、企业 AI 决策与多模态实践，把一线判断整理成可追溯、可复用的文章；上图知识图谱即由这些文章聚类而成。</p>
-          </div>
-        </div>
-
-        <div class="section-body">
-          <div class="writing-stats reveal" aria-label="公众号写作数据">
-            <div class="ws-item"><span class="ws-num">93</span><span class="ws-label">篇发表文章</span></div>
-            <div class="ws-item"><span class="ws-num">78</span><span class="ws-label">篇原创</span></div>
-            <div class="ws-item"><span class="ws-num">90,483</span><span class="ws-label">次累计阅读</span></div>
-            <div class="ws-item"><span class="ws-num">10,644</span><span class="ws-label">次分享</span></div>
-          </div>
-          <p class="writing-source reveal">数据截至 2026.12 · 来源：微信公众号「AI大眼萌」后台导出</p>
-
-          <article class="writing-lead reveal">
-            <div class="wl-main">
-              <div class="wl-kicker"><span>FEATURED / 代表作</span><span>2024.11</span></div>
-              <h3>新手必看：Cursor软件编写微信小程序全攻略</h3>
-              <p>微信公众号里传播最广的一篇：用 Cursor 编写微信小程序的完整攻略，单篇阅读 6.3 万+、分享 7,500+。</p>
-              <div class="wl-meta"><span>阅读 63,424</span><span>点赞 811</span><span>分享 7,563</span></div>
-            </div>
-            <a class="wl-link" href="https://mp.weixin.qq.com/s/5EGF0vHVtQU1Pn-2kiip7Q" target="_blank" rel="noopener noreferrer">阅读原文 <span aria-hidden="true">↗</span></a>
-          </article>
-
-          <div class="writing-list-head reveal"><span>SELECTED / 精选文章</span><span>按主题与影响力挑选</span></div>
-          <div class="writing-grid">
-            <article class="writing-card reveal">
-              <div class="wc-top"><span class="wc-cat">AI 工程</span><span class="wc-date">2026.07.13</span></div>
-              <h3><a href="https://mp.weixin.qq.com/s/nZ7uSEVGFz-WZzp5gPQeRQ" target="_blank" rel="noopener noreferrer">别再只让 AI 写代码了：架构师用 Agent Skills 三件套把工程纪律焊进流程</a></h3>
-              <p>把架构师看重的工程纪律，拆成一套可执行的 Agent Skills 工作流。</p>
-              <div class="wc-foot"><span>阅读 132</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
-            </article>
-
-            <article class="writing-card reveal">
-              <div class="wc-top"><span class="wc-cat">企业 AI</span><span class="wc-date">2026.10.19</span></div>
-              <h3><a href="https://mp.weixin.qq.com/s/77ZykqKqcEOwrU4H30NriA" target="_blank" rel="noopener noreferrer">买服务还是造轮子？五类企业的智能体部署决策地图</a></h3>
-              <p>面对五类企业的智能体部署场景，给出买服务还是自建的决策思路。</p>
-              <div class="wc-foot"><span>阅读 8</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
-            </article>
-
-            <article class="writing-card reveal">
-              <div class="wc-top"><span class="wc-cat">工具实测</span><span class="wc-date">2026.12</span></div>
-              <h3><a href="https://mp.weixin.qq.com/s/m3Wuml5SDCTFfx6EjTin1w" target="_blank" rel="noopener noreferrer">Seedance 2.5 Flash 实测：三条测试片，一条 30 秒正片</a></h3>
-              <p>三条测试片、一条 30 秒正片，记录 Seedance 2.5 Flash 的真实出片表现。</p>
-              <div class="wc-foot"><span>阅读 51</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
-            </article>
-
-            <article class="writing-card reveal">
-              <div class="wc-top"><span class="wc-cat">工作流</span><span class="wc-date">2026.07.24</span></div>
-              <h3><a href="https://mp.weixin.qq.com/s/nG1v3NpX9m0nPrBSoAEVAQ" target="_blank" rel="noopener noreferrer">不装插件、不连服务器：一个网页手机电脑通吃，搞定录音转写+自动纪要+飞书归档</a></h3>
-              <p>一个网页打通录音转写、自动纪要与飞书归档，手机和电脑都能用。</p>
-              <div class="wc-foot"><span>阅读 44</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
-            </article>
-
-            <article class="writing-card reveal">
-              <div class="wc-top"><span class="wc-cat">架构 · 通信</span><span class="wc-date">2025.06.26</span></div>
-              <h3><a href="https://mp.weixin.qq.com/s/NBCD1JCCbHspcC7anYQJqw" target="_blank" rel="noopener noreferrer">6G与AI融合：未来通信技术的发展趋势与应用前景</a></h3>
-              <p>围绕 6G 与 AI 的融合，梳理未来通信技术的发展趋势与应用前景。</p>
-              <div class="wc-foot"><span>阅读 3,988</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
-            </article>
-
-            <article class="writing-card reveal">
-              <div class="wc-top"><span class="wc-cat">架构 · 运维</span><span class="wc-date">2025.08.16</span></div>
-              <h3><a href="https://mp.weixin.qq.com/s/89xw1yFwQe594C7iV6UyMw" target="_blank" rel="noopener noreferrer">SRE工程实践与架构设计深度解析</a></h3>
-              <p>系统梳理 SRE 工程实践与架构设计的要点，单篇阅读超过 3,200。</p>
-              <div class="wc-foot"><span>阅读 3,206</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
-            </article>
-
-            <article class="writing-card reveal">
-              <div class="wc-top"><span class="wc-cat">信息安全</span><span class="wc-date">2026.03.09</span></div>
-              <h3><a href="https://mp.weixin.qq.com/s/Jlhk1F6ux8l-Ze6zuS5YZw" target="_blank" rel="noopener noreferrer">深度剖析OpenClaw的双重安全困境与防护之道</a></h3>
-              <p>拆解 OpenClaw 的双重安全困境，并讨论对应的防护路径。</p>
-              <div class="wc-foot"><span>阅读 21</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
-            </article>
-
-            <article class="writing-card reveal">
-              <div class="wc-top"><span class="wc-cat">方法论</span><span class="wc-date">2026.10.04</span></div>
-              <h3><a href="https://mp.weixin.qq.com/s/ZuR9_iZqdiEmQQzBFfT0Ew" target="_blank" rel="noopener noreferrer">别抄 ASD-STE100 这个词，抄 Karpathy 找词的方法</a></h3>
-              <p>与其照搬一个术语，不如学会 Karpathy 找词背后的方法。</p>
-              <div class="wc-foot"><span>阅读 568</span><span class="wc-go" aria-hidden="true">阅读原文 ↗</span></div>
-            </article>
-          </div>
 
           <details class="writing-archive reveal">
             <summary>
@@ -3071,6 +2519,108 @@
 <!-- WRITING_ARCHIVE_END -->
             </div>
           </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 现场与认可 ===== -->
+    <section class="section journey" id="journey" aria-labelledby="journeyTitle">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-label"><span class="idx">04</span><span class="rule"></span><span>ON SITE</span></div>
+          <div>
+            <h2 class="section-title" id="journeyTitle">在现场，<br>和同行<em>交换判断</em>。</h2>
+            <p class="section-lead">不铺陈流水账，只保留与架构、通信和 AI 工程判断相关的现场切片；点击照片可放大查看。</p>
+          </div>
+        </div>
+
+        <div class="section-body">
+          <div class="proof-grid">
+            <div class="reveal" id="gallery">
+              <div class="proof-subhead"><span>MILESTONES / 关键现场</span><span>2025—2026</span></div>
+              <div>
+                <article class="m-row">
+                  <div class="m-row-top"><span>2026.11</span><span class="m-tag">学术现场</span></div>
+                  <h3>“秉科学之至・展艺术风华”开幕式</h3>
+                  <p>现场聆听钱峰院士致辞，以及樊春海院士题为《书写DNA：信息技术与生物技术交融迸发的无限潜力》的主题演讲。</p>
+                </article>
+                <article class="m-row">
+                  <div class="m-row-top"><span>2026</span><span class="m-tag">社区共建</span></div>
+                  <h3>佘山交流 · 走进自然，交换 AI 工具箱</h3>
+                  <p>在腾讯云架构师技术同盟上海地区的户外交流中，拿起麦克风分享自己的 AI 工具箱。</p>
+                </article>
+                <article class="m-row">
+                  <div class="m-row-top"><span>2026</span><span class="m-tag">开发者现场</span></div>
+                  <h3>MANTLE × OpenBuild · Turing Test 2026 Hackathon</h3>
+                  <p>在黑客松现场观察 AI 应用如何从想法走向原型，与开发者交流工程实现。</p>
+                </article>
+                <article class="m-row">
+                  <div class="m-row-top"><span>2025.11</span><span class="m-tag">行业大会</span></div>
+                  <h3>SACC 2025 中国系统架构师大会 / Show Me The Agent 大赛</h3>
+                  <p>走进架构师大会与 Agent 主题赛事现场，关注架构师角色的演进与工程前沿。</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="proof-photos reveal">
+              <article class="gallery-card" data-cat="academic" data-title="“秉科学之至・展艺术风华”开幕式" data-desc="钱峰院士致辞，樊春海院士作题为《书写DNA：信息技术与生物技术交融迸发的无限潜力》的主题演讲。">
+                <button class="gallery-open" type="button" aria-label="放大查看：秉科学之至・展艺术风华开幕式">
+                  <span class="gallery-media">
+                    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oc0VbWFtuoJMefxWoYucrtgOnif" width="1400" height="933" alt="“秉科学之至・展艺术风华”开幕式现场，礼堂内参与者集体合影" loading="lazy" decoding="async">
+                    <span class="zoom-hint" aria-hidden="true">↗</span>
+                  </span>
+                </button>
+                <div class="gallery-cap">
+                  <div class="gallery-meta"><span>2026.11</span><span class="cat">学术报告</span></div>
+                  <h3>“秉科学之至・展艺术风华”开幕式</h3>
+                  <p>钱峰院士致辞，樊春海院士主题演讲。</p>
+                </div>
+              </article>
+
+              <article class="gallery-card" data-cat="community" data-title="走进自然，交换 AI 工具箱" data-desc="在腾讯云架构师技术同盟上海地区的户外交流中，拿起麦克风分享自己的 AI 工具箱。">
+                <button class="gallery-open" type="button" aria-label="放大查看：走进自然，交换 AI 工具箱">
+                  <span class="gallery-media">
+                    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VQowbnK00ordLEx2IvgccJeInKf" width="1400" height="933" alt="AI大眼萌（Cyril）在佘山交流现场手持麦克风分享 AI 工具箱" loading="lazy" decoding="async">
+                    <span class="zoom-hint" aria-hidden="true">↗</span>
+                  </span>
+                </button>
+                <div class="gallery-cap">
+                  <div class="gallery-meta"><span>2026 · 佘山</span><span class="cat">社区交流</span></div>
+                  <h3>交换 AI 工具箱</h3>
+                  <p>在户外交流中分享 AI 工具箱。</p>
+                </div>
+              </article>
+
+              <article class="gallery-card" data-cat="studio" data-title="Turing Test 2026 · 分享现场" data-desc="聆听项目分享，观察 AI 应用如何从想法走向原型。">
+                <button class="gallery-open" type="button" aria-label="放大查看：Turing Test 2026 分享现场">
+                  <span class="gallery-media">
+                    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HKSlb05QpozZbqx4ogScYIbWnae" width="1400" height="933" alt="Turing Test 2026 Hackathon 分享现场，观众面向大屏幕" loading="lazy" decoding="async">
+                    <span class="zoom-hint" aria-hidden="true">↗</span>
+                  </span>
+                </button>
+                <div class="gallery-cap">
+                  <div class="gallery-meta"><span>2026</span><span class="cat">开发者现场</span></div>
+                  <h3>Turing Test 2026</h3>
+                  <p>观察 AI 应用从想法走向原型。</p>
+                </div>
+              </article>
+
+              <article class="gallery-card" data-cat="community" data-title="腾讯云架构师技术同盟 · 上海" data-desc="作为上海理事，和一群认真做事的人定期见面、持续交换。">
+                <button class="gallery-open" type="button" aria-label="放大查看：腾讯云架构师技术同盟上海合影">
+                  <span class="gallery-media">
+                    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YKCAbqd6Tok1Mex0N53cSTMunvc" width="1400" height="933" alt="腾讯云架构师技术同盟上海地区成员在佘山合影" loading="lazy" decoding="async">
+                    <span class="zoom-hint" aria-hidden="true">↗</span>
+                  </span>
+                </button>
+                <div class="gallery-cap">
+                  <div class="gallery-meta"><span>2026 · 上海</span><span class="cat">社区交流</span></div>
+                  <h3>架构师同盟 · 上海</h3>
+                  <p>作为上海理事，与同行持续交换。</p>
+                </div>
+              </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -3078,7 +2628,7 @@
     <!-- ===== 09 联系 ===== -->
     <section class="contact" id="contact" aria-labelledby="contactTitle">
       <div class="wrap">
-        <div class="section-label"><span class="idx">09</span><span class="rule"></span><span>CONTACT</span></div>
+        <div class="section-label"><span class="idx">05</span><span class="rule"></span><span>CONTACT</span></div>
 
         <div class="contact-grid">
           <div class="reveal">
@@ -3114,15 +2664,12 @@
             <h3>AI大眼萌</h3>
             <p class="cc-role">Cyril · 资深系统架构师<br>数学思维 × 通信现场 × AI 工程</p>
             <dl class="cc-list">
-              <div class="cc-row"><dt>角色</dt><dd>资深系统架构师</dd></div>
               <div class="cc-row"><dt>坐标</dt><dd>上海</dd></div>
               <div class="cc-row"><dt>专精</dt><dd>民航地空通信 · 通信调度</dd></div>
               <div class="cc-row"><dt>邮箱</dt><dd><a href="mailto:506199758@qq.com">506199758@qq.com</a></dd></div>
               <div class="cc-row"><dt>GitHub</dt><dd><a href="https://github.com/caoxiaoye" target="_blank" rel="noopener noreferrer">github.com/caoxiaoye</a></dd></div>
               <div class="cc-row"><dt>CSDN</dt><dd><a href="https://blog.csdn.net/caoxiaoye" target="_blank" rel="noopener noreferrer">blog.csdn.net/caoxiaoye</a></dd></div>
               <div class="cc-row"><dt>公众号</dt><dd>AI大眼萌<span class="cc-note">微信搜索公众号名称，或扫下方二维码</span></dd></div>
-              <div class="cc-row"><dt>社区</dt><dd>腾讯云架构师技术同盟 · 上海理事</dd></div>
-              <div class="cc-row"><dt>语言</dt><dd>英语 CET-6 · 法语 CFT4</dd></div>
             </dl>
             <div class="cc-qr">
               <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XNbSb2HE5oi5ERxHwjTcgqlWnqd" width="1280" height="1280" alt="微信公众号「AI大眼萌」二维码" loading="lazy" decoding="async">
@@ -3140,7 +2687,6 @@
         </div>
       </div>
     </section>
-
     <!-- 用于“复制个人简介”的文本 -->
     <p id="bioText" hidden>AI大眼萌（Cyril）｜资深系统架构师，毕业于同济大学数学与应用数学系、法国里尔第一大学数学专业，专精于民航地空通信与通信调度领域；用数学建模与系统思维做架构取舍与工程判断，实践覆盖高可用架构、AI 工程化、架构安全与项目交付。信息系统项目管理师、人工智能训练师（高级技师/一级）、PMP、信息安全工程师、ISC2 CC；腾讯云架构师技术同盟上海理事；英语 CET-6、法语 CFT4。微信公众号「AI大眼萌」；邮箱 506199758@qq.com；GitHub：https://github.com/caoxiaoye ；CSDN：https://blog.csdn.net/caoxiaoye 。</p>
   </main>
@@ -3154,14 +2700,10 @@
           <span>CYRIL · PERSONAL SITE</span>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
-          <a href="#about">关于我</a>
+          <a href="#about">方法与底座</a>
           <a href="#work">作品与案例</a>
-          <a href="#credentials">证书与资质</a>
-          <a href="#capabilities">能力体系</a>
-          <a href="#knowledge">知识图谱</a>
-          <a href="#journey">在场经历</a>
-          <a href="#gallery">现场</a>
-          <a href="#writing">文章</a>
+          <a href="#knowledge">知识与写作</a>
+          <a href="#journey">现场与认可</a>
           <a href="#contact">联系</a>
         </nav>
       </div>
@@ -3293,39 +2835,6 @@
         }, { rootMargin: '0px 0px -7% 0px', threshold: 0.06 });
         revealEls.forEach(function (el) { revealObserver.observe(el); });
       }
-
-      /* ---------- 能力罗盘 Tabs ---------- */
-      var tabs = Array.prototype.slice.call(doc.querySelectorAll('.cap-tab'));
-      var panels = Array.prototype.slice.call(doc.querySelectorAll('.cap-panel'));
-      var tabIndexEl = doc.getElementById('tabIndex');
-
-      function activateTab(tab, shouldFocus) {
-        tabs.forEach(function (item) {
-          var selected = item === tab;
-          item.setAttribute('aria-selected', selected ? 'true' : 'false');
-          item.tabIndex = selected ? 0 : -1;
-        });
-        panels.forEach(function (panel) {
-          panel.hidden = panel.id !== tab.getAttribute('aria-controls');
-        });
-        if (tabIndexEl) tabIndexEl.textContent = tab.getAttribute('data-index') || '';
-        if (shouldFocus) tab.focus();
-      }
-
-      tabs.forEach(function (tab, index) {
-        tab.addEventListener('click', function () { activateTab(tab, false); });
-        tab.addEventListener('keydown', function (event) {
-          var keys = ['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft', 'Home', 'End'];
-          if (keys.indexOf(event.key) === -1) return;
-          event.preventDefault();
-          var next = index;
-          if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
-          else if (event.key === 'Home') next = 0;
-          else if (event.key === 'End') next = tabs.length - 1;
-          activateTab(tabs[next], true);
-        });
-      });
 
       /* ---------- 知识图谱：文章主题 → 理论维度 Sankey ---------- */
       var KMAP = {
